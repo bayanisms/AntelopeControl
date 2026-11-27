@@ -1,0 +1,950 @@
+{
+  "version": 1,
+  "hardware_io": false,
+  "automatic_hydration_ids": [
+    0,
+    1
+  ],
+  "automatic_new_gets": false,
+  "automatic_daw_gets": false,
+  "compiled_class_pool_size": 16,
+  "historical_advertised_count": 4,
+  "explicit_candidate_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "amp": [
+    {
+      "instance": 0,
+      "values": {
+        "model": 0,
+        "gain": 50,
+        "bass": 82,
+        "mid": 89,
+        "midfreq": 50,
+        "treble": 90,
+        "density": 50,
+        "presence": 50,
+        "volume": 65,
+        "boost": 50,
+        "mode1": 1,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 0,
+        "gain": 50,
+        "bass": 82,
+        "mid": 89,
+        "midfreq": 50,
+        "treble": 90,
+        "density": 50,
+        "presence": 50,
+        "volume": 65,
+        "boost": 50,
+        "mode1": 1,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "logical_hex": "70000000240000000000000000000000d512030000325259325a32324132010000000000"
+    },
+    {
+      "instance": 1,
+      "values": {
+        "model": 2,
+        "gain": 56,
+        "bass": 90,
+        "mid": 83,
+        "midfreq": 50,
+        "treble": 79,
+        "density": 50,
+        "presence": 64,
+        "volume": 94,
+        "boost": 50,
+        "mode1": 0,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 2,
+        "gain": 56,
+        "bass": 90,
+        "mid": 83,
+        "midfreq": 50,
+        "treble": 79,
+        "density": 50,
+        "presence": 64,
+        "volume": 94,
+        "boost": 50,
+        "mode1": 0,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "logical_hex": "70000000240000000000000000000000d512030102385a53324f32405e32000000000000"
+    },
+    {
+      "instance": 2,
+      "values": {
+        "model": 4,
+        "gain": 63,
+        "bass": 50,
+        "mid": 27,
+        "midfreq": 0,
+        "treble": 60,
+        "density": 0,
+        "presence": 83,
+        "volume": 70,
+        "boost": 0,
+        "mode1": 1,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 4,
+        "gain": 63,
+        "bass": 50,
+        "mid": 27,
+        "midfreq": 0,
+        "treble": 60,
+        "density": 0,
+        "presence": 83,
+        "volume": 70,
+        "boost": 0,
+        "mode1": 1,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "logical_hex": "70000000240000000000000000000000d5120302043f321b003c00534600010000000000"
+    },
+    {
+      "instance": 3,
+      "values": {
+        "model": 9,
+        "gain": 26,
+        "bass": 62,
+        "mid": 62,
+        "midfreq": 0,
+        "treble": 62,
+        "density": 0,
+        "presence": 40,
+        "volume": 87,
+        "boost": 0,
+        "mode1": 0,
+        "mode2": 1,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 9,
+        "gain": 26,
+        "bass": 62,
+        "mid": 62,
+        "midfreq": 0,
+        "treble": 62,
+        "density": 0,
+        "presence": 40,
+        "volume": 87,
+        "boost": 0,
+        "mode1": 0,
+        "mode2": 1,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "level": 0
+      },
+      "logical_hex": "70000000240000000000000000000000d5120303091a3e3e003e00285700000100000000"
+    }
+  ],
+  "cabinet": [
+    {
+      "instance": 0,
+      "values": {
+        "model": 0,
+        "mic_a_model": 1,
+        "mic_a_x": 0.52,
+        "mic_a_y": 0.64,
+        "mic_a_dist": 0.08,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.38,
+        "mic_b_y": 0.51,
+        "mic_b_dist": 0.31,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": 0,
+        "mic_b_level": -6,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -60,
+        "respire": 1,
+        "hpf": 1,
+        "lpf": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 0,
+        "mic_a_model": 1,
+        "mic_a_x": 0.5199999809265137,
+        "mic_a_y": 0.6399999856948853,
+        "mic_a_dist": 0.07999999821186066,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.3799999952316284,
+        "mic_b_y": 0.5099999904632568,
+        "mic_b_dist": 0.3100000023841858,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": 0,
+        "mic_b_level": -6,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -60,
+        "respire": 1,
+        "hpf": 1,
+        "lpf": 0,
+        "level": 0
+      },
+      "sample_rate": 44100,
+      "kernel_sha256": "df595f169d8a80336398fb5d617ee31f82cf5d036ec3f891453bacf2b78fcf68",
+      "impulse_hex": "1404df090310c71357148311930e990d190a10063806bc05f401470090014902c602eb0244028c02a500fffd3fff73005300cb0086003affd2fd0ffd75fdd9feeaffe801f0037203e500c6ff17011e023302240234019dff81fe30fd0efc55fceffce5fcb3fb6ffad0faa4fb38fc99fdc5fe57fe83fd3efdbcfccefca8fd46fde0fbfffa1afa06f9d6f8a2f9f9f9c2f9f1f990fa02fb5bfbeafb61fc8afc76fcf7fb1bfb59fa47fad6fa7efb20fc92fcdffc36fd79fd8ffd9efdb0fd9bfd2cfddefc1afd7bfda5fdc7fdd3fd9bfd7cfddcfd92fe65fff9ff2a004000190084ffe7fe9cfe98fe69fee6fd69fd17fde2fcd5fc17fd83fdcafd0afe4cfe76fe04ff0800ba00d000c600cf00ba006b001100d2ffaaffb7ff0c007c00d5002e01a601ea01c00177014d01ff007100ebff90ff5fff4cff2eff25ff7cfffdff4b0073009d00c000ce00c500aa00950096007f0010007bff40ff5cff7bffadff1c009700e5001401340132011c010001c00059000100d4ffbeffafffc1ffedff0300f8ffe9fff9ff2400460050005d00740067003000f1ffaaff5bff1cfff8fee5fee9fe07ff31ff5dffa0fffbff5800aa00e80013012e012601fa00c30084003f000500ccff92ff77ff73ff6aff70ffa9fffeff37005a00800092007c0050001c00e7ffbaffa3ff93ff81ff7bff8dffb5fff1ff40009e00f000220137013d013c012a010501d5009c0057001a00f6ffecfffdff1c0037004700560066007a009000a300ae00a8008b006d005e0056004e004b005000550065009000ca00fb00220149015e0157014c0144012c0117010901e900c400ad009e0093009d00b800cf00d900e400f9000b011901210118010401f900f300e700d400c900cb00d600ea00fc0009011c0130013c014a015a0165016c016e016a015e01480127010301db00af0093008300740077008b009800a100b800d500eb00fe0007010401f900e900de00d900d500d500d700d400c900bc00be00c700cb00d200dd00e000e100e800e700e200df00d800d200cf00c500bd00b800b300ad00a7009c008b007f007e007d00780079007d0080008900950098009a00950081006b005b004c0041003d003d0037002c00260028002a002f0037003e0045004c0052005600530048003f0039002c001d0013000a000100fafff8fff8fffafffdfffdfffafff6fff0ffe4ffd7ffd0ffd0ffd2ffd5ffd8ffddffe0ffe0ffdfffe0ffdfffdcffdbffdeffe1ffe3ffe4ffe4ffe0ffd8ffd1ffcdffcbffc9ffcaffcaffc7ffc5ffc5ffc6ffc8ffcaffceffd2ffd3ffd6ffdaffdfffe2ffe3ffe5ffe7ffe9ffecffeffff2fff4fff6fff7fff8fff9fff9fff9fff8fff7fff7fff6fff6fff6fff7fff7fff8fff9fffafffafffbfffcfffdfffdfffefffeffffffffffffff000000000000000000000000",
+      "biquads_hex": "8ed07e3f8ed0febf8ed07e3f28cffe3fe7a37dbf9c5f803fdf29febfbaa17b3fdf29fe3ff3607cbf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000",
+      "stock_packets": [
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f60400000002001404df090310c71357148311930e990d190a10063806bc05f401470090014902c602eb0244028c02a500fffd3fff73005300cb0086003affd2fd0ffd75fdd9feeaffe801f0037203e500c6ff17011e023302240234019dff81fe30fd0efc55fceffce5fcb3fb6ffad0faa4fb38fc99fdc5fe57fe83fd3efdbcfccefca8fd46fde0fbfffa1afa06f9d6f8a2f9f9f9c2f9f1f990fa02fb5bfbeafb61fc8afc76fcf7fb1bfb59fa47fad6fa7efb20fc92fcdffc36fd79fd8ffd9efdb0fd9bfd2cfddefc1afd7bfda5fdc7fdd3fd9bfd7cfddcfd92fe65fff9ff2a004000190084ffe7fe9cfe98fe69fee6fd69fd17fde2fc"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040000000201d5fc17fd83fdcafd0afe4cfe76fe04ff0800ba00d000c600cf00ba006b001100d2ffaaffb7ff0c007c00d5002e01a601ea01c00177014d01ff007100ebff90ff5fff4cff2eff25ff7cfffdff4b0073009d00c000ce00c500aa00950096007f0010007bff40ff5cff7bffadff1c009700e5001401340132011c010001c00059000100d4ffbeffafffc1ffedff0300f8ffe9fff9ff2400460050005d00740067003000f1ffaaff5bff1cfff8fee5fee9fe07ff31ff5dffa0fffbff5800aa00e80013012e012601fa00c30084003f000500ccff92ff77ff73ff6aff70ffa9fffeff37005a00800092007c0050001c00e7ff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040000000202baffa3ff93ff81ff7bff8dffb5fff1ff40009e00f000220137013d013c012a010501d5009c0057001a00f6ffecfffdff1c0037004700560066007a009000a300ae00a8008b006d005e0056004e004b005000550065009000ca00fb00220149015e0157014c0144012c0117010901e900c400ad009e0093009d00b800cf00d900e400f9000b011901210118010401f900f300e700d400c900cb00d600ea00fc0009011c0130013c014a015a0165016c016e016a015e01480127010301db00af0093008300740077008b009800a100b800d500eb00fe0007010401f900e900de00d900d500d500d700d400c900bc00be00"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040000000203c700cb00d200dd00e000e100e800e700e200df00d800d200cf00c500bd00b800b300ad00a7009c008b007f007e007d00780079007d0080008900950098009a00950081006b005b004c0041003d003d0037002c00260028002a002f0037003e0045004c0052005600530048003f0039002c001d0013000a000100fafff8fff8fffafffdfffdfffafff6fff0ffe4ffd7ffd0ffd0ffd2ffd5ffd8ffddffe0ffe0ffdfffe0ffdfffdcffdbffdeffe1ffe3ffe4ffe4ffe0ffd8ffd1ffcdffcbffc9ffcaffcaffc7ffc5ffc5ffc6ffc8ffcaffceffd2ffd3ffd6ffdaffdfffe2ffe3ffe5ffe7ffe9ffecffeffff2fff4fff6ff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040000000204f7fff8fff9fff9fff9fff8fff7fff7fff6fff6fff6fff7fff7fff8fff9fffafffafffbfffcfffdfffdfffefffeffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "request": "set_biquads",
+          "logical_hex": "70000000650000000000000000000000d5530401008ed07e3f8ed0febf8ed07e3f28cffe3fe7a37dbf9c5f803fdf29febfbaa17b3fdf29fe3ff3607cbf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000"
+        },
+        {
+          "request": "set_guitar_cab_conf",
+          "logical_hex": "700000003c0000000000000000000000d52a0402000001b81e053f0ad7233f0ad7a33d0000005c8fc23e5c8f023f52b89e3e010000fac4c401010000"
+        }
+      ]
+    },
+    {
+      "instance": 1,
+      "values": {
+        "model": 2,
+        "mic_a_model": 1,
+        "mic_a_x": 0.59,
+        "mic_a_y": 0.54,
+        "mic_a_dist": 0.23,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.28,
+        "mic_b_y": 0.53,
+        "mic_b_dist": 0.26,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": 0,
+        "mic_b_level": -6,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -60,
+        "respire": 0,
+        "hpf": 0,
+        "lpf": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 2,
+        "mic_a_model": 1,
+        "mic_a_x": 0.5899999737739563,
+        "mic_a_y": 0.5400000214576721,
+        "mic_a_dist": 0.23000000417232513,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.2800000011920929,
+        "mic_b_y": 0.5299999713897705,
+        "mic_b_dist": 0.25999999046325684,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": 0,
+        "mic_b_level": -6,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -60,
+        "respire": 0,
+        "hpf": 0,
+        "lpf": 0,
+        "level": 0
+      },
+      "sample_rate": 44100,
+      "kernel_sha256": "5d69874cd48b90175f9195f12133aa2854776d452b19dd8e744078cd6c361865",
+      "impulse_hex": "62080c0e6d11bc137f14c30e98087904a601a50165048206a6065805c6033e02e200be0017023403db036f045804c403fb0279015800ffff3dfff6fd78fd3efddbfcc4fc64fcc0fbc5fbfefb35fc09fd23fe46fe6cfda9fc0efc33fb8bfa75fa9afaa5fa87fa51fa24fa65fae1fae8fb46fde9fdc8fdb7fd65fdacfc64fcbafcfdfc21fd50fd48fd03fdecfcd8fca2fc92fc91fc4dfcfdfbd0fbf0fb57fcbcfce2fcebfcf8fc07fd2dfd8afddcfddafd8cfd21fd9efc10fcd5fb0bfc78fce4fc23fd20fd2ffd87fdf4fd50fe9bfeb5fe87fe23fec3fda7fdccfd16fe8bfe05ff50ff77ff7bff6bff73ffa5ffe0ff1e0055006f0070005a002000e3ffaeff89ff87ffa2ffccff15006400a700d400e200e600080132015d019001a6017c012c01be004700e8ff9eff5cff2cff0efff7fee6fee4fe03ff42ff86ffbaffe3fff5fff2ffe9ffe3ffe7fff1ffefffecfff0fffcff07000e0016003b0070009d00cd000a014001610174017c017a017e0188018c0184017601620149013b01430156016901790187019801a701a3018d018a01a101ba01ca01d601e201e601dc01c901b10193017501690169016e016b01560135011301ee00c5009b0072005300420033002000160010000100e9ffcaffa5ff8cff87ff90ffa7ffc4ffddffefff0400230049006b008d00bc00f000120126013c01540163016e01770175016b0166016a0174017e018101750166015c014b0133011d0111010b01fa00e500d200c700c200be00b500a700930077005900430035002c00250020001a0011000300fbff020012001a0015000700f5ffe2ffd5ffd1ffd6ffe0ffebfff7ff01000b0010000c00030001000100fcfffaff05001d003a0054006800730073006c0067006c0072006f00690068006a006a0069006d007500730068005e005d005d005e00650075008700930099009e00a2009a0084006b005b0053004e004a004700410033001d000600f3ffdfffc6ffb0ffa0ff8dff78ff6bff6eff74ff73ff6bff60ff52ff43ff3fff4bff5eff72ff89ff98ff9effa2ffaeffc1ffd9fff0ff07001f0030003b004500500059005e0060005f005b00550050004a0044003e0036002a001f00160012001000100010000c0005000000fdfffdff060014001e0024002500210017000e000300f7ffefffeaffe7ffe7ffe8ffe9ffe5ffdeffd3ffc7ffbbffb2ffb0ffb2ffb4ffb5ffb4ffafffa6ff9fff9fffa4ffacffb5ffbfffc6ffc8ffc9ffcdffd3ffdaffdfffe1ffe2ffe2ffe2ffe5ffebfff6ff00000700080009000900090009000d00120018001b001d001b00180013000e000a00070004000100fffffdfffdfffcfffcfffcfffcfffcfffbfffafff8fff8fff8fff8fff8fff8fff9fff9fff9fffafffafffbfffcfffdfffefffeffffffffff00000000000000000000",
+      "biquads_hex": "ca457f3fca457fbf00000000958b7e3f0000000052f07e3f4e1cfdbf11627b3fa21afd3fba557abf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000",
+      "stock_packets": [
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f604000100020062080c0e6d11bc137f14c30e98087904a601a50165048206a6065805c6033e02e200be0017023403db036f045804c403fb0279015800ffff3dfff6fd78fd3efddbfcc4fc64fcc0fbc5fbfefb35fc09fd23fe46fe6cfda9fc0efc33fb8bfa75fa9afaa5fa87fa51fa24fa65fae1fae8fb46fde9fdc8fdb7fd65fdacfc64fcbafcfdfc21fd50fd48fd03fdecfcd8fca2fc92fc91fc4dfcfdfbd0fbf0fb57fcbcfce2fcebfcf8fc07fd2dfd8afddcfddafd8cfd21fd9efc10fcd5fb0bfc78fce4fc23fd20fd2ffd87fdf4fd50fe9bfeb5fe87fe23fec3fda7fdccfd16fe8bfe05ff50ff77ff7bff6bff73ffa5ffe0ff1e00"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f604000100020155006f0070005a002000e3ffaeff89ff87ffa2ffccff15006400a700d400e200e600080132015d019001a6017c012c01be004700e8ff9eff5cff2cff0efff7fee6fee4fe03ff42ff86ffbaffe3fff5fff2ffe9ffe3ffe7fff1ffefffecfff0fffcff07000e0016003b0070009d00cd000a014001610174017c017a017e0188018c0184017601620149013b01430156016901790187019801a701a3018d018a01a101ba01ca01d601e201e601dc01c901b10193017501690169016e016b01560135011301ee00c5009b0072005300420033002000160010000100e9ffcaffa5ff8cff87ff90ffa7ffc4ffddffefff0400"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040001000202230049006b008d00bc00f000120126013c01540163016e01770175016b0166016a0174017e018101750166015c014b0133011d0111010b01fa00e500d200c700c200be00b500a700930077005900430035002c00250020001a0011000300fbff020012001a0015000700f5ffe2ffd5ffd1ffd6ffe0ffebfff7ff01000b0010000c00030001000100fcfffaff05001d003a0054006800730073006c0067006c0072006f00690068006a006a0069006d007500730068005e005d005d005e00650075008700930099009e00a2009a0084006b005b0053004e004a004700410033001d000600f3ffdfffc6ffb0ffa0ff8dff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f604000100020378ff6bff6eff74ff73ff6bff60ff52ff43ff3fff4bff5eff72ff89ff98ff9effa2ffaeffc1ffd9fff0ff07001f0030003b004500500059005e0060005f005b00550050004a0044003e0036002a001f00160012001000100010000c0005000000fdfffdff060014001e0024002500210017000e000300f7ffefffeaffe7ffe7ffe8ffe9ffe5ffdeffd3ffc7ffbbffb2ffb0ffb2ffb4ffb5ffb4ffafffa6ff9fff9fffa4ffacffb5ffbfffc6ffc8ffc9ffcdffd3ffdaffdfffe1ffe2ffe2ffe2ffe5ffebfff6ff00000700080009000900090009000d00120018001b001d001b00180013000e000a00070004000100ffff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040001000204fdfffdfffcfffcfffcfffcfffcfffbfffafff8fff8fff8fff8fff8fff8fff9fff9fff9fffafffafffbfffcfffdfffefffeffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "request": "set_biquads",
+          "logical_hex": "70000000650000000000000000000000d553040101ca457f3fca457fbf00000000958b7e3f0000000052f07e3f4e1cfdbf11627b3fa21afd3fba557abf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000"
+        },
+        {
+          "request": "set_guitar_cab_conf",
+          "logical_hex": "700000003c0000000000000000000000d52a04020102013d0a173f713d0a3f1f856b3e000000295c8f3e14ae073fb81e853e010000fac4c400000000"
+        }
+      ]
+    },
+    {
+      "instance": 2,
+      "values": {
+        "model": 4,
+        "mic_a_model": 1,
+        "mic_a_x": 0.383,
+        "mic_a_y": 0.292,
+        "mic_a_dist": 0,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.63,
+        "mic_b_y": 0.552,
+        "mic_b_dist": 0,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": -3,
+        "mic_b_level": -9,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -6,
+        "respire": 0,
+        "hpf": 1,
+        "lpf": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 4,
+        "mic_a_model": 1,
+        "mic_a_x": 0.382999986410141,
+        "mic_a_y": 0.2919999957084656,
+        "mic_a_dist": 0.0,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.6299999952316284,
+        "mic_b_y": 0.5519999861717224,
+        "mic_b_dist": 0.0,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": -3,
+        "mic_b_level": -9,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -6,
+        "respire": 0,
+        "hpf": 1,
+        "lpf": 0,
+        "level": 0
+      },
+      "sample_rate": 44100,
+      "kernel_sha256": "9e30293ab806b489ed4e3e6f2112c083329e77d72c2fe966355868b8b9b5887b",
+      "impulse_hex": "710150088413071cca1e751c6016660d930162f5e0ed91ed1df3c6fce807e60f0d12630f530afe045d01350082004d001fffebfde9fc67fb4cfa0ffbb6fc51fd69fdf3fd2afd9cfa9af9ecfa91fcabfe5301c302860185fe0ffbc9f761f592f4ebf551f968fdbf00cd02de021900f5fb62f9f9f823f97cf9c8fa1cfc98fcd7fcdffc25fc33fbb0fa85fab4fa73fb9bfcc2fd5afeeefdeefc01fc07fb0afad8f965faf8faaefbedfc0dfe77fe61feeefd01fdfbfb69fb6cfba8fbeefb3efc85fcb9fcfdfc94fd97fe8aff040057006d00b4ff5efe33fd78fc15fce4fbf6fb72fc35fd1ffe64ffd100e2017c02ba027c02cf01db00b5ff7cfe65fdc4fcd7fc70fd4afe30ffe0ff34004b0056007f00c100ee000301ff00ca007c003000e3ffa2ff81ff85ffb5ff06006000c000120129011501fd00d600a1007c007c009500ac00b700be00cf00f100270163019101a401b101d101f30106020d0216022202310244024e023502ef018f013501fb00f70032019201f301380254024b022e020e02fb01fe0112022c0242024c02470233020e02d4018b014b011f010101ee00ed00050140019901fb0154028e02a0028e025f021702c2017101370121012e0155018b01bb01d601d601bd018d015401230109010a011d013e0166018901a101af01b501b701bd01ca01dd01f201ff01fc01ec01d401c001ba01c701e101030224023c02470243022d020f02f201e001d401c801b601a30190017a0160014201260113010c010b010b010501f800e400cc00b200990084007a007c0088009f00b800ca00d300d000c000a8008f0080007f008a00a400cc00fb0027014b015b0156013f0121010501f500f300f800fd00f800e300c00091005e0034001d001d002d004200570067006e006e0069005e0048002400f9ffceffb0ffacffc1ffe2fffeff0c000c000100f5ffecffe6ffe1ffdbffdbffe0ffe3ffdfffd5ffc8ffbbffb4ffb2ffb2ffb4ffb6ffb8ffbfffcaffcdffc3ffacff8bff66ff41ff20ff02ffe9fed2febbfea7fe96fe8cfe8dfe9dfeb9fed9feecfeedfee9fee9fee9fee6fee7fee9feeafee9feeafeeffef9fe04ff0bff0bff06ff01ff04ff0fff21ff31ff42ff51ff5aff59ff58ff5eff68ff74ff78ff71ff68ff6aff7aff96ffafffb2ff94ff57ff0affc2fe93fe8ffeb4fef0fe26ff4fff7cffb0ffdeff010019001c00feffc5ff7cff27ffccfe7dfe48fe38fe4cfe7efec4fe18ff6dffb2ffdeffebffddffbfff9eff86ff7fff86ff96ffa5ffadffadffa5ff95ff87ff83ff8dffa2ffbeffd8ffeafff4fff2ffe4ffcfffbbffafffafffbaffcdffe1fff0fff6fff4ffecffe2ffdcffd9ffdaffddffe2ffe5ffe6ffe5ffe5ffe5ffe7ffebfff0fff4fff7fff9fffbfffcfffdfffeffffff0000000000000000000000000000000000000000",
+      "biquads_hex": "8ed07e3f8ed0febf8ed07e3f28cffe3fe7a37dbf52f07e3f4e1cfdbf11627b3fa21afd3fba557abf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000",
+      "stock_packets": [
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040002000200710150088413071cca1e751c6016660d930162f5e0ed91ed1df3c6fce807e60f0d12630f530afe045d01350082004d001fffebfde9fc67fb4cfa0ffbb6fc51fd69fdf3fd2afd9cfa9af9ecfa91fcabfe5301c302860185fe0ffbc9f761f592f4ebf551f968fdbf00cd02de021900f5fb62f9f9f823f97cf9c8fa1cfc98fcd7fcdffc25fc33fbb0fa85fab4fa73fb9bfcc2fd5afeeefdeefc01fc07fb0afad8f965faf8faaefbedfc0dfe77fe61feeefd01fdfbfb69fb6cfba8fbeefb3efc85fcb9fcfdfc94fd97fe8aff040057006d00b4ff5efe33fd78fc15fce4fbf6fb72fc35fd1ffe64ffd100e2017c02ba027c02"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040002000201cf01db00b5ff7cfe65fdc4fcd7fc70fd4afe30ffe0ff34004b0056007f00c100ee000301ff00ca007c003000e3ffa2ff81ff85ffb5ff06006000c000120129011501fd00d600a1007c007c009500ac00b700be00cf00f100270163019101a401b101d101f30106020d0216022202310244024e023502ef018f013501fb00f70032019201f301380254024b022e020e02fb01fe0112022c0242024c02470233020e02d4018b014b011f010101ee00ed00050140019901fb0154028e02a0028e025f021702c2017101370121012e0155018b01bb01d601d601bd018d015401230109010a011d013e0166018901a101af01"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040002000202b501b701bd01ca01dd01f201ff01fc01ec01d401c001ba01c701e101030224023c02470243022d020f02f201e001d401c801b601a30190017a0160014201260113010c010b010b010501f800e400cc00b200990084007a007c0088009f00b800ca00d300d000c000a8008f0080007f008a00a400cc00fb0027014b015b0156013f0121010501f500f300f800fd00f800e300c00091005e0034001d001d002d004200570067006e006e0069005e0048002400f9ffceffb0ffacffc1ffe2fffeff0c000c000100f5ffecffe6ffe1ffdbffdbffe0ffe3ffdfffd5ffc8ffbbffb4ffb2ffb2ffb4ffb6ffb8ffbfffcaffcdff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040002000203c3ffacff8bff66ff41ff20ff02ffe9fed2febbfea7fe96fe8cfe8dfe9dfeb9fed9feecfeedfee9fee9fee9fee6fee7fee9feeafee9feeafeeffef9fe04ff0bff0bff06ff01ff04ff0fff21ff31ff42ff51ff5aff59ff58ff5eff68ff74ff78ff71ff68ff6aff7aff96ffafffb2ff94ff57ff0affc2fe93fe8ffeb4fef0fe26ff4fff7cffb0ffdeff010019001c00feffc5ff7cff27ffccfe7dfe48fe38fe4cfe7efec4fe18ff6dffb2ffdeffebffddffbfff9eff86ff7fff86ff96ffa5ffadffadffa5ff95ff87ff83ff8dffa2ffbeffd8ffeafff4fff2ffe4ffcfffbbffafffafffbaffcdffe1fff0fff6fff4ffecff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040002000204e2ffdcffd9ffdaffddffe2ffe5ffe6ffe5ffe5ffe5ffe7ffebfff0fff4fff7fff9fffbfffcfffdfffeffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "request": "set_biquads",
+          "logical_hex": "70000000650000000000000000000000d5530401028ed07e3f8ed0febf8ed07e3f28cffe3fe7a37dbf52f07e3f4e1cfdbf11627b3fa21afd3fba557abf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000"
+        },
+        {
+          "request": "set_guitar_cab_conf",
+          "logical_hex": "700000003c0000000000000000000000d52a04020204019318c43e0681953e00000000000000ae47213fdf4f0d3f000000000100fdf7c4fa00010000"
+        }
+      ]
+    },
+    {
+      "instance": 3,
+      "values": {
+        "model": 9,
+        "mic_a_model": 1,
+        "mic_a_x": 0.59,
+        "mic_a_y": 0.54,
+        "mic_a_dist": 0.23,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.28,
+        "mic_b_y": 0.53,
+        "mic_b_dist": 0.26,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": 0,
+        "mic_b_level": -6,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -60,
+        "respire": 0,
+        "hpf": 0,
+        "lpf": 0,
+        "level": 0
+      },
+      "record": {
+        "enabled": 1,
+        "model": 9,
+        "mic_a_model": 1,
+        "mic_a_x": 0.5899999737739563,
+        "mic_a_y": 0.5400000214576721,
+        "mic_a_dist": 0.23000000417232513,
+        "mic_a_spkr": 0,
+        "mic_a_phase_inv": 0,
+        "mic_b_model": 0,
+        "mic_b_x": 0.2800000011920929,
+        "mic_b_y": 0.5299999713897705,
+        "mic_b_dist": 0.25999999046325684,
+        "mic_b_spkr": 1,
+        "mic_b_phase_inv": 0,
+        "mic_a_level": 0,
+        "mic_b_level": -6,
+        "rear_mic_level": -60,
+        "mic_45_deg_level": -60,
+        "respire": 0,
+        "hpf": 0,
+        "lpf": 0,
+        "level": 0
+      },
+      "sample_rate": 44100,
+      "kernel_sha256": "3b127b45a1c8c007577aae0b4fcc4f956f36e284850e6d623f57a63db08bd421",
+      "impulse_hex": "cd099e0e9f0f42117b10be0965059504ba0447069006df03f40275023101a002cf040f046802c400a4ffa1005f02ea02d4026a0106002cff0cfe06fe15ff36fea2fc96fb68fa6cfa57fc4bfe170094016801a400b0ff01fedbfc69fca8fb86fb3efc36fd64fe40ff42ff51ffbafe72fdeffcbefcb0fbbbfa69fadafa3bfceafd1effd4ff96ff97feabfdb5fcd3fba3fb5cfb07fb7ffb63fc3dfd58fe3aff7fff50ffabfed5fd35fd8ffc13fcf8fbdbfbbdfb0cfc6efc71fc49fc3dfc6afcc6fc1afd6afda0fd8bfd6ffd7cfd78fd4cfd07fdc0fc92fc91fcedfcc6fdbdfe6cfff4ff5c006b002d00d6ff5dffcefe66fe47fe73fee5fe6cffd2ff040012001a00310042003c0025000900ebffdaffd3ffe3ff1e00620088009a0093006c002b00f0ffe6ff14006000b7000e015601850196018501640149012501e700b7009e006d0030000100d3ffa6ff87ff66ff3cff12fffcfe04ff27ff50ff66ff62ff49ff1dfff3fee2fef0fe18ff48ff6fff9bffd5ff11004f00a000fd004901760190019b019d01a401af01b501c201db01ea01e201cc01b501a5019c01a201b301bb01bb01ba01a40180016301470123010301e900ce00ae008a0065004b004400550069007000740075006f006f0070006700580049003e004100540069007c008c008d007d006400450022000600eeffd9ffcdffc3ffbcffbdffbeffbeffc6ffcfffdafff1ff0900170021002a0036004e0072009600b200c400c900c800c700c500c600cc00d200da00e800f70003010e011601170113010b0105010201fe00fa0005011901270127011c010801eb00c700a40087006d005700440035002700180006000000020005000d00170015000b000200fbfff4fff8ff00000000fbfff2ffedffeffff1fff2fff4fff3ffeeffe8ffe2ffe2ffeafff3fffcff0700120018001d00210027003200410051005b005c005b005b005b005e00670072007d008b009900a900b500bd00c000c000be00bb00b500ae00a6009d0096009000890084007f007500680055003f0027000e00f9ffe7ffd9ffcdffc6ffc2ffc1ffc3ffcaffcfffd0ffd0ffd2ffceffc6ffbfffc0ffc8ffd3ffe2fff3ffffff0400080005000000fdfffdfffafff3ffedffe9ffe7ffeafff2fffbfffcfff5ffeaffdeffd5ffd5ffdaffe3ffecfff4fffdff0300060009000e0017001e002100230025002600260028002a002b002b002b002900260022001e001c001d001f00210020001d00180012000b0006000000fbfff6fff1ffebffe7ffe4ffdfffdbffd8ffd6ffd6ffd7ffd9ffdcffe0ffe3ffe7ffeaffeefff1fff4fff8fffafffbfffafff9fff8fff8fff8fff9fffbfffcfffdfffefffefffffffffffffffffffffffefffefffeffffffffffffffffffffffffffffff000000000000000000000000000000000000",
+      "biquads_hex": "ca457f3fca457fbf00000000958b7e3f0000000052f07e3f4e1cfdbf11627b3fa21afd3fba557abf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000",
+      "stock_packets": [
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040003000200cd099e0e9f0f42117b10be0965059504ba0447069006df03f40275023101a002cf040f046802c400a4ffa1005f02ea02d4026a0106002cff0cfe06fe15ff36fea2fc96fb68fa6cfa57fc4bfe170094016801a400b0ff01fedbfc69fca8fb86fb3efc36fd64fe40ff42ff51ffbafe72fdeffcbefcb0fbbbfa69fadafa3bfceafd1effd4ff96ff97feabfdb5fcd3fba3fb5cfb07fb7ffb63fc3dfd58fe3aff7fff50ffabfed5fd35fd8ffc13fcf8fbdbfbbdfb0cfc6efc71fc49fc3dfc6afcc6fc1afd6afda0fd8bfd6ffd7cfd78fd4cfd07fdc0fc92fc91fcedfcc6fdbdfe6cfff4ff5c006b002d00d6ff5dffcefe66fe"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f604000300020147fe73fee5fe6cffd2ff040012001a00310042003c0025000900ebffdaffd3ffe3ff1e00620088009a0093006c002b00f0ffe6ff14006000b7000e015601850196018501640149012501e700b7009e006d0030000100d3ffa6ff87ff66ff3cff12fffcfe04ff27ff50ff66ff62ff49ff1dfff3fee2fef0fe18ff48ff6fff9bffd5ff11004f00a000fd004901760190019b019d01a401af01b501c201db01ea01e201cc01b501a5019c01a201b301bb01bb01ba01a40180016301470123010301e900ce00ae008a0065004b004400550069007000740075006f006f0070006700580049003e004100540069007c008c00"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f60400030002028d007d006400450022000600eeffd9ffcdffc3ffbcffbdffbeffbeffc6ffcfffdafff1ff0900170021002a0036004e0072009600b200c400c900c800c700c500c600cc00d200da00e800f70003010e011601170113010b0105010201fe00fa0005011901270127011c010801eb00c700a40087006d005700440035002700180006000000020005000d00170015000b000200fbfff4fff8ff00000000fbfff2ffedffeffff1fff2fff4fff3ffeeffe8ffe2ffe2ffeafff3fffcff0700120018001d00210027003200410051005b005c005b005b005b005e00670072007d008b009900a900b500bd00c000c000be00bb00"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040003000203b500ae00a6009d0096009000890084007f007500680055003f0027000e00f9ffe7ffd9ffcdffc6ffc2ffc1ffc3ffcaffcfffd0ffd0ffd2ffceffc6ffbfffc0ffc8ffd3ffe2fff3ffffff0400080005000000fdfffdfffafff3ffedffe9ffe7ffeafff2fffbfffcfff5ffeaffdeffd5ffd5ffdaffe3ffecfff4fffdff0300060009000e0017001e002100230025002600260028002a002b002b002b002900260022001e001c001d001f00210020001d00180012000b0006000000fbfff6fff1ffebffe7ffe4ffdfffdbffd8ffd6ffd6ffd7ffd9ffdcffe0ffe3ffe7ffeaffeefff1fff4fff8fffafffbfffafff9fff8ff"
+        },
+        {
+          "request": "set_impulse_part",
+          "logical_hex": "70000000080100000000000000000000d5f6040003000204f8fff8fff9fffbfffcfffdfffefffefffffffffffffffffffffffefffefffeffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "request": "set_biquads",
+          "logical_hex": "70000000650000000000000000000000d553040103ca457f3fca457fbf00000000958b7e3f0000000052f07e3f4e1cfdbf11627b3fa21afd3fba557abf4687353f0487343e00000000c9b7ea3d000000000000204000000000000000000000000000000000"
+        },
+        {
+          "request": "set_guitar_cab_conf",
+          "logical_hex": "700000003c0000000000000000000000d52a04020309013d0a173f713d0a3f1f856b3e000000295c8f3e14ae073fb81e853e010000fac4c400000000"
+        }
+      ]
+    }
+  ],
+  "amp_bank_reply_hex": "750000001100000007000000030000800100325259325a323241320100000000000102385a53324f32405e3200000000000001043f321b003c0053460001000000000001091a3e3e003e00285700000100000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+  "cabinet_bank_reply_hex": "75000000110000000700000004000080010001b81e053f0ad7233f0ad7a33d0000005c8fc23e5c8f023f52b89e3e010000fac4c4010100000102013d0a173f713d0a3f1f856b3e000000295c8f3e14ae073fb81e853e010000fac4c4000000000104019318c43e0681953e00000000000000ae47213fdf4f0d3f000000000100fdf7c4fa000100000109013d0a173f713d0a3f1f856b3e000000295c8f3e14ae073fb81e853e010000fac4c400000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+  "source_sha256": {
+    "devices/discrete4/afx_instance_selection_1.9.22.json": "aff705e5e65bcd806f0bcc1766135df88a75d3abc5551aeb8d4b9445a6c25238",
+    "devices/discrete4/fixtures/cabinet_stock_contract_1.9.22.json": "b9e631227ba93879d6679d9b4f1b6edf460ea788f5070d9affb678c997fb97d8",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Clean Telefunkin.afx": "88588f3e8a2f6d5994ac67e114133a72fd0f81975d2ac722e75bb9e1512738c8",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Dirty Hawk.afx": "42b39c9cf72189fb8ce230fdf85b984de0e228515a2a097f79d240db4ae3a83d",
+    "phase1-decomp/discrete4/resources/afx_presets/Hell Shall Burn.afx": "5c7bf2f365df637520e9ef34fc9403e01092d694d3b6a79f68c6962fd1658794",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Rock 22.10 (UK).afx": "22bce99e3fddcf3bf3edf6735bd58a1538e1417585594068674fc90bcb185ff4"
+  },
+  "stock_proofs": [
+    {
+      "module": "antelope/ui/afx/platform/afx_pool.pyc",
+      "function": "get_pool",
+      "source_line": 71,
+      "module_sha256": "52dc342d7c53dc0f8bb009af9fb527268e72c59bea39eb246f37727c072f45fa",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "_effects_pool_lock"
+        ],
+        [
+          2,
+          "SETUP_WITH",
+          94
+        ],
+        [
+          4,
+          "POP_TOP",
+          null
+        ],
+        [
+          6,
+          "LOAD_GLOBAL",
+          "len"
+        ],
+        [
+          8,
+          "LOAD_GLOBAL",
+          "_effects_pool"
+        ],
+        [
+          10,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          14,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          16,
+          "POP_JUMP_IF_FALSE",
+          78
+        ],
+        [
+          18,
+          "LOAD_GLOBAL",
+          "afx_menu_tree"
+        ],
+        [
+          20,
+          "POP_JUMP_IF_TRUE",
+          32
+        ],
+        [
+          22,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          24,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          "afx_menu_tree is not defined!"
+        ],
+        [
+          28,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          30,
+          "POP_TOP",
+          null
+        ],
+        [
+          32,
+          "LOAD_GLOBAL",
+          "_get_effect_classes"
+        ],
+        [
+          34,
+          "LOAD_GLOBAL",
+          "afx_menu_tree"
+        ],
+        [
+          36,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          38,
+          "GET_ITER",
+          null
+        ],
+        [
+          40,
+          "FOR_ITER",
+          78
+        ],
+        [
+          42,
+          "STORE_DEREF",
+          "e_clazz"
+        ],
+        [
+          44,
+          "LOAD_CLOSURE",
+          "e_clazz"
+        ],
+        [
+          46,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          48,
+          "LOAD_CONST",
+          {
+            "code": "<listcomp>",
+            "line": 85
+          }
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          "get_pool.<locals>.<listcomp>"
+        ],
+        [
+          52,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          54,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          56,
+          "LOAD_DEREF",
+          "e_clazz"
+        ],
+        [
+          58,
+          "LOAD_ATTR",
+          "max_instances"
+        ],
+        [
+          60,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          62,
+          "GET_ITER",
+          null
+        ],
+        [
+          64,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          66,
+          "STORE_FAST",
+          "_l"
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "_l"
+        ],
+        [
+          70,
+          "LOAD_GLOBAL",
+          "_effects_pool"
+        ],
+        [
+          72,
+          "LOAD_DEREF",
+          "e_clazz"
+        ],
+        [
+          74,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          76,
+          "JUMP_ABSOLUTE",
+          40
+        ],
+        [
+          78,
+          "LOAD_GLOBAL",
+          "_effects_pool"
+        ],
+        [
+          80,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          82,
+          "ROT_TWO",
+          null
+        ],
+        [
+          84,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          86,
+          "WITH_CLEANUP_START",
+          null
+        ],
+        [
+          88,
+          "WITH_CLEANUP_FINISH",
+          null
+        ],
+        [
+          90,
+          "POP_FINALLY",
+          0
+        ],
+        [
+          92,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          94,
+          "WITH_CLEANUP_START",
+          null
+        ],
+        [
+          96,
+          "WITH_CLEANUP_FINISH",
+          null
+        ],
+        [
+          98,
+          "END_FINALLY",
+          null
+        ],
+        [
+          100,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          102,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "instruction_sha256": "b9cb45ac14358442d82fdf3e7dcf403319c632c69612fbc8e636c1dccff0ed8f"
+    },
+    {
+      "module": "antelope/ui/afx/platform/afx_pool.pyc",
+      "function": "get_pool.<listcomp>",
+      "source_line": 85,
+      "module_sha256": "52dc342d7c53dc0f8bb009af9fb527268e72c59bea39eb246f37727c072f45fa",
+      "instructions": [
+        [
+          0,
+          "BUILD_LIST",
+          0
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          ".0"
+        ],
+        [
+          4,
+          "FOR_ITER",
+          18
+        ],
+        [
+          6,
+          "STORE_FAST",
+          "idx"
+        ],
+        [
+          8,
+          "LOAD_DEREF",
+          "e_clazz"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          14,
+          "LIST_APPEND",
+          2
+        ],
+        [
+          16,
+          "JUMP_ABSOLUTE",
+          4
+        ],
+        [
+          18,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "instruction_sha256": "abeae04f7325770a9259d65a53a51b6995ca3cc090f20a5e019f1235a84a9df5"
+    },
+    {
+      "module": "antelope/ui/afx/platform/afx_pool.pyc",
+      "function": "set_pool_for_effect",
+      "source_line": 49,
+      "module_sha256": "52dc342d7c53dc0f8bb009af9fb527268e72c59bea39eb246f37727c072f45fa",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "_effects_pool_lock"
+        ],
+        [
+          2,
+          "SETUP_WITH",
+          18
+        ],
+        [
+          4,
+          "POP_TOP",
+          null
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "instances"
+        ],
+        [
+          8,
+          "LOAD_GLOBAL",
+          "_effects_pool"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "clazz"
+        ],
+        [
+          12,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          14,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          16,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          18,
+          "WITH_CLEANUP_START",
+          null
+        ],
+        [
+          20,
+          "WITH_CLEANUP_FINISH",
+          null
+        ],
+        [
+          22,
+          "END_FINALLY",
+          null
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          26,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "instruction_sha256": "0cd589c56fa1daa07df44111f14156039102bde853144d9dbd40f09ed9e8fcd2"
+    }
+  ],
+  "vm_calls": 2316,
+  "limits": [
+    "Synthetic four-record replies do not establish hardware instance identity. Fresh loaded IDs and distinct states must be qualified before UI promotion.",
+    "Stock class pools are generic16-ID tables; advertised capacity4 is separate.",
+    "Startup/reconnect hydration remains limited to existing amp IDs0/1; cabinet reads stay explicit."
+  ]
+}

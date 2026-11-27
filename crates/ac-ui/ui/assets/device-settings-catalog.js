@@ -1,0 +1,2 @@
+/* Generated from the stock Discrete4 1.9.22 profile. */
+(function(r){const v={"clocks":["Internal","ADAT","ADAT 2x","ADAT 4x","S/PDIF","USB"],"rates":[32000,44100,48000,88200,96000,176400,192000],"panning":["0 dB","-6 dB","-3 dB","-4.5 dB"],"brightness":{"minimum":0,"maximum":100},"internal_sources":[0]};if(typeof module==='object')module.exports=v;else r.DeviceSettingsCatalog=v;})(typeof window==='object'?window:globalThis);

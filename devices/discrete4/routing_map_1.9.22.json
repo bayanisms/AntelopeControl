@@ -1,0 +1,2179 @@
+{
+  "version": 1,
+  "scope": {
+    "device": "Discrete4",
+    "panel": "1.9.22",
+    "serial": "0000000000000",
+    "usage": 1,
+    "interface": 3
+  },
+  "verified_get_banks": [
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "sources": {
+    "discrete4/ui/widgets/routings.pyc": "24b9dcdb8173d1d90f4648d487fc5b909c1cb4fe20a6b9a1f9db54aae9102bd8",
+    "antelope/components/routing/data_model/routing_model_controller.pyc": "dfe1f22791f6c7e64172455a20af9fa1af0ce35f14f8d181266ee3dc54915127"
+  },
+  "routing_groups_sha256": "baa7db10a5cd72b1c049748d8511fc0a36cc7edc50203c77d2b406d31984880b",
+  "capture_checks": {
+    "devices/discrete4/captures/routing-get-verification-20261021T023139Z/9-decoded.json": {
+      "sha256": "24aaf4e28be6787c7ff89b9d637b0893c7bd7b4971c359f33f0d39e9712bc268",
+      "bank": 9,
+      "wire_records": 64
+    },
+    "devices/discrete4/captures/routing-get-verification-20261021T023139Z/10-decoded.json": {
+      "sha256": "ac20b7b3d4043413fec24b497e36458e089d005ead8b397229cd710139b14482",
+      "bank": 10,
+      "wire_records": 64
+    },
+    "devices/discrete4/captures/routing-get-verification-20261021T023139Z/11-decoded.json": {
+      "sha256": "cf12c49174490f2bca8df2c17e3a6e76cc2300f79149f15be8617427601c3ad1",
+      "bank": 11,
+      "wire_records": 64
+    },
+    "devices/discrete4/captures/routing-get-verification-20261021T023139Z/12-decoded.json": {
+      "sha256": "51e7f58c1e3ad19cd8237cc60fc39653f601c74e66942e9e7c3298e2036079bc",
+      "bank": 12,
+      "wire_records": 64
+    },
+    "devices/discrete4/captures/routing-get-verification-20261021T023139Z/13-decoded.json": {
+      "sha256": "da950e117bef2b9c4a1bc83c1b656363799231fc1be5275ab26e3e22f33e99c0",
+      "bank": 13,
+      "wire_records": 64
+    }
+  },
+  "proof": [
+    {
+      "source": "antelope/components/routing/data_model/routing_model_controller.py",
+      "function": "get_device_data",
+      "source_line": 1116,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "len"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "outputs"
+        ],
+        [
+          8,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          10,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          12,
+          "GET_ITER",
+          null
+        ],
+        [
+          14,
+          "FOR_ITER",
+          134
+        ],
+        [
+          16,
+          "STORE_FAST",
+          "out_periph_id"
+        ],
+        [
+          18,
+          "SETUP_FINALLY",
+          68
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          22,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "request"
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          "get_routing"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "out_periph_id"
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          [
+            "ext3"
+          ]
+        ],
+        [
+          32,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          34,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_METHOD",
+          "_GenericRoutingTableData__apply_response"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          42,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          44,
+          "POP_TOP",
+          null
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "_history"
+        ],
+        [
+          50,
+          "LOAD_METHOD",
+          "clear"
+        ],
+        [
+          52,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          54,
+          "POP_TOP",
+          null
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          58,
+          "LOAD_METHOD",
+          "push_history"
+        ],
+        [
+          60,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          62,
+          "POP_TOP",
+          null
+        ],
+        [
+          64,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          66,
+          "JUMP_ABSOLUTE",
+          14
+        ],
+        [
+          68,
+          "DUP_TOP",
+          null
+        ],
+        [
+          70,
+          "LOAD_GLOBAL",
+          "Exception"
+        ],
+        [
+          72,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          74,
+          "POP_JUMP_IF_FALSE",
+          130
+        ],
+        [
+          76,
+          "POP_TOP",
+          null
+        ],
+        [
+          78,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          80,
+          "POP_TOP",
+          null
+        ],
+        [
+          82,
+          "SETUP_FINALLY",
+          118
+        ],
+        [
+          84,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          86,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          88,
+          "LOAD_CONST",
+          "Failed getting routing group ID {}"
+        ],
+        [
+          90,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "out_periph_id"
+        ],
+        [
+          94,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          96,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          98,
+          "POP_TOP",
+          null
+        ],
+        [
+          100,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          102,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "e"
+        ],
+        [
+          106,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          108,
+          "POP_TOP",
+          null
+        ],
+        [
+          110,
+          "LOAD_FAST",
+          "e"
+        ],
+        [
+          112,
+          "RAISE_VARARGS",
+          1
+        ],
+        [
+          114,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          116,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          118,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          120,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          122,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          124,
+          "END_FINALLY",
+          null
+        ],
+        [
+          126,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          128,
+          "JUMP_ABSOLUTE",
+          14
+        ],
+        [
+          130,
+          "END_FINALLY",
+          null
+        ],
+        [
+          132,
+          "JUMP_ABSOLUTE",
+          14
+        ],
+        [
+          134,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          136,
+          "LOAD_METHOD",
+          "_do_propagate"
+        ],
+        [
+          138,
+          "LOAD_GLOBAL",
+          "RoutingReasonChange"
+        ],
+        [
+          140,
+          "LOAD_ATTR",
+          "DEVICE_SYNCED"
+        ],
+        [
+          142,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          144,
+          "POP_TOP",
+          null
+        ],
+        [
+          146,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          148,
+          "LOAD_METHOD",
+          "_do_propagate"
+        ],
+        [
+          150,
+          "LOAD_GLOBAL",
+          "RoutingReasonChange"
+        ],
+        [
+          152,
+          "LOAD_ATTR",
+          "CHANGE_LINK"
+        ],
+        [
+          154,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          156,
+          "POP_TOP",
+          null
+        ],
+        [
+          158,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          160,
+          "LOAD_METHOD",
+          "_update_device_routing_state"
+        ],
+        [
+          162,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          164,
+          "POP_TOP",
+          null
+        ],
+        [
+          166,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          168,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          170,
+          "STORE_ATTR",
+          "_GenericRoutingTableData__process_cyclic"
+        ],
+        [
+          172,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          174,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    },
+    {
+      "source": "antelope/components/routing/data_model/routing_model_controller.py",
+      "function": "__apply_response",
+      "source_line": 1082,
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "routing_info"
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          "bank_idx"
+        ],
+        [
+          4,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          6,
+          "STORE_FAST",
+          "out_periph_id"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "outputs"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "out_periph_id"
+        ],
+        [
+          14,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          16,
+          "STORE_FAST",
+          "output_group"
+        ],
+        [
+          18,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "routing_info"
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          "bank_configs"
+        ],
+        [
+          24,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          26,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          28,
+          "GET_ITER",
+          null
+        ],
+        [
+          30,
+          "FOR_ITER",
+          234
+        ],
+        [
+          32,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          34,
+          "STORE_FAST",
+          "out_ch_id"
+        ],
+        [
+          36,
+          "STORE_FAST",
+          "data"
+        ],
+        [
+          38,
+          "SETUP_FINALLY",
+          142
+        ],
+        [
+          40,
+          "SETUP_FINALLY",
+          62
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          "in_periph_id"
+        ],
+        [
+          46,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          48,
+          "STORE_FAST",
+          "input_group_id"
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          "in_chann"
+        ],
+        [
+          54,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          56,
+          "STORE_FAST",
+          "input_channel_id"
+        ],
+        [
+          58,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          60,
+          "JUMP_FORWARD",
+          98
+        ],
+        [
+          62,
+          "DUP_TOP",
+          null
+        ],
+        [
+          64,
+          "LOAD_GLOBAL",
+          "TypeError"
+        ],
+        [
+          66,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          68,
+          "POP_JUMP_IF_FALSE",
+          96
+        ],
+        [
+          70,
+          "POP_TOP",
+          null
+        ],
+        [
+          72,
+          "POP_TOP",
+          null
+        ],
+        [
+          74,
+          "POP_TOP",
+          null
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          78,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          80,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          82,
+          "STORE_FAST",
+          "input_group_id"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          88,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          90,
+          "STORE_FAST",
+          "input_channel_id"
+        ],
+        [
+          92,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          94,
+          "JUMP_FORWARD",
+          98
+        ],
+        [
+          96,
+          "END_FINALLY",
+          null
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          100,
+          "LOAD_ATTR",
+          "inputs"
+        ],
+        [
+          102,
+          "LOAD_FAST",
+          "input_group_id"
+        ],
+        [
+          104,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          106,
+          "STORE_FAST",
+          "input_group"
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "input_group"
+        ],
+        [
+          110,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          112,
+          "LOAD_FAST",
+          "input_channel_id"
+        ],
+        [
+          114,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          116,
+          "STORE_FAST",
+          "input_channel"
+        ],
+        [
+          118,
+          "LOAD_FAST",
+          "output_group"
+        ],
+        [
+          120,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          122,
+          "LOAD_FAST",
+          "out_ch_id"
+        ],
+        [
+          124,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          126,
+          "STORE_FAST",
+          "output_channel"
+        ],
+        [
+          128,
+          "LOAD_FAST",
+          "output_channel"
+        ],
+        [
+          130,
+          "LOAD_METHOD",
+          "link"
+        ],
+        [
+          132,
+          "LOAD_FAST",
+          "input_channel"
+        ],
+        [
+          134,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          136,
+          "POP_TOP",
+          null
+        ],
+        [
+          138,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          140,
+          "JUMP_ABSOLUTE",
+          30
+        ],
+        [
+          142,
+          "DUP_TOP",
+          null
+        ],
+        [
+          144,
+          "LOAD_GLOBAL",
+          "IndexError"
+        ],
+        [
+          146,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          148,
+          "POP_JUMP_IF_FALSE",
+          184
+        ],
+        [
+          150,
+          "POP_TOP",
+          null
+        ],
+        [
+          152,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          154,
+          "POP_TOP",
+          null
+        ],
+        [
+          156,
+          "SETUP_FINALLY",
+          172
+        ],
+        [
+          158,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          160,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          162,
+          "CALL_FINALLY",
+          172
+        ],
+        [
+          164,
+          "POP_TOP",
+          null
+        ],
+        [
+          166,
+          "JUMP_ABSOLUTE",
+          234
+        ],
+        [
+          168,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          170,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          172,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          174,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          176,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          178,
+          "END_FINALLY",
+          null
+        ],
+        [
+          180,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          182,
+          "JUMP_ABSOLUTE",
+          30
+        ],
+        [
+          184,
+          "DUP_TOP",
+          null
+        ],
+        [
+          186,
+          "LOAD_GLOBAL",
+          "Exception"
+        ],
+        [
+          188,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          190,
+          "POP_JUMP_IF_FALSE",
+          230
+        ],
+        [
+          192,
+          "POP_TOP",
+          null
+        ],
+        [
+          194,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          196,
+          "POP_TOP",
+          null
+        ],
+        [
+          198,
+          "SETUP_FINALLY",
+          218
+        ],
+        [
+          200,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          202,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          204,
+          "LOAD_GLOBAL",
+          "traceback"
+        ],
+        [
+          206,
+          "LOAD_METHOD",
+          "format_exc"
+        ],
+        [
+          208,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          210,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          212,
+          "POP_TOP",
+          null
+        ],
+        [
+          214,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          216,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          218,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          220,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          222,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          224,
+          "END_FINALLY",
+          null
+        ],
+        [
+          226,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          228,
+          "JUMP_ABSOLUTE",
+          30
+        ],
+        [
+          230,
+          "END_FINALLY",
+          null
+        ],
+        [
+          232,
+          "JUMP_ABSOLUTE",
+          30
+        ],
+        [
+          234,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          236,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    }
+  ],
+  "source_groups": [
+    {
+      "wire_index": 0,
+      "group_id": "PREAMP0",
+      "group_name": "PREAMP",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "PREAMP0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "PREAMP0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "PREAMP0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "PREAMP0CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 1,
+      "group_id": "COM_PLAY0",
+      "group_name": "COMPUTER PLAY",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "COM_PLAY0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "COM_PLAY0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "COM_PLAY0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "COM_PLAY0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "COM_PLAY0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "COM_PLAY0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "COM_PLAY0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "COM_PLAY0CH8"
+        },
+        {
+          "name": "9",
+          "uniqueid": "COM_PLAY0CH9"
+        },
+        {
+          "name": "10",
+          "uniqueid": "COM_PLAY0CH10"
+        },
+        {
+          "name": "11",
+          "uniqueid": "COM_PLAY0CH11"
+        },
+        {
+          "name": "12",
+          "uniqueid": "COM_PLAY0CH12"
+        },
+        {
+          "name": "13",
+          "uniqueid": "COM_PLAY0CH13"
+        },
+        {
+          "name": "14",
+          "uniqueid": "COM_PLAY0CH14"
+        },
+        {
+          "name": "15",
+          "uniqueid": "COM_PLAY0CH15"
+        },
+        {
+          "name": "16",
+          "uniqueid": "COM_PLAY0CH16"
+        }
+      ]
+    },
+    {
+      "wire_index": 2,
+      "group_id": "ADAT_IN0",
+      "group_name": "ADAT IN",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "ADAT_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "ADAT_IN0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "ADAT_IN0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "ADAT_IN0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "ADAT_IN0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "ADAT_IN0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "ADAT_IN0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "ADAT_IN0CH8"
+        }
+      ]
+    },
+    {
+      "wire_index": 3,
+      "group_id": "SPDIF_IN0",
+      "group_name": "SPDIF IN",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "SPDIF_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "SPDIF_IN0CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 4,
+      "group_id": "AFX_OUT0",
+      "group_name": "AFX OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "AFX_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "AFX_OUT0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "AFX_OUT0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "AFX_OUT0CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 5,
+      "group_id": "MIXER_OUT0",
+      "group_name": "LOOPBACK HP 1/MON",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT0CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 6,
+      "group_id": "MIXER_OUT1",
+      "group_name": "LOOPBACK HP 2",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT1CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT1CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 7,
+      "group_id": "MIXER_OUT2",
+      "group_name": "MIX3 L/R",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT2CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT2CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 8,
+      "group_id": "MIXER_OUT3",
+      "group_name": "MIX4 L/R",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT3CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT3CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 9,
+      "group_id": "MUTE0",
+      "group_name": "MUTE",
+      "channels": [
+        {
+          "name": "M",
+          "uniqueid": "MUTE0CH1"
+        }
+      ]
+    },
+    {
+      "wire_index": 10,
+      "group_id": "OSCILLATOR0",
+      "group_name": "OSCILLATOR",
+      "channels": [
+        {
+          "name": "O1",
+          "uniqueid": "OSCILLATOR0CH1"
+        },
+        {
+          "name": "O2",
+          "uniqueid": "OSCILLATOR0CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 11,
+      "group_id": "PREAMP_EMULATED0",
+      "group_name": "EMU MIC",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "PREAMP_EMULATED0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "PREAMP_EMULATED0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "PREAMP_EMULATED0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "PREAMP_EMULATED0CH4"
+        }
+      ]
+    }
+  ],
+  "destination_groups": [
+    {
+      "wire_index": 0,
+      "group_id": "LINE_OUT0",
+      "group_name": "LINE OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "LINE_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "LINE_OUT0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "LINE_OUT0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "LINE_OUT0CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 1,
+      "group_id": "HEADPHONES0",
+      "group_name": "HP1",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "HEADPHONES0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "HEADPHONES0CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 2,
+      "group_id": "HEADPHONES1",
+      "group_name": "HP2",
+      "channels": [
+        {
+          "name": "3",
+          "uniqueid": "HEADPHONES1CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "HEADPHONES1CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 3,
+      "group_id": "HEADPHONES2",
+      "group_name": "HP3",
+      "channels": [
+        {
+          "name": "3",
+          "uniqueid": "HEADPHONES2CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "HEADPHONES2CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 4,
+      "group_id": "HEADPHONES3",
+      "group_name": "HP4",
+      "channels": [
+        {
+          "name": "3",
+          "uniqueid": "HEADPHONES3CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "HEADPHONES3CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 5,
+      "group_id": "MONITOR0",
+      "group_name": "MONITOR",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MONITOR0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MONITOR0CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 6,
+      "group_id": "COM_REC0",
+      "group_name": "COMPUTER REC",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "COM_REC0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "COM_REC0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "COM_REC0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "COM_REC0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "COM_REC0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "COM_REC0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "COM_REC0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "COM_REC0CH8"
+        },
+        {
+          "name": "9",
+          "uniqueid": "COM_REC0CH9"
+        },
+        {
+          "name": "10",
+          "uniqueid": "COM_REC0CH10"
+        },
+        {
+          "name": "11",
+          "uniqueid": "COM_REC0CH11"
+        },
+        {
+          "name": "12",
+          "uniqueid": "COM_REC0CH12"
+        },
+        {
+          "name": "13",
+          "uniqueid": "COM_REC0CH13"
+        },
+        {
+          "name": "14",
+          "uniqueid": "COM_REC0CH14"
+        },
+        {
+          "name": "15",
+          "uniqueid": "COM_REC0CH15"
+        },
+        {
+          "name": "16",
+          "uniqueid": "COM_REC0CH16"
+        }
+      ]
+    },
+    {
+      "wire_index": 7,
+      "group_id": "ADAT_OUT0",
+      "group_name": "ADAT OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "ADAT_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "ADAT_OUT0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "ADAT_OUT0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "ADAT_OUT0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "ADAT_OUT0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "ADAT_OUT0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "ADAT_OUT0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "ADAT_OUT0CH8"
+        }
+      ]
+    },
+    {
+      "wire_index": 8,
+      "group_id": "SPDIF_OUT0",
+      "group_name": "SPDIF OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "SPDIF_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "SPDIF_OUT0CH2"
+        }
+      ]
+    },
+    {
+      "wire_index": 9,
+      "group_id": "AFX_IN0",
+      "group_name": "AFX IN",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "AFX_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "AFX_IN0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "AFX_IN0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "AFX_IN0CH4"
+        }
+      ]
+    },
+    {
+      "wire_index": 10,
+      "group_id": "MIXER_IN0",
+      "group_name": "MIX CH1",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_IN0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "MIXER_IN0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "MIXER_IN0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "MIXER_IN0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "MIXER_IN0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "MIXER_IN0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "MIXER_IN0CH8"
+        },
+        {
+          "name": "9",
+          "uniqueid": "MIXER_IN0CH9"
+        },
+        {
+          "name": "10",
+          "uniqueid": "MIXER_IN0CH10"
+        },
+        {
+          "name": "11",
+          "uniqueid": "MIXER_IN0CH11"
+        },
+        {
+          "name": "12",
+          "uniqueid": "MIXER_IN0CH12"
+        },
+        {
+          "name": "13",
+          "uniqueid": "MIXER_IN0CH13"
+        },
+        {
+          "name": "14",
+          "uniqueid": "MIXER_IN0CH14"
+        },
+        {
+          "name": "15",
+          "uniqueid": "MIXER_IN0CH15"
+        },
+        {
+          "name": "16",
+          "uniqueid": "MIXER_IN0CH16"
+        },
+        {
+          "name": "17",
+          "uniqueid": "MIXER_IN0CH17"
+        },
+        {
+          "name": "18",
+          "uniqueid": "MIXER_IN0CH18"
+        },
+        {
+          "name": "19",
+          "uniqueid": "MIXER_IN0CH19"
+        },
+        {
+          "name": "20",
+          "uniqueid": "MIXER_IN0CH20"
+        },
+        {
+          "name": "21",
+          "uniqueid": "MIXER_IN0CH21"
+        },
+        {
+          "name": "22",
+          "uniqueid": "MIXER_IN0CH22"
+        },
+        {
+          "name": "23",
+          "uniqueid": "MIXER_IN0CH23"
+        },
+        {
+          "name": "24",
+          "uniqueid": "MIXER_IN0CH24"
+        },
+        {
+          "name": "25",
+          "uniqueid": "MIXER_IN0CH25"
+        },
+        {
+          "name": "26",
+          "uniqueid": "MIXER_IN0CH26"
+        },
+        {
+          "name": "27",
+          "uniqueid": "MIXER_IN0CH27"
+        },
+        {
+          "name": "28",
+          "uniqueid": "MIXER_IN0CH28"
+        },
+        {
+          "name": "29",
+          "uniqueid": "MIXER_IN0CH29"
+        },
+        {
+          "name": "30",
+          "uniqueid": "MIXER_IN0CH30"
+        },
+        {
+          "name": "31",
+          "uniqueid": "MIXER_IN0CH31"
+        },
+        {
+          "name": "32",
+          "uniqueid": "MIXER_IN0CH32"
+        }
+      ]
+    },
+    {
+      "wire_index": 11,
+      "group_id": "MIXER_IN1",
+      "group_name": "MIX CH2",
+      "channels": [
+        {
+          "name": "33",
+          "uniqueid": "MIXER_IN1CH33"
+        },
+        {
+          "name": "34",
+          "uniqueid": "MIXER_IN1CH34"
+        },
+        {
+          "name": "35",
+          "uniqueid": "MIXER_IN1CH35"
+        },
+        {
+          "name": "36",
+          "uniqueid": "MIXER_IN1CH36"
+        },
+        {
+          "name": "37",
+          "uniqueid": "MIXER_IN1CH37"
+        },
+        {
+          "name": "38",
+          "uniqueid": "MIXER_IN1CH38"
+        },
+        {
+          "name": "39",
+          "uniqueid": "MIXER_IN1CH39"
+        },
+        {
+          "name": "40",
+          "uniqueid": "MIXER_IN1CH40"
+        },
+        {
+          "name": "41",
+          "uniqueid": "MIXER_IN1CH41"
+        },
+        {
+          "name": "42",
+          "uniqueid": "MIXER_IN1CH42"
+        },
+        {
+          "name": "43",
+          "uniqueid": "MIXER_IN1CH43"
+        },
+        {
+          "name": "44",
+          "uniqueid": "MIXER_IN1CH44"
+        },
+        {
+          "name": "45",
+          "uniqueid": "MIXER_IN1CH45"
+        },
+        {
+          "name": "46",
+          "uniqueid": "MIXER_IN1CH46"
+        },
+        {
+          "name": "47",
+          "uniqueid": "MIXER_IN1CH47"
+        },
+        {
+          "name": "48",
+          "uniqueid": "MIXER_IN1CH48"
+        },
+        {
+          "name": "49",
+          "uniqueid": "MIXER_IN1CH49"
+        },
+        {
+          "name": "50",
+          "uniqueid": "MIXER_IN1CH50"
+        },
+        {
+          "name": "51",
+          "uniqueid": "MIXER_IN1CH51"
+        },
+        {
+          "name": "52",
+          "uniqueid": "MIXER_IN1CH52"
+        },
+        {
+          "name": "53",
+          "uniqueid": "MIXER_IN1CH53"
+        },
+        {
+          "name": "54",
+          "uniqueid": "MIXER_IN1CH54"
+        },
+        {
+          "name": "55",
+          "uniqueid": "MIXER_IN1CH55"
+        },
+        {
+          "name": "56",
+          "uniqueid": "MIXER_IN1CH56"
+        },
+        {
+          "name": "57",
+          "uniqueid": "MIXER_IN1CH57"
+        },
+        {
+          "name": "58",
+          "uniqueid": "MIXER_IN1CH58"
+        },
+        {
+          "name": "59",
+          "uniqueid": "MIXER_IN1CH59"
+        },
+        {
+          "name": "60",
+          "uniqueid": "MIXER_IN1CH60"
+        },
+        {
+          "name": "61",
+          "uniqueid": "MIXER_IN1CH61"
+        },
+        {
+          "name": "62",
+          "uniqueid": "MIXER_IN1CH62"
+        },
+        {
+          "name": "63",
+          "uniqueid": "MIXER_IN1CH63"
+        },
+        {
+          "name": "64",
+          "uniqueid": "MIXER_IN1CH64"
+        }
+      ]
+    },
+    {
+      "wire_index": 12,
+      "group_id": "MIXER_IN2",
+      "group_name": "MIX CH3",
+      "channels": [
+        {
+          "name": "33",
+          "uniqueid": "MIXER_IN2CH33"
+        },
+        {
+          "name": "34",
+          "uniqueid": "MIXER_IN2CH34"
+        },
+        {
+          "name": "35",
+          "uniqueid": "MIXER_IN2CH35"
+        },
+        {
+          "name": "36",
+          "uniqueid": "MIXER_IN2CH36"
+        },
+        {
+          "name": "37",
+          "uniqueid": "MIXER_IN2CH37"
+        },
+        {
+          "name": "38",
+          "uniqueid": "MIXER_IN2CH38"
+        },
+        {
+          "name": "39",
+          "uniqueid": "MIXER_IN2CH39"
+        },
+        {
+          "name": "40",
+          "uniqueid": "MIXER_IN2CH40"
+        },
+        {
+          "name": "41",
+          "uniqueid": "MIXER_IN2CH41"
+        },
+        {
+          "name": "42",
+          "uniqueid": "MIXER_IN2CH42"
+        },
+        {
+          "name": "43",
+          "uniqueid": "MIXER_IN2CH43"
+        },
+        {
+          "name": "44",
+          "uniqueid": "MIXER_IN2CH44"
+        },
+        {
+          "name": "45",
+          "uniqueid": "MIXER_IN2CH45"
+        },
+        {
+          "name": "46",
+          "uniqueid": "MIXER_IN2CH46"
+        },
+        {
+          "name": "47",
+          "uniqueid": "MIXER_IN2CH47"
+        },
+        {
+          "name": "48",
+          "uniqueid": "MIXER_IN2CH48"
+        },
+        {
+          "name": "49",
+          "uniqueid": "MIXER_IN2CH49"
+        },
+        {
+          "name": "50",
+          "uniqueid": "MIXER_IN2CH50"
+        },
+        {
+          "name": "51",
+          "uniqueid": "MIXER_IN2CH51"
+        },
+        {
+          "name": "52",
+          "uniqueid": "MIXER_IN2CH52"
+        },
+        {
+          "name": "53",
+          "uniqueid": "MIXER_IN2CH53"
+        },
+        {
+          "name": "54",
+          "uniqueid": "MIXER_IN2CH54"
+        },
+        {
+          "name": "55",
+          "uniqueid": "MIXER_IN2CH55"
+        },
+        {
+          "name": "56",
+          "uniqueid": "MIXER_IN2CH56"
+        },
+        {
+          "name": "57",
+          "uniqueid": "MIXER_IN2CH57"
+        },
+        {
+          "name": "58",
+          "uniqueid": "MIXER_IN2CH58"
+        },
+        {
+          "name": "59",
+          "uniqueid": "MIXER_IN2CH59"
+        },
+        {
+          "name": "60",
+          "uniqueid": "MIXER_IN2CH60"
+        },
+        {
+          "name": "61",
+          "uniqueid": "MIXER_IN2CH61"
+        },
+        {
+          "name": "62",
+          "uniqueid": "MIXER_IN2CH62"
+        },
+        {
+          "name": "63",
+          "uniqueid": "MIXER_IN2CH63"
+        },
+        {
+          "name": "64",
+          "uniqueid": "MIXER_IN2CH64"
+        }
+      ]
+    },
+    {
+      "wire_index": 13,
+      "group_id": "MIXER_IN3",
+      "group_name": "MIX CH4",
+      "channels": [
+        {
+          "name": "33",
+          "uniqueid": "MIXER_IN3CH33"
+        },
+        {
+          "name": "34",
+          "uniqueid": "MIXER_IN3CH34"
+        },
+        {
+          "name": "35",
+          "uniqueid": "MIXER_IN3CH35"
+        },
+        {
+          "name": "36",
+          "uniqueid": "MIXER_IN3CH36"
+        },
+        {
+          "name": "37",
+          "uniqueid": "MIXER_IN3CH37"
+        },
+        {
+          "name": "38",
+          "uniqueid": "MIXER_IN3CH38"
+        },
+        {
+          "name": "39",
+          "uniqueid": "MIXER_IN3CH39"
+        },
+        {
+          "name": "40",
+          "uniqueid": "MIXER_IN3CH40"
+        },
+        {
+          "name": "41",
+          "uniqueid": "MIXER_IN3CH41"
+        },
+        {
+          "name": "42",
+          "uniqueid": "MIXER_IN3CH42"
+        },
+        {
+          "name": "43",
+          "uniqueid": "MIXER_IN3CH43"
+        },
+        {
+          "name": "44",
+          "uniqueid": "MIXER_IN3CH44"
+        },
+        {
+          "name": "45",
+          "uniqueid": "MIXER_IN3CH45"
+        },
+        {
+          "name": "46",
+          "uniqueid": "MIXER_IN3CH46"
+        },
+        {
+          "name": "47",
+          "uniqueid": "MIXER_IN3CH47"
+        },
+        {
+          "name": "48",
+          "uniqueid": "MIXER_IN3CH48"
+        },
+        {
+          "name": "49",
+          "uniqueid": "MIXER_IN3CH49"
+        },
+        {
+          "name": "50",
+          "uniqueid": "MIXER_IN3CH50"
+        },
+        {
+          "name": "51",
+          "uniqueid": "MIXER_IN3CH51"
+        },
+        {
+          "name": "52",
+          "uniqueid": "MIXER_IN3CH52"
+        },
+        {
+          "name": "53",
+          "uniqueid": "MIXER_IN3CH53"
+        },
+        {
+          "name": "54",
+          "uniqueid": "MIXER_IN3CH54"
+        },
+        {
+          "name": "55",
+          "uniqueid": "MIXER_IN3CH55"
+        },
+        {
+          "name": "56",
+          "uniqueid": "MIXER_IN3CH56"
+        },
+        {
+          "name": "57",
+          "uniqueid": "MIXER_IN3CH57"
+        },
+        {
+          "name": "58",
+          "uniqueid": "MIXER_IN3CH58"
+        },
+        {
+          "name": "59",
+          "uniqueid": "MIXER_IN3CH59"
+        },
+        {
+          "name": "60",
+          "uniqueid": "MIXER_IN3CH60"
+        },
+        {
+          "name": "61",
+          "uniqueid": "MIXER_IN3CH61"
+        },
+        {
+          "name": "62",
+          "uniqueid": "MIXER_IN3CH62"
+        },
+        {
+          "name": "63",
+          "uniqueid": "MIXER_IN3CH63"
+        },
+        {
+          "name": "64",
+          "uniqueid": "MIXER_IN3CH64"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Current sources come only from same-epoch routing GETs, never saved routes.",
+    "64 wire records include unused tail entries; only configured destination widths have channel identities.",
+    "AFX2DAW has no AFX_IN destination; mixer outputs are mix buses, not a single physical source.",
+    "Labels describe observed startup/reconnect routing, not a continuously polled routing matrix.",
+    "GET evidence grants no write capability."
+  ]
+}

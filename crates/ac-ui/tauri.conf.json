@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "AntelopeControl",
+  "version": "0.1.0",
+  "identifier": "com.antelopecontrol.discrete4",
+  "build": {
+    "frontendDist": "ui",
+    "devUrl": null,
+    "beforeDevCommand": "",
+    "beforeBuildCommand": "python3 ../tools/prepare_tauri_sidecar.py"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "AntelopeControl \u2014 Discrete4",
+        "width": 1680,
+        "height": 960,
+        "minWidth": 1280,
+        "minHeight": 800,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: http://asset.localhost data:; connect-src ipc: http://ipc.localhost; font-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'",
+      "dangerousDisableAssetCspModification": [
+        "script-src",
+        "style-src"
+      ]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.icns"
+    ],
+    "externalBin": [
+      "../../target/tauri-sidecars/anteloped-sidecar",
+      "../../target/tauri-sidecars/ac-afx2daw-renderer"
+    ],
+    "resources": {
+      "../../devices/discrete4/report_format.json": "devices/discrete4/report_format.json",
+      "../../LICENSE": "licenses/LICENSE",
+      "../../THIRD_PARTY_NOTICES.md": "licenses/THIRD_PARTY_NOTICES.md",
+      "../../licenses/": "licenses/third-party/"
+    },
+    "macOS": {
+      "frameworks": [],
+      "minimumSystemVersion": "14.0",
+      "entitlements": null
+    }
+  }
+}

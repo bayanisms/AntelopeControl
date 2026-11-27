@@ -1,0 +1,4704 @@
+{
+  "automatic_daw_gets": false,
+  "automatic_new_gets": false,
+  "first_free_instance": 1,
+  "hardware_io": false,
+  "meter_positions_0_to_255": [
+    1.0,
+    0.9833333333333333,
+    0.9666666666666667,
+    0.95,
+    0.9333333333333333,
+    0.9166666666666666,
+    0.9,
+    0.8833333333333333,
+    0.8666666666666667,
+    0.85,
+    0.8333333333333334,
+    0.8166666666666667,
+    0.8,
+    0.7833333333333333,
+    0.7666666666666667,
+    0.75,
+    0.7333333333333333,
+    0.7166666666666667,
+    0.7,
+    0.6833333333333333,
+    0.6666666666666666,
+    0.65,
+    0.6333333333333333,
+    0.6166666666666667,
+    0.6,
+    0.5833333333333334,
+    0.5666666666666667,
+    0.55,
+    0.5333333333333333,
+    0.5166666666666667,
+    0.5,
+    0.48333333333333334,
+    0.4666666666666667,
+    0.45,
+    0.43333333333333335,
+    0.4166666666666667,
+    0.4,
+    0.38333333333333336,
+    0.36666666666666664,
+    0.35,
+    0.3333333333333333,
+    0.31666666666666665,
+    0.3,
+    0.2833333333333333,
+    0.26666666666666666,
+    0.25,
+    0.23333333333333334,
+    0.21666666666666667,
+    0.2,
+    0.18333333333333332,
+    0.16666666666666666,
+    0.15,
+    0.13333333333333333,
+    0.11666666666666667,
+    0.1,
+    0.08333333333333333,
+    0.06666666666666667,
+    0.05,
+    0.03333333333333333,
+    0.016666666666666666,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "proofs": [
+    {
+      "function": "APeakmeterMixin",
+      "instruction_sha256": "e05e4b47f973650f431995c141cd508892d6e7d83ef4cc0337e25d74212dedef",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "APeakmeterMixin"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_NAME",
+          "PMOrientation"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "BOTTOM_TO_TOP"
+        ],
+        [
+          12,
+          "STORE_NAME",
+          "orientation"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          []
+        ],
+        [
+          16,
+          "STORE_NAME",
+          "gradient_stops"
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          20,
+          "STORE_NAME",
+          "animate"
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          60
+        ],
+        [
+          24,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          28,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          {
+            "code": "set_value",
+            "line": 456
+          }
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "APeakmeterMixin.set_value"
+        ],
+        [
+          34,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          36,
+          "STORE_NAME",
+          "set_value"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          {
+            "code": "get_value",
+            "line": 460
+          }
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          "APeakmeterMixin.get_value"
+        ],
+        [
+          42,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          44,
+          "STORE_NAME",
+          "get_value"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          {
+            "code": "get_peak_position_for",
+            "line": 463
+          }
+        ],
+        [
+          48,
+          "LOAD_CONST",
+          "APeakmeterMixin.get_peak_position_for"
+        ],
+        [
+          50,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          52,
+          "STORE_NAME",
+          "get_peak_position_for"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          {
+            "code": "clip_value",
+            "line": 470
+          }
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          "APeakmeterMixin.clip_value"
+        ],
+        [
+          58,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          60,
+          "STORE_NAME",
+          "clip_value"
+        ],
+        [
+          62,
+          "LOAD_CONST",
+          {
+            "code": "align_to_scale",
+            "line": 473
+          }
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          "APeakmeterMixin.align_to_scale"
+        ],
+        [
+          66,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          68,
+          "STORE_NAME",
+          "align_to_scale"
+        ],
+        [
+          70,
+          "LOAD_CONST",
+          {
+            "code": "normalize_value",
+            "line": 477
+          }
+        ],
+        [
+          72,
+          "LOAD_CONST",
+          "APeakmeterMixin.normalize_value"
+        ],
+        [
+          74,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          76,
+          "STORE_NAME",
+          "normalize_value"
+        ],
+        [
+          78,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          80,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/base_ui/peakmeters.pyc",
+      "module_sha256": "a7b78e91c4dd4cb6f49a374f94a1e4d0c85a23419edca71d57c05a5a8712bb1e",
+      "source_line": 448
+    },
+    {
+      "function": "APeakmeterMixin.get_peak_position_for",
+      "instruction_sha256": "ee7a99f6d05916cc8424174b29783a6fc5346911eb87b877bcbd404176593038",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "clip_value"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "db_value"
+        ],
+        [
+          6,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          8,
+          "STORE_FAST",
+          "db_value_clipped"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          12,
+          "LOAD_METHOD",
+          "align_to_scale"
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "db_value_clipped"
+        ],
+        [
+          16,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          18,
+          "UNPACK_SEQUENCE",
+          3
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "avalue"
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "min_val"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "max_val"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          28,
+          "LOAD_METHOD",
+          "normalize_value"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "avalue"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "min_val"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "max_val"
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          38,
+          "STORE_FAST",
+          "nvalue"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "nvalue"
+        ],
+        [
+          42,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/base_ui/peakmeters.pyc",
+      "module_sha256": "a7b78e91c4dd4cb6f49a374f94a1e4d0c85a23419edca71d57c05a5a8712bb1e",
+      "source_line": 463
+    },
+    {
+      "function": "APeakmeterMixin.clip_value",
+      "instruction_sha256": "7dd72def797d217f7f32e097dcbef3cd9617e07ac495aedc99c9057c958e247f",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "max"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "min_value"
+        ],
+        [
+          6,
+          "LOAD_GLOBAL",
+          "min"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "max_value"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          14,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          16,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          18,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/base_ui/peakmeters.pyc",
+      "module_sha256": "a7b78e91c4dd4cb6f49a374f94a1e4d0c85a23419edca71d57c05a5a8712bb1e",
+      "source_line": 470
+    },
+    {
+      "function": "APeakmeterMixin.align_to_scale",
+      "instruction_sha256": "403f4e4db2c0c957e5ddd4678d63be74023ac02794381e2b46a6bae97e325231",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          2,
+          "UNARY_NEGATIVE",
+          null
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "max_value"
+        ],
+        [
+          8,
+          "UNARY_NEGATIVE",
+          null
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          12,
+          "LOAD_ATTR",
+          "min_value"
+        ],
+        [
+          14,
+          "UNARY_NEGATIVE",
+          null
+        ],
+        [
+          16,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          18,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/base_ui/peakmeters.pyc",
+      "module_sha256": "a7b78e91c4dd4cb6f49a374f94a1e4d0c85a23419edca71d57c05a5a8712bb1e",
+      "source_line": 473
+    },
+    {
+      "function": "APeakmeterMixin.normalize_value",
+      "instruction_sha256": "aa233e08dc99e48723107633a4399d9ac2f6b28ceb2c3518e3885949b32253f1",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "min_value"
+        ],
+        [
+          4,
+          "BINARY_SUBTRACT",
+          null
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "max_value"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "min_value"
+        ],
+        [
+          10,
+          "BINARY_SUBTRACT",
+          null
+        ],
+        [
+          12,
+          "BINARY_TRUE_DIVIDE",
+          null
+        ],
+        [
+          14,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/base_ui/peakmeters.pyc",
+      "module_sha256": "a7b78e91c4dd4cb6f49a374f94a1e4d0c85a23419edca71d57c05a5a8712bb1e",
+      "source_line": 477
+    },
+    {
+      "function": "PeakmeterModel",
+      "instruction_sha256": "72bb95f0562085c6ecd7912b083245f92e33a92a0be4f5151fab15165da8cadd",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "PeakmeterModel"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "PREAMP"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          [
+            "peaks_preamp"
+          ]
+        ],
+        [
+          16,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          18,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "USER_BANK_A"
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          16
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          [
+            "peaks_meters"
+          ]
+        ],
+        [
+          26,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          28,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "MIXER"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          16
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          [
+            "peaks_mixer"
+          ]
+        ],
+        [
+          36,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          38,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          40,
+          "LOAD_ATTR",
+          "SPDIF_OUT"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          [
+            "peaks_spdif_out"
+          ]
+        ],
+        [
+          46,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          48,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "REVERB_IN"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          [
+            "peaks_reverb",
+            0,
+            "in_peaks"
+          ]
+        ],
+        [
+          56,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          58,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "REVERB_OUT"
+        ],
+        [
+          62,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          [
+            "peaks_reverb",
+            0,
+            "out_peaks"
+          ]
+        ],
+        [
+          66,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          68,
+          "BUILD_TUPLE",
+          6
+        ],
+        [
+          70,
+          "STORE_NAME",
+          "PM_CONFIG"
+        ],
+        [
+          72,
+          "LOAD_NAME",
+          "PMT"
+        ],
+        [
+          74,
+          "LOAD_ATTR",
+          "USER_BANK_A"
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          78,
+          "BUILD_MAP",
+          1
+        ],
+        [
+          80,
+          "STORE_NAME",
+          "DYNAMIC_BANK_MAP"
+        ],
+        [
+          82,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          84,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/models/peaks_model.pyc",
+      "module_sha256": "3b7b75745194806f2d1563fc58b6fef9eb365b6bfb7a5deb69cfab855efbdb71",
+      "source_line": 40
+    },
+    {
+      "function": "PeakmeterModel.on_cyclic_report",
+      "instruction_sha256": "70281c9ff1da0498489310a563b902e4d46d749b21c613cc31386c55f444aa90",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "PM_CONFIG"
+        ],
+        [
+          4,
+          "GET_ITER",
+          null
+        ],
+        [
+          6,
+          "FOR_ITER",
+          196
+        ],
+        [
+          8,
+          "UNPACK_SEQUENCE",
+          3
+        ],
+        [
+          10,
+          "STORE_FAST",
+          "type_"
+        ],
+        [
+          12,
+          "STORE_FAST",
+          "count"
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "report_keys"
+        ],
+        [
+          16,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "count"
+        ],
+        [
+          20,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          22,
+          "GET_ITER",
+          null
+        ],
+        [
+          24,
+          "FOR_ITER",
+          194
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "ch_idx"
+        ],
+        [
+          28,
+          "SETUP_FINALLY",
+          86
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "_nested_get"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          36,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "report_keys"
+        ],
+        [
+          40,
+          "BUILD_TUPLE_UNPACK_WITH_CALL",
+          2
+        ],
+        [
+          42,
+          "CALL_FUNCTION_EX",
+          0
+        ],
+        [
+          44,
+          "STORE_FAST",
+          "peaks"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "peaks"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          50,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          52,
+          "STORE_FAST",
+          "peak"
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          56,
+          "LOAD_METHOD",
+          "_apply_peak_value"
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "type_"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "peak"
+        ],
+        [
+          64,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          66,
+          "POP_JUMP_IF_FALSE",
+          82
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          70,
+          "LOAD_METHOD",
+          "_update_registered_peakmeter"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "type_"
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "peak"
+        ],
+        [
+          78,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          80,
+          "POP_TOP",
+          null
+        ],
+        [
+          82,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          84,
+          "JUMP_ABSOLUTE",
+          24
+        ],
+        [
+          86,
+          "DUP_TOP",
+          null
+        ],
+        [
+          88,
+          "LOAD_GLOBAL",
+          "IndexError"
+        ],
+        [
+          90,
+          "LOAD_GLOBAL",
+          "KeyError"
+        ],
+        [
+          92,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          94,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          96,
+          "POP_JUMP_IF_FALSE",
+          144
+        ],
+        [
+          98,
+          "POP_TOP",
+          null
+        ],
+        [
+          100,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          102,
+          "POP_TOP",
+          null
+        ],
+        [
+          104,
+          "SETUP_FINALLY",
+          132
+        ],
+        [
+          106,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          108,
+          "LOAD_METHOD",
+          "w"
+        ],
+        [
+          110,
+          "LOAD_CONST",
+          "{}: Can't take peak value from report: {}."
+        ],
+        [
+          112,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          114,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          116,
+          "LOAD_ATTR",
+          "__class__"
+        ],
+        [
+          118,
+          "LOAD_ATTR",
+          "__name__"
+        ],
+        [
+          120,
+          "LOAD_FAST",
+          "e"
+        ],
+        [
+          122,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          124,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          126,
+          "POP_TOP",
+          null
+        ],
+        [
+          128,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          130,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          132,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          134,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          136,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          138,
+          "END_FINALLY",
+          null
+        ],
+        [
+          140,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          142,
+          "JUMP_ABSOLUTE",
+          24
+        ],
+        [
+          144,
+          "DUP_TOP",
+          null
+        ],
+        [
+          146,
+          "LOAD_GLOBAL",
+          "Exception"
+        ],
+        [
+          148,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          150,
+          "POP_JUMP_IF_FALSE",
+          190
+        ],
+        [
+          152,
+          "POP_TOP",
+          null
+        ],
+        [
+          154,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          156,
+          "POP_TOP",
+          null
+        ],
+        [
+          158,
+          "SETUP_FINALLY",
+          178
+        ],
+        [
+          160,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          162,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          164,
+          "LOAD_GLOBAL",
+          "str"
+        ],
+        [
+          166,
+          "LOAD_FAST",
+          "e"
+        ],
+        [
+          168,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          170,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          172,
+          "POP_TOP",
+          null
+        ],
+        [
+          174,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          176,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          178,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          180,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          182,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          184,
+          "END_FINALLY",
+          null
+        ],
+        [
+          186,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          188,
+          "JUMP_ABSOLUTE",
+          24
+        ],
+        [
+          190,
+          "END_FINALLY",
+          null
+        ],
+        [
+          192,
+          "JUMP_ABSOLUTE",
+          24
+        ],
+        [
+          194,
+          "JUMP_ABSOLUTE",
+          6
+        ],
+        [
+          196,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          198,
+          "LOAD_ATTR",
+          "DYNAMIC_BANK_MAP"
+        ],
+        [
+          200,
+          "EXTENDED_ARG",
+          1
+        ],
+        [
+          202,
+          "POP_JUMP_IF_FALSE",
+          270
+        ],
+        [
+          204,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          206,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          208,
+          "LOAD_ATTR",
+          "get_device_peakmeter_bank_sources"
+        ],
+        [
+          210,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          212,
+          "STORE_FAST",
+          "bank_sources"
+        ],
+        [
+          214,
+          "LOAD_GLOBAL",
+          "time"
+        ],
+        [
+          216,
+          "LOAD_METHOD",
+          "time"
+        ],
+        [
+          218,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          220,
+          "STORE_FAST",
+          "curr_time"
+        ],
+        [
+          222,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          224,
+          "LOAD_ATTR",
+          "DYNAMIC_BANK_MAP"
+        ],
+        [
+          226,
+          "LOAD_METHOD",
+          "items"
+        ],
+        [
+          228,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          230,
+          "GET_ITER",
+          null
+        ],
+        [
+          232,
+          "FOR_ITER",
+          270
+        ],
+        [
+          234,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          236,
+          "STORE_FAST",
+          "btype"
+        ],
+        [
+          238,
+          "STORE_FAST",
+          "dev_idx"
+        ],
+        [
+          240,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          242,
+          "LOAD_METHOD",
+          "_is_sync_blocked"
+        ],
+        [
+          244,
+          "LOAD_FAST",
+          "btype"
+        ],
+        [
+          246,
+          "LOAD_FAST",
+          "curr_time"
+        ],
+        [
+          248,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          250,
+          "POP_JUMP_IF_TRUE",
+          232
+        ],
+        [
+          252,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          254,
+          "LOAD_METHOD",
+          "_set_dynamic_bank"
+        ],
+        [
+          256,
+          "LOAD_FAST",
+          "btype"
+        ],
+        [
+          258,
+          "LOAD_FAST",
+          "bank_sources"
+        ],
+        [
+          260,
+          "LOAD_FAST",
+          "dev_idx"
+        ],
+        [
+          262,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          264,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          266,
+          "POP_TOP",
+          null
+        ],
+        [
+          268,
+          "JUMP_ABSOLUTE",
+          232
+        ],
+        [
+          270,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          272,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/peakmeters/models/peakmeter_models.pyc",
+      "module_sha256": "9e6bdab46d238b4b7da8bf1de788a5e084cd90fdb19c6c83ed88756b5fdb3220",
+      "source_line": 244
+    },
+    {
+      "function": "AfxChainView.get_order_fordev",
+      "instruction_sha256": "60d096e7cc88efb1dace1d4709e259109454e7dfa5c8926afd0d511cc103c491",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "_purpose"
+        ],
+        [
+          4,
+          "LOAD_GLOBAL",
+          "AfxChainPurpose"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "INACTIVE"
+        ],
+        [
+          8,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          10,
+          "POP_JUMP_IF_FALSE",
+          16
+        ],
+        [
+          12,
+          "BUILD_LIST",
+          0
+        ],
+        [
+          14,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          {
+            "code": "<listcomp>",
+            "line": 710
+          }
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          "AfxChainView.get_order_fordev.<locals>.<listcomp>"
+        ],
+        [
+          20,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_METHOD",
+          "get_effects"
+        ],
+        [
+          26,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          28,
+          "GET_ITER",
+          null
+        ],
+        [
+          30,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          32,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/platform/chain_view.pyc",
+      "module_sha256": "4a70f13af6b58c79130e9886f638777b2868591af904e7feb974177924348a29",
+      "source_line": 706
+    },
+    {
+      "function": "allocate_effect",
+      "instruction_sha256": "44ecaef2df9c6b63b9c2305b73bf1c6496ce54429c3676359dd62c0bdecaf186",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "_get_effects"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "name_or_type_id"
+        ],
+        [
+          4,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          6,
+          "GET_ITER",
+          null
+        ],
+        [
+          8,
+          "FOR_ITER",
+          38
+        ],
+        [
+          10,
+          "STORE_FAST",
+          "instance"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "instance"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "in_use"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          18,
+          "COMPARE_OP",
+          "is"
+        ],
+        [
+          20,
+          "POP_JUMP_IF_FALSE",
+          8
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "instance"
+        ],
+        [
+          26,
+          "STORE_ATTR",
+          "in_use"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "instance"
+        ],
+        [
+          30,
+          "ROT_TWO",
+          null
+        ],
+        [
+          32,
+          "POP_TOP",
+          null
+        ],
+        [
+          34,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          36,
+          "JUMP_ABSOLUTE",
+          8
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          40,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/platform/afx_pool.pyc",
+      "module_sha256": "52dc342d7c53dc0f8bb009af9fb527268e72c59bea39eb246f37727c072f45fa",
+      "source_line": 174
+    },
+    {
+      "function": "free_effect",
+      "instruction_sha256": "3ec4d0033888c921c6f5b31db6373271e0dd7ca166879904b121d419e6918010",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          4,
+          "STORE_ATTR",
+          "in_use"
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          8,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/platform/afx_pool.pyc",
+      "module_sha256": "52dc342d7c53dc0f8bb009af9fb527268e72c59bea39eb246f37727c072f45fa",
+      "source_line": 199
+    },
+    {
+      "function": "Equalizer.bind",
+      "instruction_sha256": "42e06fa023db67403f96b7db3dec689997f4dcf051ac14a41c33d787e60f25bf",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          {
+            "code": "adapt_ftype",
+            "line": 396
+          }
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          "Equalizer.bind.<locals>.adapt_ftype"
+        ],
+        [
+          4,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          6,
+          "STORE_FAST",
+          "adapt_ftype"
+        ],
+        [
+          8,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          10,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          12,
+          "LOAD_ATTR",
+          "strips"
+        ],
+        [
+          14,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          16,
+          "GET_ITER",
+          null
+        ],
+        [
+          18,
+          "FOR_ITER",
+          90
+        ],
+        [
+          20,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "strip_id"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "strip"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          34,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "_flush_and_send_command"
+        ],
+        [
+          38,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          40,
+          "LOAD_ATTR",
+          "type_id"
+        ],
+        [
+          42,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "id"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "strip_id"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "get_freq_value"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          54,
+          "LOAD_ATTR",
+          "get_qual_value"
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          58,
+          "LOAD_ATTR",
+          "get_gain_value"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "adapt_ftype"
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "get_ftype_as_name"
+        ],
+        [
+          66,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "strip_id"
+        ],
+        [
+          70,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          72,
+          "LOAD_CLOSURE",
+          "self"
+        ],
+        [
+          74,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          {
+            "code": "<lambda>",
+            "line": 420
+          }
+        ],
+        [
+          78,
+          "LOAD_CONST",
+          "Equalizer.bind.<locals>.<lambda>"
+        ],
+        [
+          80,
+          "MAKE_FUNCTION",
+          9
+        ],
+        [
+          82,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          84,
+          "CALL_FUNCTION_KW",
+          10
+        ],
+        [
+          86,
+          "POP_TOP",
+          null
+        ],
+        [
+          88,
+          "JUMP_ABSOLUTE",
+          18
+        ],
+        [
+          90,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          92,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/equalizer.pyc",
+      "module_sha256": "0a4213e349cea8fb7aa91ed7cbb4d39a281bc826c67e303ee80e116721cad304",
+      "source_line": 394
+    },
+    {
+      "function": "Equalizer.sync",
+      "instruction_sha256": "15b68b2b8d1d886d7517f008b80766ddbe8416d1490725cc83b7ae22e8d67688",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          {
+            "code": "_adapt_ftype",
+            "line": 356
+          }
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          "Equalizer.sync.<locals>._adapt_ftype"
+        ],
+        [
+          4,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          6,
+          "STORE_DEREF",
+          "_adapt_ftype"
+        ],
+        [
+          8,
+          "LOAD_CLOSURE",
+          "_adapt_ftype"
+        ],
+        [
+          10,
+          "LOAD_CLOSURE",
+          "is_notification"
+        ],
+        [
+          12,
+          "LOAD_CLOSURE",
+          "self"
+        ],
+        [
+          14,
+          "BUILD_TUPLE",
+          3
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          {
+            "code": "set_strip",
+            "line": 365
+          }
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          "Equalizer.sync.<locals>.set_strip"
+        ],
+        [
+          20,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "set_strip"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          "biquads"
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "_bq"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "_bq"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          32,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          34,
+          "POP_JUMP_IF_FALSE",
+          70
+        ],
+        [
+          36,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "_bq"
+        ],
+        [
+          42,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          44,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          46,
+          "GET_ITER",
+          null
+        ],
+        [
+          48,
+          "FOR_ITER",
+          68
+        ],
+        [
+          50,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          52,
+          "STORE_FAST",
+          "strip_id"
+        ],
+        [
+          54,
+          "STORE_FAST",
+          "strip_state"
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "set_strip"
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "strip_id"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "strip_state"
+        ],
+        [
+          62,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          64,
+          "POP_TOP",
+          null
+        ],
+        [
+          66,
+          "JUMP_ABSOLUTE",
+          48
+        ],
+        [
+          68,
+          "JUMP_FORWARD",
+          84
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "set_strip"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          "strip_id"
+        ],
+        [
+          76,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          80,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          82,
+          "POP_TOP",
+          null
+        ],
+        [
+          84,
+          "LOAD_GLOBAL",
+          "super"
+        ],
+        [
+          86,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          88,
+          "LOAD_METHOD",
+          "sync"
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          92,
+          "LOAD_DEREF",
+          "is_notification"
+        ],
+        [
+          94,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          96,
+          "POP_TOP",
+          null
+        ],
+        [
+          98,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          100,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/equalizer.pyc",
+      "module_sha256": "0a4213e349cea8fb7aa91ed7cbb4d39a281bc826c67e303ee80e116721cad304",
+      "source_line": 355
+    },
+    {
+      "function": "AfxModelController.on_notification",
+      "instruction_sha256": "5162d09978172e60b89bd255bd7be8fb6ddb5c0863d705276f788950ddf3a35c",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "command"
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          "set_afx_bypass"
+        ],
+        [
+          4,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          6,
+          "POP_JUMP_IF_FALSE",
+          56
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "args"
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          12,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "cmd"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "cmd"
+        ],
+        [
+          18,
+          "UNPACK_SEQUENCE",
+          3
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "inst_id"
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "type_id"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "enabled"
+        ],
+        [
+          26,
+          "LOAD_GLOBAL",
+          "afx_pool"
+        ],
+        [
+          28,
+          "LOAD_METHOD",
+          "get_effect_instance"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "type_id"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "inst_id"
+        ],
+        [
+          34,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          36,
+          "STORE_FAST",
+          "effect"
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          40,
+          "LOAD_METHOD",
+          "set_bypass"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "enabled"
+        ],
+        [
+          44,
+          "UNARY_NOT",
+          null
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          48,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          50,
+          "POP_TOP",
+          null
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          54,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "command"
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          "set_afx_links"
+        ],
+        [
+          60,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          62,
+          "POP_JUMP_IF_FALSE",
+          64
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "command"
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          "set_afx_order"
+        ],
+        [
+          68,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          70,
+          "POP_JUMP_IF_FALSE",
+          150
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "args"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          76,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          78,
+          "STORE_FAST",
+          "cmd"
+        ],
+        [
+          80,
+          "LOAD_FAST",
+          "cmd"
+        ],
+        [
+          82,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          84,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          86,
+          "STORE_FAST",
+          "ch_id"
+        ],
+        [
+          88,
+          "LOAD_CONST",
+          "slots"
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "cmd"
+        ],
+        [
+          92,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          94,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          96,
+          "BUILD_MAP",
+          1
+        ],
+        [
+          98,
+          "STORE_FAST",
+          "ch_order"
+        ],
+        [
+          100,
+          "SETUP_FINALLY",
+          126
+        ],
+        [
+          102,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          104,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          106,
+          "LOAD_FAST",
+          "ch_id"
+        ],
+        [
+          108,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          110,
+          "STORE_FAST",
+          "chain"
+        ],
+        [
+          112,
+          "LOAD_FAST",
+          "chain"
+        ],
+        [
+          114,
+          "LOAD_METHOD",
+          "load_device_afx_chain"
+        ],
+        [
+          116,
+          "LOAD_FAST",
+          "ch_order"
+        ],
+        [
+          118,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          120,
+          "POP_TOP",
+          null
+        ],
+        [
+          122,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          124,
+          "JUMP_FORWARD",
+          146
+        ],
+        [
+          126,
+          "DUP_TOP",
+          null
+        ],
+        [
+          128,
+          "LOAD_GLOBAL",
+          "IndexError"
+        ],
+        [
+          130,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          132,
+          "POP_JUMP_IF_FALSE",
+          144
+        ],
+        [
+          134,
+          "POP_TOP",
+          null
+        ],
+        [
+          136,
+          "POP_TOP",
+          null
+        ],
+        [
+          138,
+          "POP_TOP",
+          null
+        ],
+        [
+          140,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          142,
+          "JUMP_FORWARD",
+          146
+        ],
+        [
+          144,
+          "END_FINALLY",
+          null
+        ],
+        [
+          146,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          148,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          150,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          152,
+          "LOAD_ATTR",
+          "_pool"
+        ],
+        [
+          154,
+          "LOAD_METHOD",
+          "items"
+        ],
+        [
+          156,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          158,
+          "GET_ITER",
+          null
+        ],
+        [
+          160,
+          "FOR_ITER",
+          212
+        ],
+        [
+          162,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          164,
+          "STORE_FAST",
+          "effect_class"
+        ],
+        [
+          166,
+          "STORE_FAST",
+          "widgets"
+        ],
+        [
+          168,
+          "LOAD_FAST",
+          "effect_class"
+        ],
+        [
+          170,
+          "LOAD_ATTR",
+          "effect_set_cmd"
+        ],
+        [
+          172,
+          "LOAD_FAST",
+          "command"
+        ],
+        [
+          174,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          176,
+          "POP_JUMP_IF_FALSE",
+          160
+        ],
+        [
+          178,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          180,
+          "LOAD_METHOD",
+          "_transform_set_to_get"
+        ],
+        [
+          182,
+          "LOAD_FAST",
+          "command"
+        ],
+        [
+          184,
+          "LOAD_FAST",
+          "args"
+        ],
+        [
+          186,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          188,
+          "STORE_FAST",
+          "configs"
+        ],
+        [
+          190,
+          "LOAD_FAST",
+          "widgets"
+        ],
+        [
+          192,
+          "LOAD_FAST",
+          "configs"
+        ],
+        [
+          194,
+          "LOAD_CONST",
+          "inst_id"
+        ],
+        [
+          196,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          198,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          200,
+          "LOAD_METHOD",
+          "sync"
+        ],
+        [
+          202,
+          "LOAD_FAST",
+          "configs"
+        ],
+        [
+          204,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          206,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          208,
+          "POP_TOP",
+          null
+        ],
+        [
+          210,
+          "JUMP_ABSOLUTE",
+          160
+        ],
+        [
+          212,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          214,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/platform/afx_model_controller.pyc",
+      "module_sha256": "28aad19bfd234e3f02669c263b47405cb039e99b755507092cc25f9809d855c5",
+      "source_line": 157
+    },
+    {
+      "function": "AfxModelController.get_device_data",
+      "instruction_sha256": "7b2ab467876e5b78555b2f248864689d48f3834ba4728812275752e2c5cfb5f9",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          "get_afx_strip_order"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "report_format"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "requests"
+        ],
+        [
+          10,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          12,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          14,
+          "POP_JUMP_IF_FALSE",
+          108
+        ],
+        [
+          16,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          22,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          24,
+          "GET_ITER",
+          null
+        ],
+        [
+          26,
+          "FOR_ITER",
+          106
+        ],
+        [
+          28,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          30,
+          "STORE_FAST",
+          "ch_id"
+        ],
+        [
+          32,
+          "STORE_FAST",
+          "w"
+        ],
+        [
+          34,
+          "SETUP_FINALLY",
+          78
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          40,
+          "LOAD_ATTR",
+          "request"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          "get_afx_strip_order"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "ch_id"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          48,
+          "LOAD_CONST",
+          [
+            "ext3",
+            "return_headers"
+          ]
+        ],
+        [
+          50,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          52,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "w"
+        ],
+        [
+          58,
+          "STORE_ATTR",
+          "linked"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "w"
+        ],
+        [
+          62,
+          "LOAD_METHOD",
+          "load_device_afx_chain"
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          68,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          70,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          72,
+          "POP_TOP",
+          null
+        ],
+        [
+          74,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          76,
+          "JUMP_ABSOLUTE",
+          26
+        ],
+        [
+          78,
+          "DUP_TOP",
+          null
+        ],
+        [
+          80,
+          "LOAD_GLOBAL",
+          "IndexError"
+        ],
+        [
+          82,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          84,
+          "POP_JUMP_IF_FALSE",
+          102
+        ],
+        [
+          86,
+          "POP_TOP",
+          null
+        ],
+        [
+          88,
+          "POP_TOP",
+          null
+        ],
+        [
+          90,
+          "POP_TOP",
+          null
+        ],
+        [
+          92,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          94,
+          "POP_TOP",
+          null
+        ],
+        [
+          96,
+          "JUMP_ABSOLUTE",
+          196
+        ],
+        [
+          98,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          100,
+          "JUMP_ABSOLUTE",
+          26
+        ],
+        [
+          102,
+          "END_FINALLY",
+          null
+        ],
+        [
+          104,
+          "JUMP_ABSOLUTE",
+          26
+        ],
+        [
+          106,
+          "JUMP_FORWARD",
+          196
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          110,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          112,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          114,
+          "LOAD_CONST",
+          "get_afx_order"
+        ],
+        [
+          116,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          118,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          120,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          122,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          124,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          126,
+          "GET_ITER",
+          null
+        ],
+        [
+          128,
+          "FOR_ITER",
+          196
+        ],
+        [
+          130,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          132,
+          "STORE_FAST",
+          "ch_id"
+        ],
+        [
+          134,
+          "STORE_FAST",
+          "ch_order"
+        ],
+        [
+          136,
+          "SETUP_FINALLY",
+          168
+        ],
+        [
+          138,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          140,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          142,
+          "LOAD_FAST",
+          "ch_id"
+        ],
+        [
+          144,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          146,
+          "STORE_FAST",
+          "afx_view"
+        ],
+        [
+          148,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          150,
+          "LOAD_FAST",
+          "afx_view"
+        ],
+        [
+          152,
+          "STORE_ATTR",
+          "linked"
+        ],
+        [
+          154,
+          "LOAD_FAST",
+          "afx_view"
+        ],
+        [
+          156,
+          "LOAD_METHOD",
+          "load_device_afx_chain"
+        ],
+        [
+          158,
+          "LOAD_FAST",
+          "ch_order"
+        ],
+        [
+          160,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          162,
+          "POP_TOP",
+          null
+        ],
+        [
+          164,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          166,
+          "JUMP_ABSOLUTE",
+          128
+        ],
+        [
+          168,
+          "DUP_TOP",
+          null
+        ],
+        [
+          170,
+          "LOAD_GLOBAL",
+          "IndexError"
+        ],
+        [
+          172,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          174,
+          "POP_JUMP_IF_FALSE",
+          192
+        ],
+        [
+          176,
+          "POP_TOP",
+          null
+        ],
+        [
+          178,
+          "POP_TOP",
+          null
+        ],
+        [
+          180,
+          "POP_TOP",
+          null
+        ],
+        [
+          182,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          184,
+          "POP_TOP",
+          null
+        ],
+        [
+          186,
+          "JUMP_ABSOLUTE",
+          196
+        ],
+        [
+          188,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          190,
+          "JUMP_ABSOLUTE",
+          128
+        ],
+        [
+          192,
+          "END_FINALLY",
+          null
+        ],
+        [
+          194,
+          "JUMP_ABSOLUTE",
+          128
+        ],
+        [
+          196,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          198,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          200,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          202,
+          "LOAD_CONST",
+          "get_afx_links"
+        ],
+        [
+          204,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          206,
+          "STORE_FAST",
+          "afx_response"
+        ],
+        [
+          208,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          210,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          212,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          214,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          216,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          218,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          220,
+          "BUILD_SLICE",
+          3
+        ],
+        [
+          222,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          224,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          226,
+          "GET_ITER",
+          null
+        ],
+        [
+          228,
+          "FOR_ITER",
+          342
+        ],
+        [
+          230,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          232,
+          "STORE_FAST",
+          "idx"
+        ],
+        [
+          234,
+          "STORE_FAST",
+          "afx_view"
+        ],
+        [
+          236,
+          "SETUP_FINALLY",
+          290
+        ],
+        [
+          238,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          240,
+          "STORE_FAST",
+          "slave"
+        ],
+        [
+          242,
+          "LOAD_FAST",
+          "afx_response"
+        ],
+        [
+          244,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          246,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          248,
+          "LOAD_CONST",
+          "linked"
+        ],
+        [
+          250,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          252,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          254,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          256,
+          "EXTENDED_ARG",
+          1
+        ],
+        [
+          258,
+          "POP_JUMP_IF_FALSE",
+          270
+        ],
+        [
+          260,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          262,
+          "LOAD_METHOD",
+          "get_afx_view_sibling"
+        ],
+        [
+          264,
+          "LOAD_FAST",
+          "afx_view"
+        ],
+        [
+          266,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          268,
+          "STORE_FAST",
+          "slave"
+        ],
+        [
+          270,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          272,
+          "LOAD_ATTR",
+          "link_afx_chain"
+        ],
+        [
+          274,
+          "LOAD_FAST",
+          "afx_view"
+        ],
+        [
+          276,
+          "LOAD_FAST",
+          "slave"
+        ],
+        [
+          278,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          280,
+          "LOAD_CONST",
+          [
+            "manual"
+          ]
+        ],
+        [
+          282,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          284,
+          "POP_TOP",
+          null
+        ],
+        [
+          286,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          288,
+          "JUMP_ABSOLUTE",
+          228
+        ],
+        [
+          290,
+          "DUP_TOP",
+          null
+        ],
+        [
+          292,
+          "LOAD_GLOBAL",
+          "Exception"
+        ],
+        [
+          294,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          296,
+          "EXTENDED_ARG",
+          1
+        ],
+        [
+          298,
+          "POP_JUMP_IF_FALSE",
+          338
+        ],
+        [
+          300,
+          "POP_TOP",
+          null
+        ],
+        [
+          302,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          304,
+          "POP_TOP",
+          null
+        ],
+        [
+          306,
+          "SETUP_FINALLY",
+          326
+        ],
+        [
+          308,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          310,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          312,
+          "LOAD_GLOBAL",
+          "traceback"
+        ],
+        [
+          314,
+          "LOAD_METHOD",
+          "format_exc"
+        ],
+        [
+          316,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          318,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          320,
+          "POP_TOP",
+          null
+        ],
+        [
+          322,
+          "POP_BLOCK",
+          null
+        ],
+        [
+          324,
+          "BEGIN_FINALLY",
+          null
+        ],
+        [
+          326,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          328,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          330,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          332,
+          "END_FINALLY",
+          null
+        ],
+        [
+          334,
+          "POP_EXCEPT",
+          null
+        ],
+        [
+          336,
+          "JUMP_ABSOLUTE",
+          228
+        ],
+        [
+          338,
+          "END_FINALLY",
+          null
+        ],
+        [
+          340,
+          "JUMP_ABSOLUTE",
+          228
+        ],
+        [
+          342,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          344,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/platform/afx_model_controller.pyc",
+      "module_sha256": "28aad19bfd234e3f02669c263b47405cb039e99b755507092cc25f9809d855c5",
+      "source_line": 194
+    }
+  ],
+  "rack_logical_hex": "700000005b0000000000000000000000d74900030003010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "rack_order": [
+    {
+      "inst": 0,
+      "type": 3
+    },
+    {
+      "inst": 1,
+      "type": 3
+    }
+  ],
+  "signed_ubyte_vectors": [
+    {
+      "field": "lf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d50915010000fc00000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": -4,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": 0,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": -4,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "lf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d50915010000ff00000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": -1,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": 0,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": -1,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "lf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d509150100000000000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": 0,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": 0,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": 0,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "lf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d509150100000400000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": 4,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": 0,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": 4,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "hf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d5091501000000fc000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": -4,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": -4,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": 0,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "hf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d5091501000000ff000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": -1,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": -1,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": 0,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "hf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d509150100000000000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": 0,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": 0,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": 0,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "hf_shelf",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d509150100000004000000",
+      "plugin": "VEQ-STU 089",
+      "request": "set_VEQ-STU 089_conf",
+      "value": 4,
+      "values": {
+        "hf_cut": 0,
+        "hf_shelf": 4,
+        "level": 0,
+        "lf_cut": 0,
+        "lf_shelf": 0,
+        "mf_freq": 0,
+        "mf_gain": 0
+      }
+    },
+    {
+      "field": "output",
+      "instance": 1,
+      "logical_hex": "70000000190000000000000000000000d5072301000000e800",
+      "plugin": "altec_436c",
+      "request": "set_altec_436c_conf",
+      "value": -24,
+      "values": {
+        "input": 0,
+        "linked": 0,
+        "output": -24,
+        "release": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "output",
+      "instance": 1,
+      "logical_hex": "70000000190000000000000000000000d5072301000000ff00",
+      "plugin": "altec_436c",
+      "request": "set_altec_436c_conf",
+      "value": -1,
+      "values": {
+        "input": 0,
+        "linked": 0,
+        "output": -1,
+        "release": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "output",
+      "instance": 1,
+      "logical_hex": "70000000190000000000000000000000d50723010000000000",
+      "plugin": "altec_436c",
+      "request": "set_altec_436c_conf",
+      "value": 0,
+      "values": {
+        "input": 0,
+        "linked": 0,
+        "output": 0,
+        "release": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "output",
+      "instance": 1,
+      "logical_hex": "70000000190000000000000000000000d50723010000001800",
+      "plugin": "altec_436c",
+      "request": "set_altec_436c_conf",
+      "value": 24,
+      "values": {
+        "input": 0,
+        "linked": 0,
+        "output": 24,
+        "release": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "bass_freq",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d5090c01fb000000000000",
+      "plugin": "helios_69",
+      "request": "set_helios_69_conf",
+      "value": -5,
+      "values": {
+        "bass_freq": -5,
+        "bass_gain": 0,
+        "gain": 0,
+        "high_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_pk": 0
+      }
+    },
+    {
+      "field": "bass_freq",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d5090c01ff000000000000",
+      "plugin": "helios_69",
+      "request": "set_helios_69_conf",
+      "value": -1,
+      "values": {
+        "bass_freq": -1,
+        "bass_gain": 0,
+        "gain": 0,
+        "high_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_pk": 0
+      }
+    },
+    {
+      "field": "bass_freq",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d5090c0100000000000000",
+      "plugin": "helios_69",
+      "request": "set_helios_69_conf",
+      "value": 0,
+      "values": {
+        "bass_freq": 0,
+        "bass_gain": 0,
+        "gain": 0,
+        "high_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_pk": 0
+      }
+    },
+    {
+      "field": "bass_freq",
+      "instance": 1,
+      "logical_hex": "700000001b0000000000000000000000d5090c0105000000000000",
+      "plugin": "helios_69",
+      "request": "set_helios_69_conf",
+      "value": 5,
+      "values": {
+        "bass_freq": 5,
+        "bass_gain": 0,
+        "gain": 0,
+        "high_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_pk": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "70000000220000000000000000000000d5100f0100000000000000000000000000e8",
+      "plugin": "neumann_w492",
+      "request": "set_neumann_w492_conf",
+      "value": -24,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "high_on": 0,
+        "hmid_freq": 0,
+        "hmid_gain": 0,
+        "hmid_on": 0,
+        "level": -24,
+        "lmid_freq": 0,
+        "lmid_gain": 0,
+        "lmid_on": 0,
+        "low_cut": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "low_on": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "70000000220000000000000000000000d5100f0100000000000000000000000000ff",
+      "plugin": "neumann_w492",
+      "request": "set_neumann_w492_conf",
+      "value": -1,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "high_on": 0,
+        "hmid_freq": 0,
+        "hmid_gain": 0,
+        "hmid_on": 0,
+        "level": -1,
+        "lmid_freq": 0,
+        "lmid_gain": 0,
+        "lmid_on": 0,
+        "low_cut": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "low_on": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "70000000220000000000000000000000d5100f010000000000000000000000000000",
+      "plugin": "neumann_w492",
+      "request": "set_neumann_w492_conf",
+      "value": 0,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "high_on": 0,
+        "hmid_freq": 0,
+        "hmid_gain": 0,
+        "hmid_on": 0,
+        "level": 0,
+        "lmid_freq": 0,
+        "lmid_gain": 0,
+        "lmid_on": 0,
+        "low_cut": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "low_on": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "70000000220000000000000000000000d5100f01000000000000000000000000000c",
+      "plugin": "neumann_w492",
+      "request": "set_neumann_w492_conf",
+      "value": 12,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "high_on": 0,
+        "hmid_freq": 0,
+        "hmid_gain": 0,
+        "hmid_on": 0,
+        "level": 12,
+        "lmid_freq": 0,
+        "lmid_gain": 0,
+        "lmid_on": 0,
+        "low_cut": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "low_on": 0
+      }
+    },
+    {
+      "field": "low_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a140100fb000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -5,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": -5,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "low_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a140100ff000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -1,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": -1,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "low_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010000000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 0,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "low_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010005000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 5,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 5,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "mid_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a1401000000fb00000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -5,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": -5,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "mid_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a1401000000ff00000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -1,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": -1,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "mid_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010000000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 0,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "mid_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010000000500000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 5,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 5,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "high_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a1401000000000000fb00",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -5,
+      "values": {
+        "high_freq": 0,
+        "high_gain": -5,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "high_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a1401000000000000ff00",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -1,
+      "values": {
+        "high_freq": 0,
+        "high_gain": -1,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "high_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010000000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 0,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "high_gain",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010000000000000500",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 5,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 5,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a140100000000000000e8",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -24,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": -24,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a140100000000000000ff",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": -1,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": -1,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a14010000000000000000",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 0,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 0,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "level",
+      "instance": 1,
+      "logical_hex": "700000001c0000000000000000000000d50a1401000000000000000c",
+      "plugin": "neumann_w495",
+      "request": "set_neumann_w495_conf",
+      "value": 12,
+      "values": {
+        "high_freq": 0,
+        "high_gain": 0,
+        "level": 12,
+        "low_freq": 0,
+        "low_gain": 0,
+        "mid_freq": 0,
+        "mid_gain": 0,
+        "mid_q": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b33010000010001006400e8",
+      "plugin": "powerex",
+      "request": "set_powerex_conf",
+      "value": -24,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": -24,
+        "range": 0,
+        "ratio": 100,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b33010000010001006400ff",
+      "plugin": "powerex",
+      "request": "set_powerex_conf",
+      "value": -1,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": -1,
+        "range": 0,
+        "ratio": 100,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b3301000001000100640000",
+      "plugin": "powerex",
+      "request": "set_powerex_conf",
+      "value": 0,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": 0,
+        "range": 0,
+        "ratio": 100,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b330100000100010064000c",
+      "plugin": "powerex",
+      "request": "set_powerex_conf",
+      "value": 12,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": 12,
+        "range": 0,
+        "ratio": 100,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b27010000010001000000e8",
+      "plugin": "powergate",
+      "request": "set_powergate_conf",
+      "value": -24,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": -24,
+        "hold": 0,
+        "range": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b27010000010001000000ff",
+      "plugin": "powergate",
+      "request": "set_powergate_conf",
+      "value": -1,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": -1,
+        "hold": 0,
+        "range": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b2701000001000100000000",
+      "plugin": "powergate",
+      "request": "set_powergate_conf",
+      "value": 0,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": 0,
+        "hold": 0,
+        "range": 0,
+        "threshold": 0
+      }
+    },
+    {
+      "field": "gain",
+      "instance": 1,
+      "logical_hex": "700000001d0000000000000000000000d50b270100000100010000000c",
+      "plugin": "powergate",
+      "request": "set_powergate_conf",
+      "value": 12,
+      "values": {
+        "attack": 1,
+        "decay": 1,
+        "gain": 12,
+        "hold": 0,
+        "range": 0,
+        "threshold": 0
+      }
+    }
+  ],
+  "version": 1,
+  "vm_calls": 3078
+}

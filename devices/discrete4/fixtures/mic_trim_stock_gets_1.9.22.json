@@ -1,0 +1,926 @@
+{
+  "version": 1,
+  "scope": {
+    "device": "Discrete4",
+    "panel_version": "1.9.22",
+    "serial": "0000000000000"
+  },
+  "evidence": "Exact archived stock HID responses, replayed offline. Not a new hardware survey or automatic-hydration/write qualification.",
+  "address_scope": "Default ext3=0 only for both GETs. Trim payload trim_id is separate from ext3.",
+  "limits": [
+    "Retain all raw mic enum bytes; no licensing/model availability inferred.",
+    "Only one trim table with four whole/fract pairs is established; no invented trim banks or SET baseline.",
+    "Stock composes whole+fract/100 internally; raw bytes do not establish an absolute dBu conversion."
+  ],
+  "captures": [
+    {
+      "path": "devices/discrete4/captures/afx-reel-qualification-20260817_225807/raw-stock-hid.jsonl",
+      "sha256": "5108506b2b0fffd1103cdcbb662f0e435423048e54c4989eee188ac0a2da6c4e",
+      "replies": {
+        "get_mic_emulations": {
+          "line": 15757,
+          "frame_sha256": "86f47bc04e405f33fbf2588ccacba367510a08f35322515429f53ad50fab9a28",
+          "decoded": [
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            },
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            },
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            },
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            }
+          ],
+          "nonzero_tail_offsets": []
+        },
+        "get_trim_configs": {
+          "line": 16552,
+          "frame_sha256": "1684fe7864e6deedb3eba4e279f7ef247a0f1ee445fdde05fb218d3147df9fc4",
+          "decoded": [
+            {
+              "trim_id": 1,
+              "control": 1,
+              "levels": [
+                {
+                  "whole": 0,
+                  "fract": 0
+                },
+                {
+                  "whole": 0,
+                  "fract": 0
+                },
+                {
+                  "whole": 0,
+                  "fract": 0
+                },
+                {
+                  "whole": 0,
+                  "fract": 0
+                }
+              ]
+            }
+          ],
+          "nonzero_tail_offsets": []
+        }
+      }
+    },
+    {
+      "path": "devices/discrete4/captures/afx-reel-qualification-20260817_225807/raw-stock-hid-set-readable.jsonl",
+      "sha256": "7e1d89feed029ecd77b5ae6838abc61d460261e69603847367b895b108cf7390",
+      "replies": {
+        "get_mic_emulations": {
+          "line": 4578,
+          "frame_sha256": "86f47bc04e405f33fbf2588ccacba367510a08f35322515429f53ad50fab9a28",
+          "decoded": [
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            },
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            },
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            },
+            {
+              "target": 0,
+              "emu_model": 0,
+              "ch_swap": 0,
+              "pattern": 50
+            }
+          ],
+          "nonzero_tail_offsets": []
+        },
+        "get_trim_configs": {
+          "line": 5391,
+          "frame_sha256": "1684fe7864e6deedb3eba4e279f7ef247a0f1ee445fdde05fb218d3147df9fc4",
+          "decoded": [
+            {
+              "trim_id": 1,
+              "control": 1,
+              "levels": [
+                {
+                  "whole": 0,
+                  "fract": 0
+                },
+                {
+                  "whole": 0,
+                  "fract": 0
+                },
+                {
+                  "whole": 0,
+                  "fract": 0
+                },
+                {
+                  "whole": 0,
+                  "fract": 0
+                }
+              ]
+            }
+          ],
+          "nonzero_tail_offsets": []
+        }
+      }
+    }
+  ],
+  "proof": [
+    {
+      "module": "antelope/components/preamps/models/mic_emulation/emulation_models.pyc",
+      "function": "EmulationModel.get_device_data",
+      "source_line": 212,
+      "module_sha256": "0ae1bc9bd3b09462497a813354f786a0703da1f5978d0d637129f57966c06926",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          "get_mic_emulations"
+        ],
+        [
+          8,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          10,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          14,
+          "POP_JUMP_IF_TRUE",
+          20
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          18,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          20,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          24,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          26,
+          "GET_ITER",
+          null
+        ],
+        [
+          28,
+          "FOR_ITER",
+          76
+        ],
+        [
+          30,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          32,
+          "STORE_FAST",
+          "ch_idx"
+        ],
+        [
+          34,
+          "STORE_FAST",
+          "ch_data"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_METHOD",
+          "_apply_channel_data"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "ch_data"
+        ],
+        [
+          44,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          46,
+          "POP_TOP",
+          null
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "_regroup_link"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "ch_data"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          "target"
+        ],
+        [
+          56,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "preamp_offset"
+        ],
+        [
+          64,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          68,
+          "LOAD_CONST",
+          [
+            "interactive"
+          ]
+        ],
+        [
+          70,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          72,
+          "POP_TOP",
+          null
+        ],
+        [
+          74,
+          "JUMP_ABSOLUTE",
+          28
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          78,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/trim/models.pyc",
+      "function": "TrimModel.get_device_data",
+      "source_line": 196,
+      "module_sha256": "6eb6a4c13cf29840b7ab2a1e1952bf6622917d1cc065ccbc26636a0c9ffb8b4b",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "_has_new_cmd"
+        ],
+        [
+          4,
+          "POP_JUMP_IF_FALSE",
+          58
+        ],
+        [
+          6,
+          "LOAD_GLOBAL",
+          "trim_data"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "TrimID"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "LINE_IN"
+        ],
+        [
+          12,
+          "LOAD_GLOBAL",
+          "trim_data"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "TrimID"
+        ],
+        [
+          16,
+          "LOAD_ATTR",
+          "LINE_OUT"
+        ],
+        [
+          18,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          20,
+          "GET_ITER",
+          null
+        ],
+        [
+          22,
+          "FOR_ITER",
+          56
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "_id"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "request"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "get_trim_configs"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "_id"
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "value"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          [
+            "ext3"
+          ]
+        ],
+        [
+          40,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          42,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          46,
+          "LOAD_METHOD",
+          "_apply_single_periphery_trim"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          50,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          52,
+          "POP_TOP",
+          null
+        ],
+        [
+          54,
+          "JUMP_ABSOLUTE",
+          22
+        ],
+        [
+          56,
+          "JUMP_FORWARD",
+          80
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          62,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          "get_trim_configs"
+        ],
+        [
+          66,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          68,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          72,
+          "LOAD_METHOD",
+          "_apply_trims"
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          76,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          78,
+          "POP_TOP",
+          null
+        ],
+        [
+          80,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          82,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "discrete4/ui/cpanel.pyc",
+      "function": "ControlPanel._setup_widgets",
+      "source_line": 287,
+      "module_sha256": "15db4e5d29ab10eb8ffbcdb7d3e302a7faabcfff9f08fbce4a0817b58eaff0f4",
+      "instructions": [
+        [
+          242,
+          "LOAD_GLOBAL",
+          "trim_models"
+        ],
+        [
+          244,
+          "LOAD_METHOD",
+          "TrimModel14to20"
+        ],
+        [
+          246,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          248,
+          "LOAD_ATTR",
+          "report_format"
+        ],
+        [
+          250,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          252,
+          "LOAD_ATTR",
+          "routing_table_model"
+        ],
+        [
+          254,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          256,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          258,
+          "STORE_ATTR",
+          "trim_model"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/trim/models.pyc",
+      "function": "TrimModel",
+      "source_line": 35,
+      "module_sha256": "6eb6a4c13cf29840b7ab2a1e1952bf6622917d1cc065ccbc26636a0c9ffb8b4b",
+      "instructions": [
+        [
+          62,
+          "LOAD_CONST",
+          [
+            1,
+            true,
+            false
+          ]
+        ],
+        [
+          64,
+          "LOAD_NAME",
+          "dict"
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          [
+            "report_format"
+          ]
+        ],
+        [
+          68,
+          "BUILD_CONST_KEY_MAP",
+          1
+        ],
+        [
+          70,
+          "LOAD_CLOSURE",
+          "__class__"
+        ],
+        [
+          72,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          {
+            "code": "__init__"
+          }
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          "TrimModel.__init__"
+        ],
+        [
+          78,
+          "MAKE_FUNCTION",
+          13
+        ],
+        [
+          80,
+          "STORE_NAME",
+          "__init__"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/trim/data.pyc",
+      "function": "TrimID",
+      "source_line": 8,
+      "module_sha256": "a9a7ec7623786c74d226af04c205a4a02eb62d980568e22979eca069e2544f1b",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "TrimID"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "MONITOR"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "LINE_OUT"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          18,
+          "STORE_NAME",
+          "LINE_IN"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          22,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/trim/models.pyc",
+      "function": "TrimModel._compose_trim_levels.<listcomp>",
+      "source_line": 97,
+      "module_sha256": "6eb6a4c13cf29840b7ab2a1e1952bf6622917d1cc065ccbc26636a0c9ffb8b4b",
+      "instructions": [
+        [
+          0,
+          "BUILD_LIST",
+          0
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          ".0"
+        ],
+        [
+          4,
+          "FOR_ITER",
+          30
+        ],
+        [
+          6,
+          "STORE_FAST",
+          "level_dict"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "level_dict"
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          "whole"
+        ],
+        [
+          12,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "level_dict"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          "fract"
+        ],
+        [
+          18,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          100
+        ],
+        [
+          22,
+          "BINARY_TRUE_DIVIDE",
+          null
+        ],
+        [
+          24,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          26,
+          "LIST_APPEND",
+          2
+        ],
+        [
+          28,
+          "JUMP_ABSOLUTE",
+          4
+        ],
+        [
+          30,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "request": "get_mic_emulations",
+      "ext2": 22,
+      "ext3": 0,
+      "body_bytes": 16,
+      "raw_response_hex": "7500000010000000160000000000000000000032000000320000003200000032000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "value": [
+        {
+          "target": 0,
+          "emu_model": 0,
+          "ch_swap": 0,
+          "pattern": 50
+        },
+        {
+          "target": 0,
+          "emu_model": 0,
+          "ch_swap": 0,
+          "pattern": 50
+        },
+        {
+          "target": 0,
+          "emu_model": 0,
+          "ch_swap": 0,
+          "pattern": 50
+        },
+        {
+          "target": 0,
+          "emu_model": 0,
+          "ch_swap": 0,
+          "pattern": 50
+        }
+      ],
+      "source": "devices/discrete4/captures/afx-reel-qualification-20260817_225807/raw-stock-hid.jsonl",
+      "source_line": 15757
+    },
+    {
+      "request": "get_trim_configs",
+      "ext2": 14,
+      "ext3": 0,
+      "body_bytes": 10,
+      "raw_response_hex": "75000000100000000e0000000000000001010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "value": [
+        {
+          "trim_id": 1,
+          "control": 1,
+          "levels": [
+            {
+              "whole": 0,
+              "fract": 0
+            },
+            {
+              "whole": 0,
+              "fract": 0
+            },
+            {
+              "whole": 0,
+              "fract": 0
+            },
+            {
+              "whole": 0,
+              "fract": 0
+            }
+          ]
+        }
+      ],
+      "source": "devices/discrete4/captures/afx-reel-qualification-20260817_225807/raw-stock-hid.jsonl",
+      "source_line": 16552
+    }
+  ]
+}

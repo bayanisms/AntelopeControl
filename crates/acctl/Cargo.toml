@@ -1,0 +1,23 @@
+[package]
+name = "acctl"
+version.workspace = true
+edition.workspace = true
+description = "CLI for Antelope Discrete control"
+
+[[bin]]
+name = "acctl"
+path = "src/main.rs"
+
+[dependencies]
+ac-device = { workspace = true }
+ac-proto = { workspace = true }
+ac-schema = { workspace = true }
+ac-ipc = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
+sha2 = { workspace = true }

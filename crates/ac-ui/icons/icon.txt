@@ -1,0 +1,1 @@
+App icon, 1024x1024. Regenerate with: python3 tools/render_app_icon.py crates/ac-ui/icons/icon.png

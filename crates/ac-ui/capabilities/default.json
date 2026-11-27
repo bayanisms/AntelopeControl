@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Main window IPC grant. Minimal by audit: core defaults only (window/app/event basics). App-defined commands registered via generate_handler are allowed for windows matched by a capability; no shell, process, filesystem, http, or other plugin permissions are granted anywhere.",
+  "windows": ["main"],
+  "local": true,
+  "permissions": ["core:default"]
+}

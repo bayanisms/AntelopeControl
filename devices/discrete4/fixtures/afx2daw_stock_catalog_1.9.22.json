@@ -1,0 +1,3889 @@
+{
+  "version": 1,
+  "panel_version": "1.9.22",
+  "effects": [
+    {
+      "automation_idx": 0,
+      "source": "antelope.ui.afx.deesser.Deesser",
+      "name": "Master De-esser",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "ctrl",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 80,
+          "initial_value": 50
+        },
+        {
+          "name": "crit_f",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 150,
+          "max_value": 20000,
+          "initial_value": 6500
+        },
+        {
+          "name": "q_factor",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 1,
+          "max_value": 400,
+          "initial_value": 71
+        },
+        {
+          "name": "filter_type",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "wd_control",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 100
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 10,
+          "max_value": 200,
+          "initial_value": 30
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 1,
+          "max_value": 200,
+          "initial_value": 10
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 10,
+          "max_value": 200,
+          "initial_value": 10
+        },
+        {
+          "name": "knee_width",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 30,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 1,
+      "source": "antelope.ui.afx.reel_to_reel.Tape",
+      "name": "Reel To Reel",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "speed",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "eq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bias",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "tape_type",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "modulation",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 20,
+          "initial_value": 0
+        },
+        {
+          "name": "hiss",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 20,
+          "initial_value": 0
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "meter_select",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "linked",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 2,
+      "source": "antelope.ui.afx.equalizer.Equalizer",
+      "name": "ClearQ",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "freq",
+          "widget": "antelope.ui.afx.equalizer.CriticalFrequencyPanLow",
+          "min_value": 20,
+          "max_value": 800,
+          "initial_value": 100
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.equalizer.GainPan",
+          "min_value": -2400,
+          "max_value": 1200,
+          "initial_value": 0
+        },
+        {
+          "name": "qual",
+          "widget": "antelope.ui.afx.equalizer.DummyQualityFactorPan",
+          "min_value": 0,
+          "max_value": 1000,
+          "initial_value": 0
+        },
+        {
+          "name": "freq",
+          "widget": "antelope.ui.afx.equalizer.CriticalFrequencyPanLow",
+          "min_value": 20,
+          "max_value": 800,
+          "initial_value": 100
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.equalizer.GainPan",
+          "min_value": -2400,
+          "max_value": 1200,
+          "initial_value": 0
+        },
+        {
+          "name": "qual",
+          "widget": "antelope.ui.afx.equalizer.QualityFactorPan",
+          "min_value": 50,
+          "max_value": 1800,
+          "initial_value": 50
+        },
+        {
+          "name": "freq",
+          "widget": "antelope.ui.afx.equalizer.CriticalFrequencyPanMid",
+          "min_value": 125,
+          "max_value": 8000,
+          "initial_value": 2000
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.equalizer.GainPan",
+          "min_value": -2400,
+          "max_value": 1200,
+          "initial_value": 0
+        },
+        {
+          "name": "qual",
+          "widget": "antelope.ui.afx.equalizer.QualityFactorPan",
+          "min_value": 50,
+          "max_value": 1800,
+          "initial_value": 50
+        },
+        {
+          "name": "freq",
+          "widget": "antelope.ui.afx.equalizer.CriticalFrequencyPanHi",
+          "min_value": 400,
+          "max_value": 20000,
+          "initial_value": 5000
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.equalizer.GainPan",
+          "min_value": -2400,
+          "max_value": 1200,
+          "initial_value": 0
+        },
+        {
+          "name": "qual",
+          "widget": "antelope.ui.afx.equalizer.QualityFactorPan",
+          "min_value": 50,
+          "max_value": 1800,
+          "initial_value": 50
+        },
+        {
+          "name": "freq",
+          "widget": "antelope.ui.afx.equalizer.CriticalFrequencyPanHi",
+          "min_value": 400,
+          "max_value": 20000,
+          "initial_value": 5000
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.equalizer.GainPan",
+          "min_value": -2400,
+          "max_value": 1200,
+          "initial_value": 0
+        },
+        {
+          "name": "qual",
+          "widget": "antelope.ui.afx.equalizer.DummyQualityFactorPan",
+          "min_value": 0,
+          "max_value": 1000,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassTextButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": [
+        [
+          "ftype",
+          "stock Equalizer filter, all five bands"
+        ]
+      ]
+    },
+    {
+      "automation_idx": 3,
+      "source": "antelope.ui.afx.compressor.Compressor",
+      "name": "PowerFFC",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "attack",
+          "widget": "antelope.ui.afx.compressor.AttackPan",
+          "min_value": 100,
+          "max_value": 150000,
+          "initial_value": 100
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.afx.compressor.ReleasePan",
+          "min_value": 1000,
+          "max_value": 600000,
+          "initial_value": 1000
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.afx.compressor.RatioPan",
+          "min_value": 100,
+          "max_value": 2000,
+          "initial_value": 100
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.compressor.CompressorSlider",
+          "min_value": 0,
+          "max_value": 2400,
+          "initial_value": 0
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.afx.compressor.ThreshPan",
+          "min_value": 0,
+          "max_value": 80,
+          "initial_value": 0
+        },
+        {
+          "name": "knee",
+          "widget": "antelope.ui.afx.compressor.KneePan",
+          "min_value": 0,
+          "max_value": 30,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassTextButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": [
+        [
+          "taw",
+          "antelope.ui.afx.compressor.TawCombo is not a ValueManipulatorMixin"
+        ]
+      ]
+    },
+    {
+      "automation_idx": 4,
+      "source": "antelope.ui.afx.powergate.PowerGate",
+      "name": "PowerGate",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 120,
+          "initial_value": 90
+        },
+        {
+          "name": "range",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 20,
+          "initial_value": 0
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 1,
+          "max_value": 750,
+          "initial_value": 100
+        },
+        {
+          "name": "decay",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 1,
+          "max_value": 1000,
+          "initial_value": 50
+        },
+        {
+          "name": "hold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5000,
+          "initial_value": 0
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 5,
+      "source": "antelope.ui.afx.powerex.PowerEx",
+      "name": "PowerEx",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 80,
+          "initial_value": 20
+        },
+        {
+          "name": "range",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 80,
+          "initial_value": 0
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 1,
+          "max_value": 750,
+          "initial_value": 100
+        },
+        {
+          "name": "decay",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 1,
+          "max_value": 1000,
+          "initial_value": 50
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 100,
+          "max_value": 2000,
+          "initial_value": 100
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 6,
+      "source": "antelope.ui.afx.pultecs.PultecEQP",
+      "name": "VEQ-1A",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "low_boost",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "low_atten",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 0
+        },
+        {
+          "name": "high_boost",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "high_atten",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "bandwidth",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "atten_sel",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 7,
+      "source": "antelope.ui.afx.pultecs.PultecMEQ",
+      "name": "VMEQ-5",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "mid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "mid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hi_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "hi_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 8,
+      "source": "antelope.ui.afx.pultecs.PultecHLF",
+      "name": "VEQ-HLF",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "high_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 10
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 9,
+      "source": "antelope.ui.afx.neve.Neve1073",
+      "name": "BAE-1073",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -20,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "high_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 16,
+          "initial_value": 8
+        },
+        {
+          "name": "peak_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 0
+        },
+        {
+          "name": "peak_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 16,
+          "initial_value": 8
+        },
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 16,
+          "initial_value": 8
+        },
+        {
+          "name": "high_pass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "phase_inv",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 10,
+      "source": "antelope.ui.afx.neve.Neve1023",
+      "name": "BAE-1023",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -20,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "peak_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 11,
+          "initial_value": 0
+        },
+        {
+          "name": "peak_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "high_pass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "phase_inv",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 11,
+      "source": "antelope.ui.afx.neve.Neve1084",
+      "name": "BAE-1084",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -20,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "peak_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 0
+        },
+        {
+          "name": "peak_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "high_pass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "low_pass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "hi_q",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "phase_inv",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 12,
+      "source": "antelope.ui.afx.api.Api550",
+      "name": "VEQ-55A",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -48,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 2
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "mid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 2
+        },
+        {
+          "name": "mid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 2
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "low_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "high_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bandpass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 13,
+      "source": "antelope.ui.afx.api.Api550B",
+      "name": "VEQ-55B",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -48,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 2
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "lmid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 2
+        },
+        {
+          "name": "lmid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "hmid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 2
+        },
+        {
+          "name": "hmid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 2
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "low_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "high_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 14,
+      "source": "antelope.ui.afx.helios.Helios69",
+      "name": "UK-69",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "bass_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -5,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "bass_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "mid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 8,
+          "initial_value": 4
+        },
+        {
+          "name": "mid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid_pk",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 15,
+      "source": "antelope.ui.afx.lang.LangPeq2",
+      "name": "Lang-PEQ2",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "lf_boost_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 7,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_boost_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_drop_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_drop_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_bandwidth",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_boost_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 7,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_boost_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_drop_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_drop_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 16,
+      "source": "antelope.ui.afx.neumann.NeumannPev",
+      "name": "NEU-PEV",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -5,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "pres_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "pres_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 3
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -5,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 17,
+      "source": "antelope.ui.afx.neumann.NeumannW492",
+      "name": "NEU-W492",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "low_on",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lmid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmid_on",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hmid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmid_on",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "high_on",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 18,
+      "source": "antelope.ui.afx.neumann.NeumannW495",
+      "name": "NEU-W495",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 1
+        },
+        {
+          "name": "low_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -5,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "mid_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "mid_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -5,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "mid_q",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 1
+        },
+        {
+          "name": "high_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 1
+        },
+        {
+          "name": "high_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -5,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 19,
+      "source": "antelope.ui.afx.ssl.SslPink",
+      "name": "VEQ-4K PINK",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "lf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 20,
+      "source": "antelope.ui.afx.ssl.SslOrange",
+      "name": "VEQ-4K ORANGE",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "lf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 21,
+      "source": "antelope.ui.afx.ssl.SslBlack",
+      "name": "VEQ-4K BLACK",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "lf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 22,
+      "source": "antelope.ui.afx.ssl.SslBrown",
+      "name": "VEQ-4K BROWN",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "lf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_qual",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_bell",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 23,
+      "source": "antelope.ui.afx.studer.Studer900",
+      "name": "VEQ-STU 900",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hi_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 100
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "lmf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 24,
+      "source": "antelope.ui.afx.studer.Studer169",
+      "name": "VEQ-STU 169",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "hpf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 25,
+      "source": "antelope.ui.afx.studer.Studer089",
+      "name": "VEQ-STU 089",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "lf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -4,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_shelf",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -4,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "mf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 6,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 26,
+      "source": "antelope.ui.afx.harrison.Harrison32C",
+      "name": "VEQ-HA32C",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "low_cut_enable",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "low_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hi_cut_enable",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hi_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 100
+        },
+        {
+          "name": "lf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "lf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "lmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hmf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hmf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "hf_freq",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "hf_switch",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 27,
+      "source": "antelope.ui.afx.uad.Uad1176",
+      "name": "FET-A76",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 60,
+          "initial_value": 32
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 60,
+          "initial_value": 46
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 78
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 21
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 15,
+          "initial_value": 1
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 28,
+      "source": "antelope.ui.afx.dbx.Dbx903",
+      "name": "X903",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 82
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 60,
+          "initial_value": 50
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 29,
+      "source": "antelope.ui.afx.dbx.Dbx160",
+      "name": "VCA160",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "compression",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 60,
+          "initial_value": 21
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 57
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 30,
+      "source": "antelope.ui.afx.liverpool.Liverpool",
+      "name": "Liverpool",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 34
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 5
+        },
+        {
+          "name": "recovery",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 2
+        },
+        {
+          "name": "linked",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 31,
+      "source": "antelope.ui.afx.gyratec.GyratecX",
+      "name": "Gyratec X",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 59
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 31
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 69
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 31
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 58
+        },
+        {
+          "name": "linked",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 32,
+      "source": "antelope.ui.afx.tube.Tube176",
+      "name": "Tube 176",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 56
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 1
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 31
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 33,
+      "source": "antelope.ui.afx.staylevin.StayLevin",
+      "name": "Stay-Levin",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 9
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 32
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 2
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 34,
+      "source": "antelope.ui.afx.altecs.Altec436C",
+      "name": "ALT-436C",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 27
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 69
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": -24,
+          "max_value": 24,
+          "initial_value": 0
+        },
+        {
+          "name": "linked",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 35,
+      "source": "antelope.ui.afx.summit.Summit100A",
+      "name": "SMT-100A",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 44
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 1
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 2
+        },
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 36,
+      "source": "antelope.ui.afx.uad.Uad1178",
+      "name": "FET-A78",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 60,
+          "initial_value": 35
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 60,
+          "initial_value": 38
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 81
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 18
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 15,
+          "initial_value": 1
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 37,
+      "source": "antelope.ui.afx.rca.Ba6a",
+      "name": "BA-6A",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 21
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 2
+        },
+        {
+          "name": "linked",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 38,
+      "source": "antelope.ui.afx.tubechild.Tubechild670",
+      "name": "Tubechild670",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 25
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 49
+        },
+        {
+          "name": "time_const",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 47
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 39,
+      "source": "antelope.ui.afx.impresser.Impresser",
+      "name": "Impresser",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "input",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 69
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 29
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 69
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 31
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 7,
+          "initial_value": 3
+        },
+        {
+          "name": "high_pass_filter",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "band_pass_filter",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 10,
+          "initial_value": 0
+        },
+        {
+          "name": "distortion",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "british_mode",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "linked",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 40,
+      "source": "antelope.ui.afx.neve.BAE10DCF",
+      "name": "BAE10DCF",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "output_gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 20,
+          "initial_value": 2
+        },
+        {
+          "name": "attack",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 3
+        },
+        {
+          "name": "release",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "ratio",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 3
+        },
+        {
+          "name": "threshold",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 15,
+          "initial_value": 10
+        },
+        {
+          "name": "high_pass_filter",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 4,
+          "initial_value": 0
+        },
+        {
+          "name": "threshold_lim",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 21,
+          "initial_value": 16
+        },
+        {
+          "name": "release_lim",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 5,
+          "initial_value": 0
+        },
+        {
+          "name": "comp_on",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 1
+        },
+        {
+          "name": "limiter_on",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 41,
+      "source": "antelope.ui.afx.gyratec.GyratecIX",
+      "name": "Gyratec IX",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 59
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 59
+        },
+        {
+          "name": "phase",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 1
+        },
+        {
+          "name": "low_cut",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 42,
+      "source": "antelope.ui.afx.telefunken.TelefunkenV76",
+      "name": "VPA 76",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 0
+        },
+        {
+          "name": "shelf_filter",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "high_pass_filter",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 3,
+          "initial_value": 0
+        },
+        {
+          "name": "out_vol",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 43,
+      "source": "antelope.ui.afx.neve.Neve1073MP",
+      "name": "BAE-1073MP",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "output",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "impedance",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 44,
+      "source": "antelope.ui.afx.chandler.Rd47",
+      "name": "RD-47",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 10,
+          "max_value": 100,
+          "initial_value": 55
+        },
+        {
+          "name": "trim",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 10,
+          "max_value": 100,
+          "initial_value": 55
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 45,
+      "source": "antelope.ui.afx.rca.Ba31",
+      "name": "BA-31",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "gain",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 10,
+          "max_value": 100,
+          "initial_value": 55
+        },
+        {
+          "name": "trim",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 10,
+          "max_value": 100,
+          "initial_value": 55
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.base.EffectValueContainer",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "automation_idx": 46,
+      "source": "antelope.ui.afx.guitar_amp.GuitarAmp",
+      "name": "Guitar Amp",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.DarkfaceKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mode1",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.DarkfaceBrightButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.DarkfaceKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.DarkfaceKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.DarkfaceKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpPointerKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "presence",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpPointerKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpPointerKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpPointerKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.ModernKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "presence",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.ModernKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.ModernKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.ModernKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.ModernKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.ModernKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mode1",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitchThreeWay",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "presence",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "presence",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "presence",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.Rock75Knob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "boost",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpJazzKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpJazzKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpJazzKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpJazzKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpJazzKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpJazzKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mode2",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.MarcusIIShiftButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode3",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.MarcusIIShiftButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode4",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode5",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode2",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpPointerKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpPointerKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.OverangeKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.OverangeKnobSmall",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.OverangeKnobSmall",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.OverangeKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.OverangeKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "gain",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BurnSphereKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BurnSphereKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BurnSphereKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BurnSphereKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "presence",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BurnSphereKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BurnSphereKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mode1",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode2",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "volume",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "treble",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mid",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "bass",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrKnob",
+          "min_value": 0,
+          "max_value": 100,
+          "initial_value": 50
+        },
+        {
+          "name": "mode1",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.GuitarAmpModeSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode2",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrSwitch",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "mode3",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrSwitchThreeWay",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "mode4",
+          "widget": "antelope.ui.afx.models.guitar_amp_models.BassSuperTubeVrSwitchThreeWay",
+          "min_value": 0,
+          "max_value": 2,
+          "initial_value": 0
+        },
+        {
+          "name": "Darkface 65 (US).bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Top30 (UK) Bright.bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Modern (US) CH3.bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Plexi 59 (UK).bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Rock 22.10 (UK).bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Rock 75 (UK).bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Marcus II (US) Lead.bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Tweed Deluxe (US).bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Overange 120 (UK).bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "BurnSphere (DE) Lead.bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "Bass SuperTube VR.bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": [
+        [
+          "level/model_selector",
+          "stock GuitarAmp enumerates model controls and model bypasses only"
+        ]
+      ]
+    },
+    {
+      "automation_idx": 47,
+      "source": "antelope.ui.afx.guitar_cab.GuitarCab",
+      "name": "Guitar Cabinet",
+      "max_instances": 16,
+      "parameters": [
+        {
+          "name": "mic_a_vol",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarMicKnob",
+          "min_value": -60,
+          "max_value": 0,
+          "initial_value": 0
+        },
+        {
+          "name": "mic_b_vol",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarMicKnob",
+          "min_value": -60,
+          "max_value": 0,
+          "initial_value": 0
+        },
+        {
+          "name": "rear_mic_vol",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarMicKnob",
+          "min_value": -60,
+          "max_value": 0,
+          "initial_value": 0
+        },
+        {
+          "name": "45_mic_vol",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarMicKnob",
+          "min_value": -60,
+          "max_value": 0,
+          "initial_value": 0
+        },
+        {
+          "name": "mic_b_phase_inv",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarCabButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "respire",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarCabButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "hpf",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarCabButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "lpf",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarCabButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        },
+        {
+          "name": "level",
+          "widget": "antelope.ui.afx.guitar_cab.GuitarCabLevelSlider",
+          "min_value": -48,
+          "max_value": 12,
+          "initial_value": 0
+        },
+        {
+          "name": "bypass",
+          "widget": "antelope.ui.afx.widgets.common.AfxBypassButton",
+          "min_value": 0,
+          "max_value": 1,
+          "initial_value": 0
+        }
+      ],
+      "excluded": [
+        [
+          "cabinet_sel",
+          "antelope.ui.afx.guitar_cab.CabinetCombobox is not a ValueManipulatorMixin"
+        ],
+        [
+          "mic_a_sel",
+          "antelope.ui.afx.guitar_cab.CabinetCombobox is not a ValueManipulatorMixin"
+        ],
+        [
+          "mic_b_sel",
+          "antelope.ui.afx.guitar_cab.CabinetCombobox is not a ValueManipulatorMixin"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+.DS_Store
+.idea
+.vscode
+*.swp
+/devices/**/*.local.json
+/.claude/
+**/.preview-tmp/
+/default.tar.gz
+/licenses/dependencies.txt
+
+/crates/ac-ui/gen/

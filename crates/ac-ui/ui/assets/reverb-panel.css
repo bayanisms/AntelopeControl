@@ -1,0 +1,39 @@
+.modal.reverb-modal{width:min(1080px,96vw);max-width:1080px}.reverb-editor{font-size:12px;min-width:0}.reverb-preset-row{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.reverb-editor label{display:block;min-width:0}.reverb-editor select{max-width:100%;display:block;min-height:30px}.reverb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0}.reverb-grid>label,.reverb-grid fieldset{padding:10px;border:1px solid var(--border,#444);border-radius:5px;min-width:0}.reverb-grid input[type=range]{width:100%;display:block;margin:10px 0 2px;accent-color:var(--accent,#dcac5b)}.reverb-editor output{float:right;font-family:monospace;color:var(--accent,#dcac5b);margin-left:8px}.reverb-editor fieldset label{margin-bottom:10px}.reverb-editor legend{font-weight:600;line-height:1.4;overflow-wrap:anywhere}.reverb-editor .reverb-check{display:flex;align-items:center;gap:8px;white-space:nowrap}.reverb-editor summary{cursor:pointer;font-weight:600;margin-top:16px}.reverb-editor pre{white-space:pre-wrap;font-size:11px;max-height:120px;overflow:auto}.reverb-editor button{min-height:30px;padding:4px 10px}.reverb-editor p{margin:8px 0;line-height:1.5}@media(max-width:760px){.reverb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.reverb-grid{grid-template-columns:1fr}}
+.reverb-editor .verb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Procedural reverb faceplate; every overlay is placed in faceplate percentages. */
+.reverb-editor .verb-face{position:relative;width:100%;aspect-ratio:1816/430;container-type:inline-size;background:linear-gradient(180deg,#ffffff1a,#fff0 36%,#00000047),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.22' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeDiffuseLighting surfaceScale='1.4' diffuseConstant='1.22' lighting-color='%232b2d31'%3E%3CfeDistantLight azimuth='225' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23f)'/%3E%3C/svg%3E") 0 0/256px,#2b2d31;box-shadow:inset 0 0 0 1px #0a0a0b,inset 0 2px 0 #ffffff24,0 2px 6px #0009;border-radius:2px;margin:4px 0 12px;user-select:none}
+.reverb-editor .verb-face::before{content:"AURAVERB";position:absolute;left:3%;top:6.4%;font:700 1.7cqw/1 'Avenir Next Condensed','Avenir Next','Arial Narrow',sans-serif;letter-spacing:.2em;color:#ece4d0}
+.reverb-editor .verb-face.is-off{filter:saturate(.45) brightness(.72)}
+.reverb-editor .verb-face>*{position:absolute;margin:0}
+.reverb-editor .verb-pots{inset:0;margin:0;pointer-events:none}
+.reverb-editor .verb-pot{position:absolute;top:28.6%;width:7.93%;aspect-ratio:1;transform:translateX(-50%);pointer-events:auto}
+.reverb-editor .verb-dial{position:absolute;inset:0;display:block;background:radial-gradient(circle,#17181a 0 52%,#6c6f72 54%,#d4d6d7 57%,#77797c 61%,#0000 63%),repeating-conic-gradient(#0000 0 3deg,#0000008c 3deg 6deg),radial-gradient(circle at 40% 32%,#5a5b60,#1b1c1f 66%,#08080a);box-shadow:0 0 0 1px #000,0 .3cqw .7cqw #000b;cursor:ns-resize;touch-action:none;border-radius:50%}
+.reverb-editor .verb-ptr{position:absolute;inset:0;background:linear-gradient(#ece4d0,#ece4d0) center top/.28cqw 18% no-repeat;pointer-events:none}
+.reverb-editor .verb-pot .verb-sr{top:calc(100% + .55cqw);left:50%;width:10.6cqw;height:auto;overflow:visible;clip-path:none;transform:translateX(-50%);white-space:normal;text-align:center;font:600 1cqw/1.2 'Avenir Next Condensed','Avenir Next','Arial Narrow',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ece4d0}
+.reverb-editor .verb-dial output{float:none;position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;font:600 1cqw/1 ui-monospace,Menlo,monospace;color:#ffb347;text-shadow:0 0 .35cqw #ff8a1c99;pointer-events:none;white-space:nowrap}
+.reverb-editor .verb-pot input{position:absolute;inset:auto 0 0;width:100%;height:1px;opacity:0;margin:0;pointer-events:none}
+.reverb-editor .verb-pot:focus-within .verb-dial{outline:2px solid #ffb347;outline-offset:2px}
+.reverb-editor .verb-pot:has(input:disabled) .verb-dial{cursor:default;opacity:.55}
+.reverb-editor .verb-preset{left:40.86%;top:5.35%;width:18.23%;height:10%}
+.reverb-editor .verb-preset select{width:100%;height:100%;min-height:0;max-width:none;padding:0 .8cqw;background:linear-gradient(#150e06,#0d0803);color:#ffb347;border:0;border-radius:1px;box-shadow:inset 0 0 0 1px #000,0 1px 0 #ffffff24;font:600 1.15cqw/1 ui-monospace,Menlo,monospace;text-shadow:0 0 .35cqw #ff8a1c99;text-align:center;text-align-last:center;cursor:pointer}
+.reverb-editor .verb-room{left:41.63%;top:85.81%;width:16.74%;height:7.67%;display:flex;align-items:center;justify-content:center;background:linear-gradient(#150e06,#0d0803);border-radius:1px;box-shadow:inset 0 0 0 1px #000,0 1px 0 #ffffff24;color:#ffb347;font:600 1.05cqw/1 ui-monospace,Menlo,monospace;text-shadow:0 0 .35cqw #ff8a1c99;white-space:nowrap;overflow:hidden;line-height:1}
+.reverb-editor .verb-art-btn{top:6.3%;width:4.4%;height:7.9%;min-height:0;padding:0;border:1px solid #070708;border-radius:2px;background:linear-gradient(180deg,#46484d,#2a2b2f 60%,#1d1e21);box-shadow:inset 0 1px 0 #ffffff2e,0 1px 2px #0009;color:#ece4d0;font:600 .95cqw/1 'Avenir Next Condensed','Avenir Next','Arial Narrow',sans-serif;letter-spacing:.08em;cursor:pointer}
+.reverb-editor .verb-load{left:60%}
+.reverb-editor .verb-load::before{content:"LOAD"}
+.reverb-editor .verb-art-btn:active{background:linear-gradient(180deg,#1d1e21,#2a2b2f);box-shadow:inset 0 1px 2px #000a}
+.reverb-editor .verb-save{left:65%}
+.reverb-editor .verb-save::before{content:"SAVE"}
+.reverb-editor .verb-art-btn:disabled{opacity:.45;cursor:default}
+.reverb-editor .verb-meters{left:70.2%;top:5.35%;width:17%;height:10%;display:flex;align-items:center;gap:.5cqw;padding:0 .5cqw;box-sizing:border-box;background:linear-gradient(#150e06,#0d0803);border-radius:1px;box-shadow:inset 0 0 0 1px #000,0 1px 0 #ffffff24}
+.reverb-editor .verb-meter-label{font:600 .85cqw/1 'Avenir Next Condensed','Avenir Next','Arial Narrow',sans-serif;letter-spacing:.06em;color:#ece4d0}
+.reverb-editor .verb-meter-pair{flex:1;min-width:0;display:flex;flex-direction:column;gap:.22cqw}
+.reverb-editor .verb-meter{position:relative;display:block;height:.62cqw;overflow:hidden;background:linear-gradient(90deg,#3fae55 0 58%,#e8b43a 58% 79%,#d84a32 79%)}
+.reverb-editor .verb-meter i{position:absolute;inset:0;background:#120c05;transform:scaleX(1);transform-origin:right;transition:transform 60ms linear}
+.reverb-editor .verb-switch{left:88%;top:4.2%;width:8.26%;height:10.23%;cursor:pointer}
+.reverb-editor .verb-switch input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.reverb-editor .verb-switch-art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:1px solid #070708;border-radius:2px;background:linear-gradient(180deg,#34302a,#1c1a16);box-shadow:inset 0 1px 0 #ffffff1f,0 1px 2px #0009;color:#8d8678;font:700 1.05cqw/1 'Avenir Next Condensed','Avenir Next','Arial Narrow',sans-serif;letter-spacing:.1em;pointer-events:none}
+.reverb-editor .verb-switch-art::before{content:"OFF"}
+.reverb-editor .verb-switch input:checked+.verb-switch-art{background:linear-gradient(180deg,#ffc266,#e8922a);color:#2a1705;box-shadow:inset 0 1px 0 #ffffff66,0 0 .7cqw #ff9a2e99}
+.reverb-editor .verb-switch input:checked+.verb-switch-art::before{content:"ON"}
+.reverb-editor .verb-switch input:indeterminate+.verb-switch-art,.reverb-editor .verb-switch input:disabled+.verb-switch-art{opacity:.5}
+.reverb-editor .verb-switch:focus-within{outline:2px solid #ffb347;outline-offset:2px;border-radius:3px}

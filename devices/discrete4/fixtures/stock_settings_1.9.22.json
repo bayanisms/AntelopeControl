@@ -1,0 +1,6331 @@
+{
+  "automatic_daw_gets": false,
+  "automatic_new_gets": false,
+  "hardware_io": false,
+  "line_mute_vectors": [
+    {
+      "logical_hex": "70000000130000000000000000000000480500",
+      "muted": false,
+      "output": 5
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000480501",
+      "muted": true,
+      "output": 5
+    }
+  ],
+  "line_volume_vectors": [
+    {
+      "attenuation_db": 0,
+      "logical_hex": "70000000130000000000000000000000470500",
+      "output": 5
+    },
+    {
+      "attenuation_db": 1,
+      "logical_hex": "70000000130000000000000000000000470501",
+      "output": 5
+    },
+    {
+      "attenuation_db": 2,
+      "logical_hex": "70000000130000000000000000000000470502",
+      "output": 5
+    },
+    {
+      "attenuation_db": 3,
+      "logical_hex": "70000000130000000000000000000000470503",
+      "output": 5
+    },
+    {
+      "attenuation_db": 4,
+      "logical_hex": "70000000130000000000000000000000470504",
+      "output": 5
+    },
+    {
+      "attenuation_db": 5,
+      "logical_hex": "70000000130000000000000000000000470505",
+      "output": 5
+    },
+    {
+      "attenuation_db": 6,
+      "logical_hex": "70000000130000000000000000000000470506",
+      "output": 5
+    },
+    {
+      "attenuation_db": 7,
+      "logical_hex": "70000000130000000000000000000000470507",
+      "output": 5
+    },
+    {
+      "attenuation_db": 8,
+      "logical_hex": "70000000130000000000000000000000470508",
+      "output": 5
+    },
+    {
+      "attenuation_db": 9,
+      "logical_hex": "70000000130000000000000000000000470509",
+      "output": 5
+    },
+    {
+      "attenuation_db": 10,
+      "logical_hex": "7000000013000000000000000000000047050a",
+      "output": 5
+    },
+    {
+      "attenuation_db": 11,
+      "logical_hex": "7000000013000000000000000000000047050b",
+      "output": 5
+    },
+    {
+      "attenuation_db": 12,
+      "logical_hex": "7000000013000000000000000000000047050c",
+      "output": 5
+    },
+    {
+      "attenuation_db": 13,
+      "logical_hex": "7000000013000000000000000000000047050d",
+      "output": 5
+    },
+    {
+      "attenuation_db": 14,
+      "logical_hex": "7000000013000000000000000000000047050e",
+      "output": 5
+    },
+    {
+      "attenuation_db": 15,
+      "logical_hex": "7000000013000000000000000000000047050f",
+      "output": 5
+    },
+    {
+      "attenuation_db": 16,
+      "logical_hex": "70000000130000000000000000000000470510",
+      "output": 5
+    },
+    {
+      "attenuation_db": 17,
+      "logical_hex": "70000000130000000000000000000000470511",
+      "output": 5
+    },
+    {
+      "attenuation_db": 18,
+      "logical_hex": "70000000130000000000000000000000470512",
+      "output": 5
+    },
+    {
+      "attenuation_db": 19,
+      "logical_hex": "70000000130000000000000000000000470513",
+      "output": 5
+    },
+    {
+      "attenuation_db": 20,
+      "logical_hex": "70000000130000000000000000000000470514",
+      "output": 5
+    },
+    {
+      "attenuation_db": 21,
+      "logical_hex": "70000000130000000000000000000000470515",
+      "output": 5
+    },
+    {
+      "attenuation_db": 22,
+      "logical_hex": "70000000130000000000000000000000470516",
+      "output": 5
+    },
+    {
+      "attenuation_db": 23,
+      "logical_hex": "70000000130000000000000000000000470517",
+      "output": 5
+    },
+    {
+      "attenuation_db": 24,
+      "logical_hex": "70000000130000000000000000000000470518",
+      "output": 5
+    },
+    {
+      "attenuation_db": 25,
+      "logical_hex": "70000000130000000000000000000000470519",
+      "output": 5
+    },
+    {
+      "attenuation_db": 26,
+      "logical_hex": "7000000013000000000000000000000047051a",
+      "output": 5
+    },
+    {
+      "attenuation_db": 27,
+      "logical_hex": "7000000013000000000000000000000047051b",
+      "output": 5
+    },
+    {
+      "attenuation_db": 28,
+      "logical_hex": "7000000013000000000000000000000047051c",
+      "output": 5
+    },
+    {
+      "attenuation_db": 29,
+      "logical_hex": "7000000013000000000000000000000047051d",
+      "output": 5
+    },
+    {
+      "attenuation_db": 30,
+      "logical_hex": "7000000013000000000000000000000047051e",
+      "output": 5
+    },
+    {
+      "attenuation_db": 31,
+      "logical_hex": "7000000013000000000000000000000047051f",
+      "output": 5
+    },
+    {
+      "attenuation_db": 32,
+      "logical_hex": "70000000130000000000000000000000470520",
+      "output": 5
+    },
+    {
+      "attenuation_db": 33,
+      "logical_hex": "70000000130000000000000000000000470521",
+      "output": 5
+    },
+    {
+      "attenuation_db": 34,
+      "logical_hex": "70000000130000000000000000000000470522",
+      "output": 5
+    },
+    {
+      "attenuation_db": 35,
+      "logical_hex": "70000000130000000000000000000000470523",
+      "output": 5
+    },
+    {
+      "attenuation_db": 36,
+      "logical_hex": "70000000130000000000000000000000470524",
+      "output": 5
+    },
+    {
+      "attenuation_db": 37,
+      "logical_hex": "70000000130000000000000000000000470525",
+      "output": 5
+    },
+    {
+      "attenuation_db": 38,
+      "logical_hex": "70000000130000000000000000000000470526",
+      "output": 5
+    },
+    {
+      "attenuation_db": 39,
+      "logical_hex": "70000000130000000000000000000000470527",
+      "output": 5
+    },
+    {
+      "attenuation_db": 40,
+      "logical_hex": "70000000130000000000000000000000470528",
+      "output": 5
+    },
+    {
+      "attenuation_db": 41,
+      "logical_hex": "70000000130000000000000000000000470529",
+      "output": 5
+    },
+    {
+      "attenuation_db": 42,
+      "logical_hex": "7000000013000000000000000000000047052a",
+      "output": 5
+    },
+    {
+      "attenuation_db": 43,
+      "logical_hex": "7000000013000000000000000000000047052b",
+      "output": 5
+    },
+    {
+      "attenuation_db": 44,
+      "logical_hex": "7000000013000000000000000000000047052c",
+      "output": 5
+    },
+    {
+      "attenuation_db": 45,
+      "logical_hex": "7000000013000000000000000000000047052d",
+      "output": 5
+    },
+    {
+      "attenuation_db": 46,
+      "logical_hex": "7000000013000000000000000000000047052e",
+      "output": 5
+    },
+    {
+      "attenuation_db": 47,
+      "logical_hex": "7000000013000000000000000000000047052f",
+      "output": 5
+    },
+    {
+      "attenuation_db": 48,
+      "logical_hex": "70000000130000000000000000000000470530",
+      "output": 5
+    },
+    {
+      "attenuation_db": 49,
+      "logical_hex": "70000000130000000000000000000000470531",
+      "output": 5
+    },
+    {
+      "attenuation_db": 50,
+      "logical_hex": "70000000130000000000000000000000470532",
+      "output": 5
+    },
+    {
+      "attenuation_db": 51,
+      "logical_hex": "70000000130000000000000000000000470533",
+      "output": 5
+    },
+    {
+      "attenuation_db": 52,
+      "logical_hex": "70000000130000000000000000000000470534",
+      "output": 5
+    },
+    {
+      "attenuation_db": 53,
+      "logical_hex": "70000000130000000000000000000000470535",
+      "output": 5
+    },
+    {
+      "attenuation_db": 54,
+      "logical_hex": "70000000130000000000000000000000470536",
+      "output": 5
+    },
+    {
+      "attenuation_db": 55,
+      "logical_hex": "70000000130000000000000000000000470537",
+      "output": 5
+    },
+    {
+      "attenuation_db": 56,
+      "logical_hex": "70000000130000000000000000000000470538",
+      "output": 5
+    },
+    {
+      "attenuation_db": 57,
+      "logical_hex": "70000000130000000000000000000000470539",
+      "output": 5
+    },
+    {
+      "attenuation_db": 58,
+      "logical_hex": "7000000013000000000000000000000047053a",
+      "output": 5
+    },
+    {
+      "attenuation_db": 59,
+      "logical_hex": "7000000013000000000000000000000047053b",
+      "output": 5
+    },
+    {
+      "attenuation_db": 60,
+      "logical_hex": "7000000013000000000000000000000047053c",
+      "output": 5
+    },
+    {
+      "attenuation_db": 61,
+      "logical_hex": "7000000013000000000000000000000047053d",
+      "output": 5
+    },
+    {
+      "attenuation_db": 62,
+      "logical_hex": "7000000013000000000000000000000047053e",
+      "output": 5
+    },
+    {
+      "attenuation_db": 63,
+      "logical_hex": "7000000013000000000000000000000047053f",
+      "output": 5
+    },
+    {
+      "attenuation_db": 64,
+      "logical_hex": "70000000130000000000000000000000470540",
+      "output": 5
+    },
+    {
+      "attenuation_db": 65,
+      "logical_hex": "70000000130000000000000000000000470541",
+      "output": 5
+    },
+    {
+      "attenuation_db": 66,
+      "logical_hex": "70000000130000000000000000000000470542",
+      "output": 5
+    },
+    {
+      "attenuation_db": 67,
+      "logical_hex": "70000000130000000000000000000000470543",
+      "output": 5
+    },
+    {
+      "attenuation_db": 68,
+      "logical_hex": "70000000130000000000000000000000470544",
+      "output": 5
+    },
+    {
+      "attenuation_db": 69,
+      "logical_hex": "70000000130000000000000000000000470545",
+      "output": 5
+    },
+    {
+      "attenuation_db": 70,
+      "logical_hex": "70000000130000000000000000000000470546",
+      "output": 5
+    },
+    {
+      "attenuation_db": 71,
+      "logical_hex": "70000000130000000000000000000000470547",
+      "output": 5
+    },
+    {
+      "attenuation_db": 72,
+      "logical_hex": "70000000130000000000000000000000470548",
+      "output": 5
+    },
+    {
+      "attenuation_db": 73,
+      "logical_hex": "70000000130000000000000000000000470549",
+      "output": 5
+    },
+    {
+      "attenuation_db": 74,
+      "logical_hex": "7000000013000000000000000000000047054a",
+      "output": 5
+    },
+    {
+      "attenuation_db": 75,
+      "logical_hex": "7000000013000000000000000000000047054b",
+      "output": 5
+    },
+    {
+      "attenuation_db": 76,
+      "logical_hex": "7000000013000000000000000000000047054c",
+      "output": 5
+    },
+    {
+      "attenuation_db": 77,
+      "logical_hex": "7000000013000000000000000000000047054d",
+      "output": 5
+    },
+    {
+      "attenuation_db": 78,
+      "logical_hex": "7000000013000000000000000000000047054e",
+      "output": 5
+    },
+    {
+      "attenuation_db": 79,
+      "logical_hex": "7000000013000000000000000000000047054f",
+      "output": 5
+    },
+    {
+      "attenuation_db": 80,
+      "logical_hex": "70000000130000000000000000000000470550",
+      "output": 5
+    },
+    {
+      "attenuation_db": 81,
+      "logical_hex": "70000000130000000000000000000000470551",
+      "output": 5
+    },
+    {
+      "attenuation_db": 82,
+      "logical_hex": "70000000130000000000000000000000470552",
+      "output": 5
+    },
+    {
+      "attenuation_db": 83,
+      "logical_hex": "70000000130000000000000000000000470553",
+      "output": 5
+    },
+    {
+      "attenuation_db": 84,
+      "logical_hex": "70000000130000000000000000000000470554",
+      "output": 5
+    },
+    {
+      "attenuation_db": 85,
+      "logical_hex": "70000000130000000000000000000000470555",
+      "output": 5
+    },
+    {
+      "attenuation_db": 86,
+      "logical_hex": "70000000130000000000000000000000470556",
+      "output": 5
+    },
+    {
+      "attenuation_db": 87,
+      "logical_hex": "70000000130000000000000000000000470557",
+      "output": 5
+    },
+    {
+      "attenuation_db": 88,
+      "logical_hex": "70000000130000000000000000000000470558",
+      "output": 5
+    },
+    {
+      "attenuation_db": 89,
+      "logical_hex": "70000000130000000000000000000000470559",
+      "output": 5
+    },
+    {
+      "attenuation_db": 90,
+      "logical_hex": "7000000013000000000000000000000047055a",
+      "output": 5
+    },
+    {
+      "attenuation_db": 91,
+      "logical_hex": "7000000013000000000000000000000047055b",
+      "output": 5
+    },
+    {
+      "attenuation_db": 92,
+      "logical_hex": "7000000013000000000000000000000047055c",
+      "output": 5
+    },
+    {
+      "attenuation_db": 93,
+      "logical_hex": "7000000013000000000000000000000047055d",
+      "output": 5
+    },
+    {
+      "attenuation_db": 94,
+      "logical_hex": "7000000013000000000000000000000047055e",
+      "output": 5
+    },
+    {
+      "attenuation_db": 95,
+      "logical_hex": "7000000013000000000000000000000047055f",
+      "output": 5
+    },
+    {
+      "attenuation_db": 96,
+      "logical_hex": "70000000130000000000000000000000470560",
+      "output": 5
+    }
+  ],
+  "monitor_vectors": [
+    {
+      "attenuation_db": 0,
+      "logical_hex": "70000000540000000000000000000000cb42000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 20,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    },
+    {
+      "attenuation_db": 1,
+      "logical_hex": "70000000540000000000000000000000cb42000101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 19,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    },
+    {
+      "attenuation_db": 2,
+      "logical_hex": "70000000540000000000000000000000cb42000102000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 18,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    },
+    {
+      "attenuation_db": 3,
+      "logical_hex": "70000000540000000000000000000000cb42000103000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 17,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    },
+    {
+      "attenuation_db": 4,
+      "logical_hex": "70000000540000000000000000000000cb42000104000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 16,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    },
+    {
+      "attenuation_db": 5,
+      "logical_hex": "70000000540000000000000000000000cb42000105000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 15,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    },
+    {
+      "attenuation_db": 6,
+      "logical_hex": "70000000540000000000000000000000cb42000106000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reference_dbu": 14,
+      "values": {
+        "control": 1,
+        "level": [
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "trim_id": 0
+      }
+    }
+  ],
+  "oscillator_vectors": [
+    {
+      "logical_hex": "700000001200000000000000000000000a00",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a80",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a40",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ac0",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a10",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a90",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a50",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ad0",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a20",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000aa0",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a60",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ae0",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a30",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ab0",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a70",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000af0",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a04",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a84",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a44",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ac4",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a14",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a94",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a54",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ad4",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a24",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000aa4",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a64",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ae4",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a34",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ab4",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a74",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000af4",
+      "memento": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 0,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a01",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a81",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a41",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ac1",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a11",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a91",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a51",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ad1",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a21",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000aa1",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a61",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ae1",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a31",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ab1",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a71",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000af1",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 0,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a05",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a85",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a45",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ac5",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 0,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a15",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a95",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a55",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ad5",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 1,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a25",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000aa5",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a65",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ae5",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 2,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a35",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000ab5",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 0,
+        "mute_right": 1
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000a75",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 0
+      }
+    },
+    {
+      "logical_hex": "700000001200000000000000000000000af5",
+      "memento": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      },
+      "values": {
+        "freq_left": 1,
+        "freq_right": 1,
+        "level": 3,
+        "mute_left": 1,
+        "mute_right": 1
+      }
+    }
+  ],
+  "output_labels": [
+    "-0 dB",
+    "-1 dB",
+    "-2 dB",
+    "-3 dB",
+    "-4 dB",
+    "-5 dB",
+    "-6 dB",
+    "-7 dB",
+    "-8 dB",
+    "-9 dB",
+    "-10 dB",
+    "-11 dB",
+    "-12 dB",
+    "-13 dB",
+    "-14 dB",
+    "-15 dB",
+    "-16 dB",
+    "-17 dB",
+    "-18 dB",
+    "-19 dB",
+    "-20 dB",
+    "-21 dB",
+    "-22 dB",
+    "-23 dB",
+    "-24 dB",
+    "-25 dB",
+    "-26 dB",
+    "-27 dB",
+    "-28 dB",
+    "-29 dB",
+    "-30 dB",
+    "-31 dB",
+    "-32 dB",
+    "-33 dB",
+    "-34 dB",
+    "-35 dB",
+    "-36 dB",
+    "-37 dB",
+    "-38 dB",
+    "-39 dB",
+    "-40 dB",
+    "-41 dB",
+    "-42 dB",
+    "-43 dB",
+    "-44 dB",
+    "-45 dB",
+    "-46 dB",
+    "-47 dB",
+    "-48 dB",
+    "-49 dB",
+    "-50 dB",
+    "-51 dB",
+    "-52 dB",
+    "-53 dB",
+    "-54 dB",
+    "-55 dB",
+    "-56 dB",
+    "-57 dB",
+    "-58 dB",
+    "-59 dB",
+    "-60 dB",
+    "-61 dB",
+    "-62 dB",
+    "-63 dB",
+    "-64 dB",
+    "-65 dB",
+    "-66 dB",
+    "-67 dB",
+    "-68 dB",
+    "-69 dB",
+    "-70 dB",
+    "-71 dB",
+    "-72 dB",
+    "-73 dB",
+    "-74 dB",
+    "-75 dB",
+    "-76 dB",
+    "-77 dB",
+    "-78 dB",
+    "-79 dB",
+    "-80 dB",
+    "-81 dB",
+    "-82 dB",
+    "-83 dB",
+    "-84 dB",
+    "-85 dB",
+    "-86 dB",
+    "-87 dB",
+    "-88 dB",
+    "-89 dB",
+    "-90 dB",
+    "-91 dB",
+    "-92 dB",
+    "-93 dB",
+    "-94 dB",
+    "-95 dB",
+    "-96 dB"
+  ],
+  "power_vectors": [
+    {
+      "enabled": false,
+      "logical_hex": "700000001200000000000000000000000100"
+    },
+    {
+      "enabled": true,
+      "logical_hex": "700000001200000000000000000000000101"
+    }
+  ],
+  "proofs": [
+    {
+      "function": "SubSettingsOscillators._setup_widgets",
+      "instruction_sha256": "729262875a81a9916e643e10635e6fb61f938fd06c4aaff746589e3f4a814a20",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "QGridLayout"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          8,
+          "STORE_FAST",
+          "grid"
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          [
+            "1 kHz",
+            "440 Hz"
+          ]
+        ],
+        [
+          12,
+          "STORE_FAST",
+          "oscillator_items"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          [
+            "0 dBFS",
+            "-6 dBFS",
+            "-12 dBFS",
+            "-18 dBFS"
+          ]
+        ],
+        [
+          16,
+          "STORE_FAST",
+          "level_items"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          20,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          26,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          28,
+          "POP_TOP",
+          null
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          32,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          38,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          40,
+          "POP_TOP",
+          null
+        ],
+        [
+          42,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          44,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          "Mute"
+        ],
+        [
+          48,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          50,
+          "STORE_FAST",
+          "lm_lbl"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "lm_lbl"
+        ],
+        [
+          54,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          56,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          58,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          62,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          64,
+          "POP_TOP",
+          null
+        ],
+        [
+          66,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          68,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "lm_lbl"
+        ],
+        [
+          72,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          76,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          78,
+          "POP_TOP",
+          null
+        ],
+        [
+          80,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          82,
+          "LOAD_METHOD",
+          "SPCheckButton"
+        ],
+        [
+          84,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          86,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          88,
+          "STORE_ATTR",
+          "mute_left"
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          92,
+          "LOAD_ATTR",
+          "addWidget"
+        ],
+        [
+          94,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          96,
+          "LOAD_ATTR",
+          "mute_left"
+        ],
+        [
+          98,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          100,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          102,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          104,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          106,
+          "LOAD_ATTR",
+          "AlignHCenter"
+        ],
+        [
+          108,
+          "LOAD_CONST",
+          [
+            "alignment"
+          ]
+        ],
+        [
+          110,
+          "CALL_FUNCTION_KW",
+          4
+        ],
+        [
+          112,
+          "POP_TOP",
+          null
+        ],
+        [
+          114,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          116,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          118,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          120,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          122,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          124,
+          "POP_TOP",
+          null
+        ],
+        [
+          126,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          128,
+          "LOAD_METHOD",
+          "SPHSeparator"
+        ],
+        [
+          130,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          132,
+          "STORE_FAST",
+          "l_sep"
+        ],
+        [
+          134,
+          "LOAD_FAST",
+          "l_sep"
+        ],
+        [
+          136,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          138,
+          "LOAD_CONST",
+          40
+        ],
+        [
+          140,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          142,
+          "POP_TOP",
+          null
+        ],
+        [
+          144,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          146,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          148,
+          "LOAD_FAST",
+          "l_sep"
+        ],
+        [
+          150,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          152,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          154,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          156,
+          "POP_TOP",
+          null
+        ],
+        [
+          158,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          160,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          162,
+          "LOAD_CONST",
+          3
+        ],
+        [
+          164,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          166,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          168,
+          "POP_TOP",
+          null
+        ],
+        [
+          170,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          172,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          174,
+          "LOAD_CONST",
+          "Oscillator 1"
+        ],
+        [
+          176,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          178,
+          "STORE_FAST",
+          "freql_lbl"
+        ],
+        [
+          180,
+          "LOAD_FAST",
+          "freql_lbl"
+        ],
+        [
+          182,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          184,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          186,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          188,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          190,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          192,
+          "POP_TOP",
+          null
+        ],
+        [
+          194,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          196,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          198,
+          "LOAD_FAST",
+          "freql_lbl"
+        ],
+        [
+          200,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          202,
+          "LOAD_CONST",
+          3
+        ],
+        [
+          204,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          206,
+          "POP_TOP",
+          null
+        ],
+        [
+          208,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          210,
+          "LOAD_ATTR",
+          "SPDropMenuButton"
+        ],
+        [
+          212,
+          "LOAD_FAST",
+          "oscillator_items"
+        ],
+        [
+          214,
+          "LOAD_CONST",
+          [
+            "items"
+          ]
+        ],
+        [
+          216,
+          "CALL_FUNCTION_KW",
+          1
+        ],
+        [
+          218,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          220,
+          "STORE_ATTR",
+          "freq_left"
+        ],
+        [
+          222,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          224,
+          "LOAD_ATTR",
+          "freq_left"
+        ],
+        [
+          226,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          228,
+          "LOAD_CONST",
+          85
+        ],
+        [
+          230,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          232,
+          "POP_TOP",
+          null
+        ],
+        [
+          234,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          236,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          238,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          240,
+          "LOAD_ATTR",
+          "freq_left"
+        ],
+        [
+          242,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          244,
+          "LOAD_CONST",
+          3
+        ],
+        [
+          246,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          248,
+          "POP_TOP",
+          null
+        ],
+        [
+          250,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          252,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          254,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          256,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          258,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          260,
+          "POP_TOP",
+          null
+        ],
+        [
+          262,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          264,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          266,
+          "LOAD_CONST",
+          "Level"
+        ],
+        [
+          268,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          270,
+          "STORE_FAST",
+          "lvl_lbl"
+        ],
+        [
+          272,
+          "LOAD_FAST",
+          "lvl_lbl"
+        ],
+        [
+          274,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          276,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          278,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          280,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          282,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          284,
+          "POP_TOP",
+          null
+        ],
+        [
+          286,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          288,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          290,
+          "LOAD_FAST",
+          "lvl_lbl"
+        ],
+        [
+          292,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          294,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          296,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          298,
+          "POP_TOP",
+          null
+        ],
+        [
+          300,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          302,
+          "LOAD_ATTR",
+          "SPDropMenuButton"
+        ],
+        [
+          304,
+          "LOAD_FAST",
+          "level_items"
+        ],
+        [
+          306,
+          "LOAD_CONST",
+          [
+            "items"
+          ]
+        ],
+        [
+          308,
+          "CALL_FUNCTION_KW",
+          1
+        ],
+        [
+          310,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          312,
+          "STORE_ATTR",
+          "level"
+        ],
+        [
+          314,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          316,
+          "LOAD_ATTR",
+          "level"
+        ],
+        [
+          318,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          320,
+          "LOAD_CONST",
+          85
+        ],
+        [
+          322,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          324,
+          "POP_TOP",
+          null
+        ],
+        [
+          326,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          328,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          330,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          332,
+          "LOAD_ATTR",
+          "level"
+        ],
+        [
+          334,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          336,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          338,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          340,
+          "POP_TOP",
+          null
+        ],
+        [
+          342,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          344,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          346,
+          "LOAD_CONST",
+          5
+        ],
+        [
+          348,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          350,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          352,
+          "POP_TOP",
+          null
+        ],
+        [
+          354,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          356,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          358,
+          "LOAD_CONST",
+          "Oscillator 2"
+        ],
+        [
+          360,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          362,
+          "STORE_FAST",
+          "freqr_lbl"
+        ],
+        [
+          364,
+          "LOAD_FAST",
+          "freqr_lbl"
+        ],
+        [
+          366,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          368,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          370,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          372,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          374,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          376,
+          "POP_TOP",
+          null
+        ],
+        [
+          378,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          380,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          382,
+          "LOAD_FAST",
+          "freqr_lbl"
+        ],
+        [
+          384,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          386,
+          "LOAD_CONST",
+          5
+        ],
+        [
+          388,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          390,
+          "POP_TOP",
+          null
+        ],
+        [
+          392,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          394,
+          "LOAD_ATTR",
+          "SPDropMenuButton"
+        ],
+        [
+          396,
+          "LOAD_FAST",
+          "oscillator_items"
+        ],
+        [
+          398,
+          "LOAD_CONST",
+          [
+            "items"
+          ]
+        ],
+        [
+          400,
+          "CALL_FUNCTION_KW",
+          1
+        ],
+        [
+          402,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          404,
+          "STORE_ATTR",
+          "freq_right"
+        ],
+        [
+          406,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          408,
+          "LOAD_ATTR",
+          "freq_right"
+        ],
+        [
+          410,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          412,
+          "LOAD_CONST",
+          85
+        ],
+        [
+          414,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          416,
+          "POP_TOP",
+          null
+        ],
+        [
+          418,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          420,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          422,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          424,
+          "LOAD_ATTR",
+          "freq_right"
+        ],
+        [
+          426,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          428,
+          "LOAD_CONST",
+          5
+        ],
+        [
+          430,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          432,
+          "POP_TOP",
+          null
+        ],
+        [
+          434,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          436,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          438,
+          "LOAD_CONST",
+          6
+        ],
+        [
+          440,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          442,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          444,
+          "POP_TOP",
+          null
+        ],
+        [
+          446,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          448,
+          "LOAD_METHOD",
+          "SPHSeparator"
+        ],
+        [
+          450,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          452,
+          "STORE_FAST",
+          "r_sep"
+        ],
+        [
+          454,
+          "LOAD_FAST",
+          "r_sep"
+        ],
+        [
+          456,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          458,
+          "LOAD_CONST",
+          40
+        ],
+        [
+          460,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          462,
+          "POP_TOP",
+          null
+        ],
+        [
+          464,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          466,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          468,
+          "LOAD_FAST",
+          "r_sep"
+        ],
+        [
+          470,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          472,
+          "LOAD_CONST",
+          6
+        ],
+        [
+          474,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          476,
+          "POP_TOP",
+          null
+        ],
+        [
+          478,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          480,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          482,
+          "LOAD_CONST",
+          7
+        ],
+        [
+          484,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          486,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          488,
+          "POP_TOP",
+          null
+        ],
+        [
+          490,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          492,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          494,
+          "LOAD_CONST",
+          "Mute"
+        ],
+        [
+          496,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          498,
+          "STORE_FAST",
+          "rm_lbl"
+        ],
+        [
+          500,
+          "LOAD_FAST",
+          "rm_lbl"
+        ],
+        [
+          502,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          504,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          506,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          508,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          510,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          512,
+          "POP_TOP",
+          null
+        ],
+        [
+          514,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          516,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          518,
+          "LOAD_FAST",
+          "rm_lbl"
+        ],
+        [
+          520,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          522,
+          "LOAD_CONST",
+          7
+        ],
+        [
+          524,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          526,
+          "POP_TOP",
+          null
+        ],
+        [
+          528,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          530,
+          "LOAD_METHOD",
+          "SPCheckButton"
+        ],
+        [
+          532,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          534,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          536,
+          "STORE_ATTR",
+          "mute_right"
+        ],
+        [
+          538,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          540,
+          "LOAD_ATTR",
+          "mute_right"
+        ],
+        [
+          542,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          544,
+          "LOAD_CONST",
+          30
+        ],
+        [
+          546,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          548,
+          "POP_TOP",
+          null
+        ],
+        [
+          550,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          552,
+          "LOAD_ATTR",
+          "addWidget"
+        ],
+        [
+          554,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          556,
+          "LOAD_ATTR",
+          "mute_right"
+        ],
+        [
+          558,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          560,
+          "LOAD_CONST",
+          7
+        ],
+        [
+          562,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          564,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          566,
+          "LOAD_ATTR",
+          "AlignHCenter"
+        ],
+        [
+          568,
+          "LOAD_CONST",
+          [
+            "alignment"
+          ]
+        ],
+        [
+          570,
+          "CALL_FUNCTION_KW",
+          4
+        ],
+        [
+          572,
+          "POP_TOP",
+          null
+        ],
+        [
+          574,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          576,
+          "LOAD_METHOD",
+          "setColumnStretch"
+        ],
+        [
+          578,
+          "LOAD_CONST",
+          8
+        ],
+        [
+          580,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          582,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          584,
+          "POP_TOP",
+          null
+        ],
+        [
+          586,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          588,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 359
+    },
+    {
+      "function": "SubSettingsOscillators.bind_to_device",
+      "instruction_sha256": "e044b0f611ad00871baa327581bc1ed9bebf89153f660ad1d47671b56cbb6f94",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "super"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "SubSettingsOscillators"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          8,
+          "LOAD_METHOD",
+          "bind_to_device"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "device"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          14,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          16,
+          "POP_TOP",
+          null
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          "set_sine_gen"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "freq_left"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "freq_right"
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "level"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "mute_left"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          54,
+          "LOAD_ATTR",
+          "mute_right"
+        ],
+        [
+          56,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          "unique"
+        ],
+        [
+          60,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          62,
+          "CALL_FUNCTION_KW",
+          8
+        ],
+        [
+          64,
+          "POP_TOP",
+          null
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          68,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 425
+    },
+    {
+      "function": "SubSettingsOscillators.on_cyclic_report",
+      "instruction_sha256": "05bc7c889a161bad007be1b6837097abeaf95990a75310b5640de74a0e801020",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "mute_left"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "mute_left"
+        ],
+        [
+          10,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          12,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          14,
+          "POP_TOP",
+          null
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "mute_right"
+        ],
+        [
+          20,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          "mute_right"
+        ],
+        [
+          26,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          28,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          30,
+          "POP_TOP",
+          null
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          34,
+          "LOAD_ATTR",
+          "freq_left"
+        ],
+        [
+          36,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          "freq_left"
+        ],
+        [
+          42,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          44,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          46,
+          "POP_TOP",
+          null
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "freq_right"
+        ],
+        [
+          52,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          "freq_right"
+        ],
+        [
+          58,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          60,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          62,
+          "POP_TOP",
+          null
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          66,
+          "LOAD_ATTR",
+          "level"
+        ],
+        [
+          68,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "report"
+        ],
+        [
+          72,
+          "LOAD_CONST",
+          "level"
+        ],
+        [
+          74,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          76,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          78,
+          "POP_TOP",
+          null
+        ],
+        [
+          80,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          82,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 451
+    },
+    {
+      "function": "SubSettingsOscillators.save_to_memento",
+      "instruction_sha256": "638c0fb3e4d56c12ef895cdf1eccc1b4686a414b643641dca7901e90f330fa17",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "mute_left"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          6,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "mute_right"
+        ],
+        [
+          12,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          14,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "freq_left"
+        ],
+        [
+          20,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          22,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          26,
+          "LOAD_ATTR",
+          "freq_right"
+        ],
+        [
+          28,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          30,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          34,
+          "LOAD_ATTR",
+          "level"
+        ],
+        [
+          36,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          38,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          [
+            "mute_left",
+            "mute_right",
+            "freq_left",
+            "freq_right",
+            "level"
+          ]
+        ],
+        [
+          42,
+          "BUILD_CONST_KEY_MAP",
+          5
+        ],
+        [
+          44,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 460
+    },
+    {
+      "function": "SubSettingsTrimmers.bind_to_device",
+      "instruction_sha256": "875aa4081305812e25eff8c126525a99ba2b67567ea1ae015f9fbb1dbd482881",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "super"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "SubSettingsTrimmers"
+        ],
+        [
+          4,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          6,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          8,
+          "LOAD_METHOD",
+          "bind_to_device"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "device"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          14,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          16,
+          "POP_JUMP_IF_TRUE",
+          22
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          20,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          22,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_METHOD",
+          "get_device_data"
+        ],
+        [
+          26,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          28,
+          "POP_TOP",
+          null
+        ],
+        [
+          30,
+          "LOAD_CLOSURE",
+          "self"
+        ],
+        [
+          32,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          {
+            "code": "monitor_byte_array",
+            "line": 1020
+          }
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          "SubSettingsTrimmers.bind_to_device.<locals>.monitor_byte_array"
+        ],
+        [
+          38,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          40,
+          "STORE_FAST",
+          "monitor_byte_array"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          44,
+          "LOAD_METHOD",
+          "bind"
+        ],
+        [
+          46,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "mon_trim"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          "set_trim_config"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "monitor_byte_array"
+        ],
+        [
+          60,
+          "CALL_METHOD",
+          5
+        ],
+        [
+          62,
+          "POP_TOP",
+          null
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          66,
+          "LOAD_METHOD",
+          "bind"
+        ],
+        [
+          68,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "panning_law"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          "set_panning_law"
+        ],
+        [
+          76,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          78,
+          "LOAD_ATTR",
+          "panning_law"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          82,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          84,
+          "POP_TOP",
+          null
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          88,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 1014
+    },
+    {
+      "function": "SubSettingsTrimmers.bind_to_device.monitor_byte_array",
+      "instruction_sha256": "773f0691c690f9bac11c111b9fd0f5c19b5234411c02b276b6f9448ad327b3da",
+      "instructions": [
+        [
+          0,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "mon_trim"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          6,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          10,
+          "BUILD_LIST",
+          2
+        ],
+        [
+          12,
+          "BUILD_LIST",
+          1
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "l"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "l"
+        ],
+        [
+          18,
+          "LOAD_METHOD",
+          "extend"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          {
+            "code": "<listcomp>",
+            "line": 1022
+          }
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          "SubSettingsTrimmers.bind_to_device.<locals>.monitor_byte_array.<locals>.<listcomp>"
+        ],
+        [
+          24,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          26,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          31
+        ],
+        [
+          30,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          32,
+          "GET_ITER",
+          null
+        ],
+        [
+          34,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          38,
+          "POP_TOP",
+          null
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "l"
+        ],
+        [
+          42,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 1020
+    },
+    {
+      "function": "SubSettingsTrimmers._setup_widgets",
+      "instruction_sha256": "178a5efadfefbbf35081306db9cf681cbebade662e9cdc0562d42bb5e203f99d",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "QGridLayout"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          8,
+          "STORE_FAST",
+          "grid"
+        ],
+        [
+          10,
+          "LOAD_GLOBAL",
+          "list"
+        ],
+        [
+          12,
+          "LOAD_GLOBAL",
+          "map"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          {
+            "code": "<lambda>",
+            "line": 997
+          }
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          "SubSettingsTrimmers._setup_widgets.<locals>.<lambda>"
+        ],
+        [
+          18,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          20,
+          "LOAD_GLOBAL",
+          "reversed"
+        ],
+        [
+          22,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          14
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          21
+        ],
+        [
+          28,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          30,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          32,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          34,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          36,
+          "STORE_FAST",
+          "m_trims"
+        ],
+        [
+          38,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          40,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          "Monitor Out Trim"
+        ],
+        [
+          44,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          46,
+          "STORE_FAST",
+          "mon_label"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "mon_label"
+        ],
+        [
+          50,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          52,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          54,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          56,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          58,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          60,
+          "POP_TOP",
+          null
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          64,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          66,
+          "LOAD_FAST",
+          "mon_label"
+        ],
+        [
+          68,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          70,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          72,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          74,
+          "POP_TOP",
+          null
+        ],
+        [
+          76,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          78,
+          "LOAD_ATTR",
+          "SPDropMenuButton"
+        ],
+        [
+          80,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "m_trims"
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          [
+            "items"
+          ]
+        ],
+        [
+          86,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          90,
+          "STORE_ATTR",
+          "mon_trim"
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          94,
+          "LOAD_ATTR",
+          "mon_trim"
+        ],
+        [
+          96,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          98,
+          "LOAD_CONST",
+          85
+        ],
+        [
+          100,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          102,
+          "POP_TOP",
+          null
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          106,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          110,
+          "LOAD_ATTR",
+          "mon_trim"
+        ],
+        [
+          112,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          114,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          116,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          118,
+          "POP_TOP",
+          null
+        ],
+        [
+          120,
+          "LOAD_CONST",
+          "0 dB"
+        ],
+        [
+          122,
+          "LOAD_CONST",
+          "-6 dB"
+        ],
+        [
+          124,
+          "LOAD_CONST",
+          "-3 dB"
+        ],
+        [
+          126,
+          "LOAD_CONST",
+          "-4.5 dB"
+        ],
+        [
+          128,
+          "BUILD_LIST",
+          4
+        ],
+        [
+          130,
+          "STORE_FAST",
+          "pannings"
+        ],
+        [
+          132,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          134,
+          "LOAD_METHOD",
+          "SPLabel"
+        ],
+        [
+          136,
+          "LOAD_CONST",
+          "Panning Law"
+        ],
+        [
+          138,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          140,
+          "STORE_FAST",
+          "pan_label"
+        ],
+        [
+          142,
+          "LOAD_FAST",
+          "pan_label"
+        ],
+        [
+          144,
+          "LOAD_METHOD",
+          "setAlignment"
+        ],
+        [
+          146,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          148,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          150,
+          "LOAD_ATTR",
+          "AlignCenter"
+        ],
+        [
+          152,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          154,
+          "POP_TOP",
+          null
+        ],
+        [
+          156,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          158,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          160,
+          "LOAD_FAST",
+          "pan_label"
+        ],
+        [
+          162,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          164,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          166,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          168,
+          "POP_TOP",
+          null
+        ],
+        [
+          170,
+          "LOAD_GLOBAL",
+          "spw"
+        ],
+        [
+          172,
+          "LOAD_ATTR",
+          "SPDropMenuButton"
+        ],
+        [
+          174,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          176,
+          "LOAD_FAST",
+          "pannings"
+        ],
+        [
+          178,
+          "LOAD_CONST",
+          [
+            "items"
+          ]
+        ],
+        [
+          180,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          182,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          184,
+          "STORE_ATTR",
+          "panning_law"
+        ],
+        [
+          186,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          188,
+          "LOAD_ATTR",
+          "panning_law"
+        ],
+        [
+          190,
+          "LOAD_METHOD",
+          "setMaximumWidth"
+        ],
+        [
+          192,
+          "LOAD_CONST",
+          85
+        ],
+        [
+          194,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          196,
+          "POP_TOP",
+          null
+        ],
+        [
+          198,
+          "LOAD_FAST",
+          "grid"
+        ],
+        [
+          200,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          202,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          204,
+          "LOAD_ATTR",
+          "panning_law"
+        ],
+        [
+          206,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          208,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          210,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          212,
+          "POP_TOP",
+          null
+        ],
+        [
+          214,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          216,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 993
+    },
+    {
+      "function": "SubSettingsMisc.bind_to_device",
+      "instruction_sha256": "b3160f4e2fa51954eb5ec6857d40ecd6f3f862fd9258e2b9d4c88780a4032080",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "super"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "SubSettingsMisc"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          8,
+          "LOAD_METHOD",
+          "bind_to_device"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "device"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          14,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          16,
+          "POP_TOP",
+          null
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "tb_lat"
+        ],
+        [
+          22,
+          "LOAD_METHOD",
+          "bind_to_device"
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "device"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          28,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          30,
+          "POP_TOP",
+          null
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          34,
+          "LOAD_METHOD",
+          "bind"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "line_out"
+        ],
+        [
+          40,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          "set_volume"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          46,
+          "LOAD_ATTR",
+          "volume_index"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "line_out"
+        ],
+        [
+          52,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          54,
+          "CALL_METHOD",
+          4
+        ],
+        [
+          56,
+          "POP_TOP",
+          null
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          60,
+          "LOAD_METHOD",
+          "bind"
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "line_out_mute"
+        ],
+        [
+          66,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          68,
+          "LOAD_CONST",
+          "set_mute"
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "volume_index"
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          76,
+          "LOAD_ATTR",
+          "line_out_mute"
+        ],
+        [
+          78,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          80,
+          "CALL_METHOD",
+          4
+        ],
+        [
+          82,
+          "POP_TOP",
+          null
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          86,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/subsettings.pyc",
+      "module_sha256": "456f58e847951a1473837e742fea0ba5bfad569c975ec8f72dc98360c7bc9e79",
+      "source_line": 715
+    },
+    {
+      "function": "SPLineOutSlider",
+      "instruction_sha256": "d464065b84650e4c5ed06b6733080c072fc573a2c763789fab1b3be7dc281d73",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "SPLineOutSlider"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "LineOutSlider"
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "_theme"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          96
+        ],
+        [
+          18,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          22,
+          "STORE_NAME",
+          "invert_wheel"
+        ],
+        [
+          24,
+          "LOAD_NAME",
+          "base"
+        ],
+        [
+          26,
+          "LOAD_ATTR",
+          "ValueManipulatorMixin"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "RIGHT_TO_LEFT"
+        ],
+        [
+          30,
+          "STORE_NAME",
+          "mouse_increment_direction"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          34,
+          "STORE_NAME",
+          "_step_distance_divider"
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          {
+            "code": "sizeHint",
+            "line": 48
+          }
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "SPLineOutSlider.sizeHint"
+        ],
+        [
+          40,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          42,
+          "STORE_NAME",
+          "sizeHint"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          46,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/widgets.pyc",
+      "module_sha256": "9b038d1bdcde7a3fa13fb0b7c84fe3cbc8a66ce6fb110b19fc4fdc44c1bec5d6",
+      "source_line": 40
+    },
+    {
+      "function": "SPDbDisplay._update_value",
+      "instruction_sha256": "f7c5b8ba8061aab2b6c328ef084d6afcaeb935cb6b4f4a40a22a6152d39945be",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "setText"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "-{} dB"
+        ],
+        [
+          6,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          10,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          12,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          14,
+          "POP_TOP",
+          null
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          18,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/settings_panel/view/modern/widgets.pyc",
+      "module_sha256": "9b038d1bdcde7a3fa13fb0b7c84fe3cbc8a66ce6fb110b19fc4fdc44c1bec5d6",
+      "source_line": 133
+    },
+    {
+      "function": "VolumeSlider",
+      "instruction_sha256": "11d424c2b6ec99b76fab6fb008bf52aaba667ec66e521ec473b66ad84ae5fc62",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "VolumeSlider"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          30
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "initial_value"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          96
+        ],
+        [
+          18,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          22,
+          "STORE_NAME",
+          "invert_wheel"
+        ],
+        [
+          24,
+          "LOAD_NAME",
+          "base"
+        ],
+        [
+          26,
+          "LOAD_ATTR",
+          "ValueManipulatorMixin"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "RIGHT_TO_LEFT"
+        ],
+        [
+          30,
+          "STORE_NAME",
+          "mouse_increment_direction"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          34,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/widgets/sliders.pyc",
+      "module_sha256": "4891ec9b31f79329a1ab01d2675abe146efc1a1c5ccae2eee2b89168d9994617",
+      "source_line": 41
+    },
+    {
+      "function": "D4SettingsMisc",
+      "instruction_sha256": "cb2ccdbeddcc35b54533afce814c2ad5fec194761850ba76e81f1a26261bbbbe",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "D4SettingsMisc"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          5
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "volume_index"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          "volumes"
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "volumes_report_name"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          18,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/settings_window.pyc",
+      "module_sha256": "7bb2adfcbd87a572ab28636ac0da862d82b3f976ad08a009be56694124812fd4",
+      "source_line": 15
+    },
+    {
+      "function": "ControlPanel.bind_power",
+      "instruction_sha256": "085cb169a733223922f531ff0f37a15011c1930564cae9f1c4578ddd1c414c3b",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "binder"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "bind"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "top_bar"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "standby_btn"
+        ],
+        [
+          12,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          "set_power"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          "__value__"
+        ],
+        [
+          18,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          20,
+          "POP_TOP",
+          null
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "binder"
+        ],
+        [
+          26,
+          "LOAD_METHOD",
+          "bind"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          "power_slide_btn"
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          "set_power"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "__value__"
+        ],
+        [
+          34,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          36,
+          "POP_TOP",
+          null
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          40,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/cpanel.pyc",
+      "module_sha256": "15db4e5d29ab10eb8ffbcdb7d3e302a7faabcfff9f08fbce4a0817b58eaff0f4",
+      "source_line": 521
+    }
+  ],
+  "version": 1,
+  "vm_calls": 4525
+}

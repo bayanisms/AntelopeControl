@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "profile": "discrete4_captured_amp_bank_prefix_v1",
+  "scope": "offline candidate prefix; no runtime scheduling or identity authority",
+  "frame_bytes": 320,
+  "record_bytes": 17,
+  "prefix_blocks": 4,
+  "opaque_tail_offset": 84,
+  "opaque_tail_bytes": 236,
+  "correlated_reference_ids": [
+    0,
+    1
+  ],
+  "unqualified_prefix_blocks": [
+    2,
+    3
+  ],
+  "enabled_independently_established": false,
+  "recorded_examples": [
+    {
+      "query_index": 2,
+      "request_instance_context_only": 0,
+      "source": "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/hardware/events.jsonl",
+      "source_line": 17,
+      "evidence_kind": "archived_real_two_loaded_amp_reply",
+      "response_hex": "750000001100000007000000030000800100461b55001000325900000000000000010621321a003900445627010001000100010032323232323232323200000000000001003232323232323232320000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "response_sha256": "6c41a58d31b8d4e75b587ef0be66813092f5c1aa53b80acd044895269a573065",
+      "expected_prefix_records": [
+        {
+          "block_index": 0,
+          "frame_byte_offset": 16,
+          "raw_record_hex": "0100461b55001000325900000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 70,
+            "bass": 27,
+            "mid": 85,
+            "midfreq": 0,
+            "treble": 16,
+            "density": 0,
+            "presence": 50,
+            "volume": 89,
+            "boost": 0,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            0
+          ]
+        },
+        {
+          "block_index": 1,
+          "frame_byte_offset": 33,
+          "raw_record_hex": "010621321a003900445627010001000100",
+          "fields": {
+            "enabled": 1,
+            "model": 6,
+            "gain": 33,
+            "bass": 50,
+            "mid": 26,
+            "midfreq": 0,
+            "treble": 57,
+            "density": 0,
+            "presence": 68,
+            "volume": 86,
+            "boost": 39,
+            "mode1": 1,
+            "mode2": 0,
+            "mode3": 1,
+            "mode4": 0,
+            "mode5": 1,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            1
+          ]
+        },
+        {
+          "block_index": 2,
+          "frame_byte_offset": 50,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        },
+        {
+          "block_index": 3,
+          "frame_byte_offset": 67,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        }
+      ],
+      "expected_opaque_tail_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "query_index": 3,
+      "request_instance_context_only": 1,
+      "source": "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/hardware/events.jsonl",
+      "source_line": 22,
+      "evidence_kind": "archived_real_two_loaded_amp_reply",
+      "response_hex": "750000001100000007000000030000800100461b55001000325900000000000000010621321a003900445627010001000100010032323232323232323200000000000001003232323232323232320000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "response_sha256": "6c41a58d31b8d4e75b587ef0be66813092f5c1aa53b80acd044895269a573065",
+      "expected_prefix_records": [
+        {
+          "block_index": 0,
+          "frame_byte_offset": 16,
+          "raw_record_hex": "0100461b55001000325900000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 70,
+            "bass": 27,
+            "mid": 85,
+            "midfreq": 0,
+            "treble": 16,
+            "density": 0,
+            "presence": 50,
+            "volume": 89,
+            "boost": 0,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            0
+          ]
+        },
+        {
+          "block_index": 1,
+          "frame_byte_offset": 33,
+          "raw_record_hex": "010621321a003900445627010001000100",
+          "fields": {
+            "enabled": 1,
+            "model": 6,
+            "gain": 33,
+            "bass": 50,
+            "mid": 26,
+            "midfreq": 0,
+            "treble": 57,
+            "density": 0,
+            "presence": 68,
+            "volume": 86,
+            "boost": 39,
+            "mode1": 1,
+            "mode2": 0,
+            "mode3": 1,
+            "mode4": 0,
+            "mode5": 1,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            1
+          ]
+        },
+        {
+          "block_index": 2,
+          "frame_byte_offset": 50,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        },
+        {
+          "block_index": 3,
+          "frame_byte_offset": 67,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        }
+      ],
+      "expected_opaque_tail_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "query_index": 4,
+      "request_instance_context_only": 1,
+      "source": "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/hardware/events.jsonl",
+      "source_line": 27,
+      "evidence_kind": "archived_real_two_loaded_amp_reply",
+      "response_hex": "750000001100000007000000030000800100461b55001000325900000000000000010621321a003900445627010001000100010032323232323232323200000000000001003232323232323232320000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "response_sha256": "6c41a58d31b8d4e75b587ef0be66813092f5c1aa53b80acd044895269a573065",
+      "expected_prefix_records": [
+        {
+          "block_index": 0,
+          "frame_byte_offset": 16,
+          "raw_record_hex": "0100461b55001000325900000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 70,
+            "bass": 27,
+            "mid": 85,
+            "midfreq": 0,
+            "treble": 16,
+            "density": 0,
+            "presence": 50,
+            "volume": 89,
+            "boost": 0,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            0
+          ]
+        },
+        {
+          "block_index": 1,
+          "frame_byte_offset": 33,
+          "raw_record_hex": "010621321a003900445627010001000100",
+          "fields": {
+            "enabled": 1,
+            "model": 6,
+            "gain": 33,
+            "bass": 50,
+            "mid": 26,
+            "midfreq": 0,
+            "treble": 57,
+            "density": 0,
+            "presence": 68,
+            "volume": 86,
+            "boost": 39,
+            "mode1": 1,
+            "mode2": 0,
+            "mode3": 1,
+            "mode4": 0,
+            "mode5": 1,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            1
+          ]
+        },
+        {
+          "block_index": 2,
+          "frame_byte_offset": 50,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        },
+        {
+          "block_index": 3,
+          "frame_byte_offset": 67,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        }
+      ],
+      "expected_opaque_tail_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "query_index": 5,
+      "request_instance_context_only": 0,
+      "source": "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/hardware/events.jsonl",
+      "source_line": 32,
+      "evidence_kind": "archived_real_two_loaded_amp_reply",
+      "response_hex": "750000001100000007000000030000800100461b55001000325900000000000000010621321a003900445627010001000100010032323232323232323200000000000001003232323232323232320000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "response_sha256": "6c41a58d31b8d4e75b587ef0be66813092f5c1aa53b80acd044895269a573065",
+      "expected_prefix_records": [
+        {
+          "block_index": 0,
+          "frame_byte_offset": 16,
+          "raw_record_hex": "0100461b55001000325900000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 70,
+            "bass": 27,
+            "mid": 85,
+            "midfreq": 0,
+            "treble": 16,
+            "density": 0,
+            "presence": 50,
+            "volume": 89,
+            "boost": 0,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            0
+          ]
+        },
+        {
+          "block_index": 1,
+          "frame_byte_offset": 33,
+          "raw_record_hex": "010621321a003900445627010001000100",
+          "fields": {
+            "enabled": 1,
+            "model": 6,
+            "gain": 33,
+            "bass": 50,
+            "mid": 26,
+            "midfreq": 0,
+            "treble": 57,
+            "density": 0,
+            "presence": 68,
+            "volume": 86,
+            "boost": 39,
+            "mode1": 1,
+            "mode2": 0,
+            "mode3": 1,
+            "mode4": 0,
+            "mode5": 1,
+            "level": 0
+          },
+          "matching_reference_logged_ids": [
+            1
+          ]
+        },
+        {
+          "block_index": 2,
+          "frame_byte_offset": 50,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        },
+        {
+          "block_index": 3,
+          "frame_byte_offset": 67,
+          "raw_record_hex": "0100323232323232323232000000000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "gain": 50,
+            "bass": 50,
+            "mid": 50,
+            "midfreq": 50,
+            "treble": 50,
+            "density": 50,
+            "presence": 50,
+            "volume": 50,
+            "boost": 50,
+            "mode1": 0,
+            "mode2": 0,
+            "mode3": 0,
+            "mode4": 0,
+            "mode5": 0,
+            "level": 0
+          },
+          "matching_reference_logged_ids": []
+        }
+      ],
+      "expected_opaque_tail_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "policy": {
+    "hardware_io": false,
+    "hardware_writes_enabled": false,
+    "new_gets_added_to_hydration": false,
+    "automatic_hydration_changed": false,
+    "daw_mode_gets_enabled": false,
+    "configuration_authoritative": false,
+    "instance_correlation_verified": false,
+    "general_bank_layout_verified": false,
+    "total_bank_size_known": false
+  },
+  "inputs_sha256": {
+    "devices/discrete4/report_format.json": "e200b8aa5ad42a60776ac6925d72b8490a831382922301475ffb78aaf8ea366d",
+    "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/hardware/survey.json": "ec55c8f632d1c3a2bd1be32df6981093a01edb1e1725142cf20251e8ce37a996",
+    "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/hardware/events.jsonl": "935e061def368f79142a376f2c6b3211de6a4127aedaa7e94d094935fe2b2a98",
+    "devices/discrete4/captures/loaded-guitar-pair-verification-20261023T005215Z/preflight.json": "90149689855db46e8f834bdfdf0f92181a7a6adf2c7ca099dd41221454c49e0b",
+    "devices/discrete4/captures/stock-loaded-guitar-baselines-20261023T004857Z/baseline-summary.json": "e6a16c1bff4d68837e1c25a84eb21b5534764d85b2d124b3f7f0cf87290fd06b",
+    "devices/discrete4/loaded_guitar_pair_verification_20261023.json": "75b51d0261fedacd9b1096b6ef57ac7e7fbcf0ef7dbb3336e77186185cdf47c3"
+  },
+  "implementation_sha256": {
+    "crates/ac-device/examples/support/amp_bank.rs": "c0a1b3bc7bcbab2aaf4c853757c38c37dfb5cb4462a6c9844c0025f41132f59e",
+    "crates/ac-device/examples/decode_amp_bank.rs": "d73fc732d39254659110a15dc4e0ef8edacb3b211bf5556d4a676d3334351f0c"
+  },
+  "production_source_sha256": {
+    "crates/ac-device/src/hid.rs": "1cf745b207f66546b2ffdfe4e5458cd3634dc05a672bd2d38927b6960812b3ea",
+    "crates/ac-device/src/query.rs": "c5edb6039d39d48120f41a412ed8c0c13a09f32f4f50b62d18e095ff4ffcca0d",
+    "crates/ac-proto/src/codec.rs": "5b9c4380064a53bfeb191bacd8f7f9b9aef74b6cc3c4c180fae567cca1beb6cd",
+    "crates/anteloped/src/read_only.rs": "886a84f0adbf2f11c465087366e1279fad4b7d3eae65f82de70771fb2c606cf2",
+    "crates/anteloped/src/hydration.rs": "49c5a314877978c2a2b7f2bc8aac05448d79105401c0c6e23f32c7727a350419",
+    "crates/ac-device/src/afx_config/indexed.rs": "e243c4bfa73fbd796a2e42f5f19f12b62338288d7251cbadd549e22fbfb52917",
+    "crates/acctl/src/main.rs": "536b4d73d2ab88df87d8d76fb868f0d0ea9dcffae8d86a37fbcd8d2c9a7885bd",
+    "crates/ac-device/examples/indexed_afx_survey.rs": "f5e0ac66644ce069bbd0420354205613e66ad612e9668c841ef3af95767708a8"
+  }
+}

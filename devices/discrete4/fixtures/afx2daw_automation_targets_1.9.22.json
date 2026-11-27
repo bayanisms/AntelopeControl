@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "catalog_sha256": "047f83d57d2ceff39783d45c5cdfee92103de4357b6796089af2f24a2e5746b9",
+  "effects": [
+    {
+      "automation_idx": 0,
+      "type_id": 27,
+      "source": "antelope.ui.afx.deesser.Deesser"
+    },
+    {
+      "automation_idx": 1,
+      "type_id": 46,
+      "source": "antelope.ui.afx.reel_to_reel.Tape"
+    },
+    {
+      "automation_idx": 2,
+      "type_id": 1,
+      "source": "antelope.ui.afx.equalizer.Equalizer"
+    },
+    {
+      "automation_idx": 3,
+      "type_id": 2,
+      "source": "antelope.ui.afx.compressor.Compressor"
+    },
+    {
+      "automation_idx": 4,
+      "type_id": 39,
+      "source": "antelope.ui.afx.powergate.PowerGate"
+    },
+    {
+      "automation_idx": 5,
+      "type_id": 51,
+      "source": "antelope.ui.afx.powerex.PowerEx"
+    },
+    {
+      "automation_idx": 6,
+      "type_id": 6,
+      "source": "antelope.ui.afx.pultecs.PultecEQP"
+    },
+    {
+      "automation_idx": 7,
+      "type_id": 5,
+      "source": "antelope.ui.afx.pultecs.PultecMEQ"
+    },
+    {
+      "automation_idx": 8,
+      "type_id": 11,
+      "source": "antelope.ui.afx.pultecs.PultecHLF"
+    },
+    {
+      "automation_idx": 9,
+      "type_id": 7,
+      "source": "antelope.ui.afx.neve.Neve1073"
+    },
+    {
+      "automation_idx": 10,
+      "type_id": 24,
+      "source": "antelope.ui.afx.neve.Neve1023"
+    },
+    {
+      "automation_idx": 11,
+      "type_id": 25,
+      "source": "antelope.ui.afx.neve.Neve1084"
+    },
+    {
+      "automation_idx": 12,
+      "type_id": 8,
+      "source": "antelope.ui.afx.api.Api550"
+    },
+    {
+      "automation_idx": 13,
+      "type_id": 28,
+      "source": "antelope.ui.afx.api.Api550B"
+    },
+    {
+      "automation_idx": 14,
+      "type_id": 12,
+      "source": "antelope.ui.afx.helios.Helios69"
+    },
+    {
+      "automation_idx": 15,
+      "type_id": 14,
+      "source": "antelope.ui.afx.lang.LangPeq2"
+    },
+    {
+      "automation_idx": 16,
+      "type_id": 13,
+      "source": "antelope.ui.afx.neumann.NeumannPev"
+    },
+    {
+      "automation_idx": 17,
+      "type_id": 15,
+      "source": "antelope.ui.afx.neumann.NeumannW492"
+    },
+    {
+      "automation_idx": 18,
+      "type_id": 20,
+      "source": "antelope.ui.afx.neumann.NeumannW495"
+    },
+    {
+      "automation_idx": 19,
+      "type_id": 16,
+      "source": "antelope.ui.afx.ssl.SslPink"
+    },
+    {
+      "automation_idx": 20,
+      "type_id": 17,
+      "source": "antelope.ui.afx.ssl.SslOrange"
+    },
+    {
+      "automation_idx": 21,
+      "type_id": 18,
+      "source": "antelope.ui.afx.ssl.SslBlack"
+    },
+    {
+      "automation_idx": 22,
+      "type_id": 19,
+      "source": "antelope.ui.afx.ssl.SslBrown"
+    },
+    {
+      "automation_idx": 23,
+      "type_id": 23,
+      "source": "antelope.ui.afx.studer.Studer900"
+    },
+    {
+      "automation_idx": 24,
+      "type_id": 22,
+      "source": "antelope.ui.afx.studer.Studer169"
+    },
+    {
+      "automation_idx": 25,
+      "type_id": 21,
+      "source": "antelope.ui.afx.studer.Studer089"
+    },
+    {
+      "automation_idx": 26,
+      "type_id": 26,
+      "source": "antelope.ui.afx.harrison.Harrison32C"
+    },
+    {
+      "automation_idx": 27,
+      "type_id": 9,
+      "source": "antelope.ui.afx.uad.Uad1176"
+    },
+    {
+      "automation_idx": 28,
+      "type_id": 29,
+      "source": "antelope.ui.afx.dbx.Dbx903"
+    },
+    {
+      "automation_idx": 29,
+      "type_id": 33,
+      "source": "antelope.ui.afx.dbx.Dbx160"
+    },
+    {
+      "automation_idx": 30,
+      "type_id": 31,
+      "source": "antelope.ui.afx.liverpool.Liverpool"
+    },
+    {
+      "automation_idx": 31,
+      "type_id": 30,
+      "source": "antelope.ui.afx.gyratec.GyratecX"
+    },
+    {
+      "automation_idx": 32,
+      "type_id": 32,
+      "source": "antelope.ui.afx.tube.Tube176"
+    },
+    {
+      "automation_idx": 33,
+      "type_id": 34,
+      "source": "antelope.ui.afx.staylevin.StayLevin"
+    },
+    {
+      "automation_idx": 34,
+      "type_id": 35,
+      "source": "antelope.ui.afx.altecs.Altec436C"
+    },
+    {
+      "automation_idx": 35,
+      "type_id": 36,
+      "source": "antelope.ui.afx.summit.Summit100A"
+    },
+    {
+      "automation_idx": 36,
+      "type_id": 37,
+      "source": "antelope.ui.afx.uad.Uad1178"
+    },
+    {
+      "automation_idx": 37,
+      "type_id": 38,
+      "source": "antelope.ui.afx.rca.Ba6a"
+    },
+    {
+      "automation_idx": 38,
+      "type_id": 41,
+      "source": "antelope.ui.afx.tubechild.Tubechild670"
+    },
+    {
+      "automation_idx": 39,
+      "type_id": 42,
+      "source": "antelope.ui.afx.impresser.Impresser"
+    },
+    {
+      "automation_idx": 40,
+      "type_id": 50,
+      "source": "antelope.ui.afx.neve.BAE10DCF"
+    },
+    {
+      "automation_idx": 41,
+      "type_id": 43,
+      "source": "antelope.ui.afx.gyratec.GyratecIX"
+    },
+    {
+      "automation_idx": 42,
+      "type_id": 44,
+      "source": "antelope.ui.afx.telefunken.TelefunkenV76"
+    },
+    {
+      "automation_idx": 43,
+      "type_id": 45,
+      "source": "antelope.ui.afx.neve.Neve1073MP"
+    },
+    {
+      "automation_idx": 44,
+      "type_id": 47,
+      "source": "antelope.ui.afx.chandler.Rd47"
+    },
+    {
+      "automation_idx": 45,
+      "type_id": 48,
+      "source": "antelope.ui.afx.rca.Ba31"
+    },
+    {
+      "automation_idx": 46,
+      "type_id": 3,
+      "source": "antelope.ui.afx.guitar_amp.GuitarAmp"
+    },
+    {
+      "automation_idx": 47,
+      "type_id": 4,
+      "source": "antelope.ui.afx.guitar_cab.GuitarCab"
+    }
+  ]
+}

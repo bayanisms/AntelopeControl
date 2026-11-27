@@ -1,0 +1,28 @@
+[package]
+name = "ac-device"
+version.workspace = true
+edition.workspace = true
+description = "HID device discovery and Discrete4 session"
+
+[dependencies]
+ac-schema = { workspace = true }
+ac-proto = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+hidapi = { workspace = true }
+tracing = { workspace = true }
+parking_lot = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true, features = ["raw_value"] }
+hex = { workspace = true }
+sha2 = { workspace = true }
+libc = "0.2"
+dirs.workspace = true
+getrandom.workspace = true
+reqwest = { version = "0.13.4", default-features = false, features = ["blocking", "rustls"] }
+bzip2 = "0.6"
+tar = "0.4"
+tempfile = "3"
+
+[dev-dependencies]
+clap = { workspace = true }

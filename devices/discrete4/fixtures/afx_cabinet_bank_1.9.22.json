@@ -1,0 +1,1911 @@
+{
+  "version": 1,
+  "profile": "discrete4_empty_rack_cabinet_prefix_v1",
+  "scope": "Offline candidate blocks only; no cabinet instance mapping or hydration authority",
+  "frame_bytes": 320,
+  "record_bytes": 40,
+  "prefix_blocks": 4,
+  "opaque_tail_offset": 176,
+  "opaque_tail_bytes": 144,
+  "stock_schema_records": 1,
+  "fields": [
+    [
+      "enabled",
+      "ubyte"
+    ],
+    [
+      "model",
+      "ubyte"
+    ],
+    [
+      "mic_a_model",
+      "ubyte"
+    ],
+    [
+      "mic_a_x",
+      "float"
+    ],
+    [
+      "mic_a_y",
+      "float"
+    ],
+    [
+      "mic_a_dist",
+      "float"
+    ],
+    [
+      "mic_a_spkr",
+      "ubyte"
+    ],
+    [
+      "mic_a_phase_inv",
+      "ubyte"
+    ],
+    [
+      "mic_b_model",
+      "ubyte"
+    ],
+    [
+      "mic_b_x",
+      "float"
+    ],
+    [
+      "mic_b_y",
+      "float"
+    ],
+    [
+      "mic_b_dist",
+      "float"
+    ],
+    [
+      "mic_b_spkr",
+      "ubyte"
+    ],
+    [
+      "mic_b_phase_inv",
+      "ubyte"
+    ],
+    [
+      "mic_a_level",
+      "byte"
+    ],
+    [
+      "mic_b_level",
+      "byte"
+    ],
+    [
+      "rear_mic_level",
+      "byte"
+    ],
+    [
+      "mic_45_deg_level",
+      "byte"
+    ],
+    [
+      "respire",
+      "ubyte"
+    ],
+    [
+      "hpf",
+      "ubyte"
+    ],
+    [
+      "lpf",
+      "ubyte"
+    ],
+    [
+      "level",
+      "byte"
+    ]
+  ],
+  "correlated_instance_ids": [],
+  "recorded_examples": [
+    {
+      "query_index": 3,
+      "request_id_context_only": 0,
+      "source": "devices/discrete4/captures/indexed-afx-get-verification-20261022T221204Z/hardware/events.jsonl",
+      "source_line": 21,
+      "evidence_kind": "archived_real_empty_rack_reply",
+      "rack_loaded_effects": 0,
+      "response_hex": "750000001100000007000000040000800100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c4010000000100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c4010000000100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c4010000000100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "response_sha256": "fedcb33e038695c3473d29e40fc727b0f8b0c76551f100311bd4d0be755985f9",
+      "expected_prefix_blocks": [
+        {
+          "block_index": 0,
+          "frame_byte_offset": 16,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        },
+        {
+          "block_index": 1,
+          "frame_byte_offset": 56,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        },
+        {
+          "block_index": 2,
+          "frame_byte_offset": 96,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        },
+        {
+          "block_index": 3,
+          "frame_byte_offset": 136,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        }
+      ],
+      "expected_opaque_tail_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "correlated_instance_ids": []
+    },
+    {
+      "query_index": 4,
+      "request_id_context_only": 15,
+      "source": "devices/discrete4/captures/indexed-afx-get-verification-20261022T221204Z/hardware/events.jsonl",
+      "source_line": 26,
+      "evidence_kind": "archived_real_empty_rack_reply",
+      "rack_loaded_effects": 0,
+      "response_hex": "750000001100000007000000040000800100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c4010000000100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c4010000000100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c4010000000100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "response_sha256": "fedcb33e038695c3473d29e40fc727b0f8b0c76551f100311bd4d0be755985f9",
+      "expected_prefix_blocks": [
+        {
+          "block_index": 0,
+          "frame_byte_offset": 16,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        },
+        {
+          "block_index": 1,
+          "frame_byte_offset": 56,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        },
+        {
+          "block_index": 2,
+          "frame_byte_offset": 96,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        },
+        {
+          "block_index": 3,
+          "frame_byte_offset": 136,
+          "raw_record_hex": "0100010000003f0000003fcdcccc3d0000006666263f0000003fcdcccc3d010000fac4c401000000",
+          "fields": {
+            "enabled": 1,
+            "model": 0,
+            "mic_a_model": 1,
+            "mic_a_x": 0.5,
+            "mic_a_y": 0.5,
+            "mic_a_dist": 0.10000000149011612,
+            "mic_a_spkr": 0,
+            "mic_a_phase_inv": 0,
+            "mic_b_model": 0,
+            "mic_b_x": 0.6499999761581421,
+            "mic_b_y": 0.5,
+            "mic_b_dist": 0.10000000149011612,
+            "mic_b_spkr": 1,
+            "mic_b_phase_inv": 0,
+            "mic_a_level": 0,
+            "mic_b_level": -6,
+            "rear_mic_level": -60,
+            "mic_45_deg_level": -60,
+            "respire": 1,
+            "hpf": 0,
+            "lpf": 0,
+            "level": 0
+          },
+          "float_bits": {
+            "mic_a_x": 1056964608,
+            "mic_a_y": 1056964608,
+            "mic_a_dist": 1036831949,
+            "mic_b_x": 1059481190,
+            "mic_b_y": 1056964608,
+            "mic_b_dist": 1036831949
+          }
+        }
+      ],
+      "expected_opaque_tail_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "correlated_instance_ids": []
+    }
+  ],
+  "stock": {
+    "packed_struct_alignment": 1,
+    "target_float": "little-endian IEEE754 binary32",
+    "float_fields_per_block": 6,
+    "single_settings": false,
+    "compiled_pool_size": 16,
+    "default_getter_omits_required_id": true,
+    "sync_rounds_floats_for_ui": true,
+    "offline_decoder_preserves_float_bits": true
+  },
+  "limits": [
+    "Four repeated schema-sized blocks are an inspection profile, not a proven four-instance bank.",
+    "No cabinet was loaded in the captured rack; request IDs0/15 are context only.",
+    "Raw enabled/phase/filter fields do not grant boolean, bypass, range or licensing semantics.",
+    "All six floats in all four candidate blocks must be finite; remaining144 bytes stay opaque.",
+    "Two loaded cabinet IDs with independently different states and rack/resource evidence are still needed."
+  ],
+  "policy": {
+    "hardware_io": false,
+    "hardware_writes_enabled": false,
+    "new_gets_added_to_hydration": false,
+    "automatic_hydration_changed": false,
+    "daw_mode_gets_enabled": false,
+    "configuration_authoritative": false,
+    "instance_correlation_verified": false,
+    "general_bank_layout_verified": false,
+    "total_bank_size_known": false,
+    "enabled_semantics_qualified": false,
+    "vendor_code_executed": false,
+    "computer_use": false
+  },
+  "inputs_sha256": {
+    "devices/discrete4/report_format.json": "e200b8aa5ad42a60776ac6925d72b8490a831382922301475ffb78aaf8ea366d",
+    "devices/discrete4/indexed_afx_get_verification_20261022.json": "4d591f7d4d6f29842ce440f84e73a87661d22a8819baadeb36615a07c93002d5",
+    "devices/discrete4/captures/indexed-afx-get-verification-20261022T221204Z/hardware/survey.json": "be39fa23ff29a9c84d2f6a81bb92a1d95340001a00d15ef306fd7b204a952112",
+    "devices/discrete4/captures/indexed-afx-get-verification-20261022T221204Z/hardware/events.jsonl": "21f6759b1e5ffba734e8c7e079cec6b7ce880414df96620e5b9a59055801e27f",
+    "devices/discrete4/afx_indexed_reads_1.9.22.json": "e06071f9c175b9c74d1f7593840a980d48746c1ecb4f141cfee8d26fc865d1eb",
+    "devices/discrete4/loaded_guitar_capture_search_1.9.22.json": "631235bf03a5225423504fd6063b39fdcd8301204ee5071f92690a9b2312d7e7",
+    "devices/discrete4/captures/amp-bank-hydration-baseline-20261023T014834Z/source-snapshot.json": "73504801f2bb7d76c63062ced2076c3efd83dc6c8f111638147a9d8a8a9a699b",
+    "devices/discrete4/amp_bank_hydration_1.9.22.json": "ef1971a4d4f1fefb8e293c8cef5695f1dc0f58e1c96dbbe9e5efc3e4aca32692"
+  },
+  "stock_sources_sha256": {
+    "antelope/ui/afx/guitar_cab.pyc": "7387aa66be05dc3eea785a72a9f8b31b3c741f44a95427c68259e59a9a531e10",
+    "antelope/ui/afx/base.pyc": "04c3564da26b757a7a103dacbe5882d1e90c5674b20cb44e9fa4014f980ef177",
+    "antelope/dev/reports.pyc": "a74fed633d077902040a179f7aefe2c344ba1c0955dbb69da005f6258e966801"
+  },
+  "stock_proof": [
+    {
+      "module": "antelope/ui/afx/guitar_cab.pyc",
+      "function": "GuitarCab.sync",
+      "source_line": 852,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "guitar_cab_models"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "GC_FLOAT_PRECISION"
+        ],
+        [
+          4,
+          "STORE_FAST",
+          "_P"
+        ],
+        [
+          6,
+          "LOAD_GLOBAL",
+          "OrderedDict"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "model"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          "model"
+        ],
+        [
+          14,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          16,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          "mic_a_model"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          "mic_a_model"
+        ],
+        [
+          24,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          26,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          "mic_a_x"
+        ],
+        [
+          30,
+          "LOAD_GLOBAL",
+          "round"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          "mic_a_x"
+        ],
+        [
+          36,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "_P"
+        ],
+        [
+          40,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          42,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          "mic_a_y"
+        ],
+        [
+          46,
+          "LOAD_GLOBAL",
+          "round"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          "mic_a_y"
+        ],
+        [
+          52,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "_P"
+        ],
+        [
+          56,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          58,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          60,
+          "LOAD_CONST",
+          "mic_a_dist"
+        ],
+        [
+          62,
+          "LOAD_GLOBAL",
+          "round"
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          "mic_a_dist"
+        ],
+        [
+          68,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "_P"
+        ],
+        [
+          72,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          74,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          "mic_a_spkr"
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          80,
+          "LOAD_CONST",
+          "mic_a_spkr"
+        ],
+        [
+          82,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          84,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          "mic_a_phase_inv"
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          90,
+          "LOAD_CONST",
+          "mic_a_phase_inv"
+        ],
+        [
+          92,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          94,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          96,
+          "LOAD_CONST",
+          "mic_b_model"
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          100,
+          "LOAD_CONST",
+          "mic_b_model"
+        ],
+        [
+          102,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          104,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          106,
+          "LOAD_CONST",
+          "mic_b_x"
+        ],
+        [
+          108,
+          "LOAD_GLOBAL",
+          "round"
+        ],
+        [
+          110,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          112,
+          "LOAD_CONST",
+          "mic_b_x"
+        ],
+        [
+          114,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          116,
+          "LOAD_FAST",
+          "_P"
+        ],
+        [
+          118,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          120,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          122,
+          "LOAD_CONST",
+          "mic_b_y"
+        ],
+        [
+          124,
+          "LOAD_GLOBAL",
+          "round"
+        ],
+        [
+          126,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          128,
+          "LOAD_CONST",
+          "mic_b_y"
+        ],
+        [
+          130,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          132,
+          "LOAD_FAST",
+          "_P"
+        ],
+        [
+          134,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          136,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          138,
+          "LOAD_CONST",
+          "mic_b_dist"
+        ],
+        [
+          140,
+          "LOAD_GLOBAL",
+          "round"
+        ],
+        [
+          142,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          144,
+          "LOAD_CONST",
+          "mic_b_dist"
+        ],
+        [
+          146,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          148,
+          "LOAD_FAST",
+          "_P"
+        ],
+        [
+          150,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          152,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          154,
+          "LOAD_CONST",
+          "mic_b_spkr"
+        ],
+        [
+          156,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          158,
+          "LOAD_CONST",
+          "mic_b_spkr"
+        ],
+        [
+          160,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          162,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          164,
+          "LOAD_CONST",
+          "mic_b_phase_inv"
+        ],
+        [
+          166,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          168,
+          "LOAD_CONST",
+          "mic_b_phase_inv"
+        ],
+        [
+          170,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          172,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          174,
+          "LOAD_CONST",
+          "mic_a_level"
+        ],
+        [
+          176,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          178,
+          "LOAD_CONST",
+          "mic_a_level"
+        ],
+        [
+          180,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          182,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          184,
+          "LOAD_CONST",
+          "mic_b_level"
+        ],
+        [
+          186,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          188,
+          "LOAD_CONST",
+          "mic_b_level"
+        ],
+        [
+          190,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          192,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          194,
+          "LOAD_CONST",
+          "rear_mic_level"
+        ],
+        [
+          196,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          198,
+          "LOAD_CONST",
+          "rear_mic_level"
+        ],
+        [
+          200,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          202,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          204,
+          "LOAD_CONST",
+          "mic_45_deg_level"
+        ],
+        [
+          206,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          208,
+          "LOAD_CONST",
+          "mic_45_deg_level"
+        ],
+        [
+          210,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          212,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          214,
+          "LOAD_CONST",
+          "respire"
+        ],
+        [
+          216,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          218,
+          "LOAD_CONST",
+          "respire"
+        ],
+        [
+          220,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          222,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          224,
+          "LOAD_CONST",
+          "hpf"
+        ],
+        [
+          226,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          228,
+          "LOAD_CONST",
+          "hpf"
+        ],
+        [
+          230,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          232,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          234,
+          "LOAD_CONST",
+          "lpf"
+        ],
+        [
+          236,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          238,
+          "LOAD_CONST",
+          "lpf"
+        ],
+        [
+          240,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          242,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          244,
+          "LOAD_CONST",
+          "level"
+        ],
+        [
+          246,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          248,
+          "LOAD_CONST",
+          "level"
+        ],
+        [
+          250,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          252,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          254,
+          "LOAD_CONST",
+          "bp"
+        ],
+        [
+          256,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          258,
+          "LOAD_METHOD",
+          "get_bypass"
+        ],
+        [
+          260,
+          "CALL_METHOD",
+          "0"
+        ],
+        [
+          262,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          264,
+          "BUILD_TUPLE",
+          "22"
+        ],
+        [
+          266,
+          "CALL_FUNCTION",
+          "1"
+        ],
+        [
+          268,
+          "STORE_FAST",
+          "memento"
+        ],
+        [
+          270,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          272,
+          "LOAD_METHOD",
+          "restore_from_memento"
+        ],
+        [
+          274,
+          "LOAD_FAST",
+          "memento"
+        ],
+        [
+          276,
+          "CALL_METHOD",
+          "1"
+        ],
+        [
+          278,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          280,
+          "LOAD_GLOBAL",
+          "super"
+        ],
+        [
+          282,
+          "CALL_FUNCTION",
+          "0"
+        ],
+        [
+          284,
+          "LOAD_METHOD",
+          "sync"
+        ],
+        [
+          286,
+          "LOAD_FAST",
+          "state"
+        ],
+        [
+          288,
+          "LOAD_FAST",
+          "is_notification"
+        ],
+        [
+          290,
+          "CALL_METHOD",
+          "2"
+        ],
+        [
+          292,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          294,
+          "LOAD_CONST",
+          "None"
+        ],
+        [
+          296,
+          "RETURN_VALUE",
+          "None"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/ui/afx/base.pyc",
+      "function": "Effect.get_data_from_device",
+      "source_line": 1334,
+      "instructions": [
+        [
+          0,
+          "SETUP_FINALLY",
+          "94"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "effect_get_single_settings"
+        ],
+        [
+          6,
+          "POP_JUMP_IF_FALSE",
+          "56"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "binder"
+        ],
+        [
+          12,
+          "LOAD_ATTR",
+          "device"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "request"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "effect_get_cmd"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          22,
+          "LOAD_ATTR",
+          "id"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          "2147483648L"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "type_id"
+        ],
+        [
+          30,
+          "BINARY_OR",
+          "None"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "('ext3',)"
+        ],
+        [
+          34,
+          "CALL_FUNCTION_KW",
+          "3"
+        ],
+        [
+          36,
+          "STORE_FAST",
+          "data"
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          40,
+          "LOAD_METHOD",
+          "sync"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          "0"
+        ],
+        [
+          46,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          48,
+          "LOAD_CONST",
+          "False"
+        ],
+        [
+          50,
+          "CALL_METHOD",
+          "2"
+        ],
+        [
+          52,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          54,
+          "JUMP_FORWARD",
+          "90"
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          58,
+          "LOAD_ATTR",
+          "binder"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "device"
+        ],
+        [
+          62,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          66,
+          "LOAD_ATTR",
+          "effect_get_cmd"
+        ],
+        [
+          68,
+          "CALL_METHOD",
+          "1"
+        ],
+        [
+          70,
+          "STORE_FAST",
+          "data"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          74,
+          "LOAD_METHOD",
+          "sync"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "id"
+        ],
+        [
+          82,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          "False"
+        ],
+        [
+          86,
+          "CALL_METHOD",
+          "2"
+        ],
+        [
+          88,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          90,
+          "POP_BLOCK",
+          "None"
+        ],
+        [
+          92,
+          "JUMP_FORWARD",
+          "158"
+        ],
+        [
+          94,
+          "DUP_TOP",
+          "None"
+        ],
+        [
+          96,
+          "LOAD_GLOBAL",
+          "Exception"
+        ],
+        [
+          98,
+          "COMPARE_OP",
+          "exception-match"
+        ],
+        [
+          100,
+          "POP_JUMP_IF_FALSE",
+          "156"
+        ],
+        [
+          102,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          104,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          106,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          108,
+          "SETUP_FINALLY",
+          "144"
+        ],
+        [
+          110,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          112,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          114,
+          "LOAD_GLOBAL",
+          "traceback"
+        ],
+        [
+          116,
+          "LOAD_METHOD",
+          "format_exc"
+        ],
+        [
+          118,
+          "CALL_METHOD",
+          "0"
+        ],
+        [
+          120,
+          "CALL_METHOD",
+          "1"
+        ],
+        [
+          122,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          124,
+          "LOAD_GLOBAL",
+          "log"
+        ],
+        [
+          126,
+          "LOAD_METHOD",
+          "e"
+        ],
+        [
+          128,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          130,
+          "LOAD_ATTR",
+          "effect_get_cmd"
+        ],
+        [
+          132,
+          "LOAD_CONST",
+          " Failed "
+        ],
+        [
+          134,
+          "LOAD_FAST",
+          "e"
+        ],
+        [
+          136,
+          "CALL_METHOD",
+          "3"
+        ],
+        [
+          138,
+          "POP_TOP",
+          "None"
+        ],
+        [
+          140,
+          "POP_BLOCK",
+          "None"
+        ],
+        [
+          142,
+          "BEGIN_FINALLY",
+          "None"
+        ],
+        [
+          144,
+          "LOAD_CONST",
+          "None"
+        ],
+        [
+          146,
+          "STORE_FAST",
+          "e"
+        ],
+        [
+          148,
+          "DELETE_FAST",
+          "e"
+        ],
+        [
+          150,
+          "END_FINALLY",
+          "None"
+        ],
+        [
+          152,
+          "POP_EXCEPT",
+          "None"
+        ],
+        [
+          154,
+          "JUMP_FORWARD",
+          "158"
+        ],
+        [
+          156,
+          "END_FINALLY",
+          "None"
+        ],
+        [
+          158,
+          "LOAD_CONST",
+          "None"
+        ],
+        [
+          160,
+          "RETURN_VALUE",
+          "None"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/dev/reports.pyc",
+      "function": "Field._getctype",
+      "source_line": 160,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "getattr"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "ctypes"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "c_{}"
+        ],
+        [
+          6,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "ct"
+        ],
+        [
+          10,
+          "CALL_METHOD",
+          "1"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          14,
+          "RETURN_VALUE",
+          "None"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/dev/reports.pyc",
+      "function": "Payload.struct.PayloadStruct",
+      "source_line": 459,
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "Payload.struct.<locals>.PayloadStruct"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "1"
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "_pack_"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          {
+            "code_name": "<listcomp>",
+            "filename": "antelope/dev/reports.py",
+            "source_line": 461
+          }
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          "Payload.struct.<locals>.PayloadStruct.<listcomp>"
+        ],
+        [
+          16,
+          "MAKE_FUNCTION",
+          "0"
+        ],
+        [
+          18,
+          "LOAD_CLASSDEREF",
+          "self"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "fields"
+        ],
+        [
+          22,
+          "GET_ITER",
+          "None"
+        ],
+        [
+          24,
+          "CALL_FUNCTION",
+          "1"
+        ],
+        [
+          26,
+          "STORE_NAME",
+          "_fields_"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          "None"
+        ],
+        [
+          30,
+          "RETURN_VALUE",
+          "None"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/dev/reports.pyc",
+      "function": "Request.process_response.ResponseStruct",
+      "source_line": 562,
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "Request.process_response.<locals>.ResponseStruct"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "1"
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "_pack_"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          "header"
+        ],
+        [
+          14,
+          "LOAD_CLASSDEREF",
+          "HeaderStruct"
+        ],
+        [
+          16,
+          "BUILD_TUPLE",
+          "2"
+        ],
+        [
+          18,
+          "LOAD_NAME",
+          "Field"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          "contents"
+        ],
+        [
+          22,
+          "LOAD_CLASSDEREF",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "format_dict"
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          "returns"
+        ],
+        [
+          28,
+          "BINARY_SUBSCR",
+          "None"
+        ],
+        [
+          30,
+          "CALL_FUNCTION",
+          "2"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "tuple"
+        ],
+        [
+          34,
+          "BUILD_LIST",
+          "2"
+        ],
+        [
+          36,
+          "STORE_NAME",
+          "_fields_"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "None"
+        ],
+        [
+          40,
+          "RETURN_VALUE",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "implementation_sha256": {
+    "crates/ac-device/examples/support/cabinet_bank.rs": "12aff256871f00346c0243cc222297e9c67a486ba1b4f9d46696527ba202629e",
+    "crates/ac-device/examples/decode_cabinet_bank.rs": "1a3dc50acc1a9785c700442b9dea0c1de391c1d025c7840d7519825fe73fc5bd",
+    "tools/build_cabinet_bank_fixture.py": "8b7004ddbb02e047bf0bb48ae6fd19ce9a9dfb03e86c5a1bdfe3c335289d9245"
+  },
+  "production_source_sha256": {
+    "crates/ac-device/src/afx_config.rs": "b37c384adfdafc472d5e9353527ae031728e66d099e537924f76ce9226082316",
+    "crates/ac-device/src/afx_config/indexed.rs": "e243c4bfa73fbd796a2e42f5f19f12b62338288d7251cbadd549e22fbfb52917",
+    "crates/ac-device/src/afx_config/indexed_catalog.rs": "acb75ad5e14d1bfad847472d009ac01da5d84a0f4e682d58d2be267f80013266",
+    "crates/ac-device/src/afx_config/amp_bank.rs": "a48220578975459120e35cd74def2a9702a69df0e0c4288eb79cd4c935fe73da",
+    "crates/ac-device/src/afx_config_catalog.rs": "63f60ac062d47cedc6b4c4eb33908443a478fd195d6dbf58c59e6a1e1d5cc297",
+    "crates/ac-device/src/hid.rs": "f9e7f20409afc2045d07e1f8a3145ba6f219b197e1e35f55d94c74cbcc291ce6",
+    "crates/ac-device/src/query.rs": "c5edb6039d39d48120f41a412ed8c0c13a09f32f4f50b62d18e095ff4ffcca0d",
+    "crates/ac-proto/src/codec.rs": "a8c4a6bbc3e99af2f089c1f9a60b81dfd83ed961fa6523af3ee24910c66e1358",
+    "crates/acctl/src/main.rs": "eae87baa99d1170beeabd8bdc986f06d130b79c6de8ad9041c4a040fb54bb487",
+    "crates/anteloped/src/read_only.rs": "b53101e45cb6fff02bcc110ec261a32bbd6472dacec713f79328cd8d38f0b7cb",
+    "crates/anteloped/src/hydration.rs": "58af80be50abcbe9f0992d24e63b6bb3534742b98befc376bbea8ab824d4f932",
+    "crates/ac-ui/src/main.rs": "ce11f35e3d9cd59c9f11c8232e8dcfb19d08aea8e414f0eaf876c0d3481a67cf",
+    "crates/ac-ui/ui/design.html": "40b011e56586f97a1f783467c4be78c945e737d179246d5b01c1b2c0e343ea70",
+    "crates/ac-ui/ui/assets/device-bridge.js": "007be73b252b152081f1a64c23d0a170c318bc413617a1c1f2deb4eb5443ebf0"
+  }
+}

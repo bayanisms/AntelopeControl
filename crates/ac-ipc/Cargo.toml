@@ -1,0 +1,11 @@
+[package]
+name = "ac-ipc"
+version.workspace = true
+edition.workspace = true
+description = "Typed local IPC contract for anteloped clients"
+
+[dependencies]
+ac-schema = { path = "../ac-schema" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

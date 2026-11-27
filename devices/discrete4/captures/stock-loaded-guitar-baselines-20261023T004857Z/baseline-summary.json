@@ -1,0 +1,206 @@
+{
+  "scope": "Passive CLI snapshot of user-prepared stock panel log; no new hardware request or stock IPC",
+  "files": [
+    {
+      "source": "/Users/Shared/.AntelopeAudio/logs/managerserver.txt",
+      "snapshot": "devices/discrete4/captures/stock-loaded-guitar-baselines-20261023T004857Z/managerserver.txt",
+      "bytes": 635086,
+      "sha256": "2c67bc9782d21047207277f27a53f1002637096fc5410913af0b1382686fbdd8"
+    },
+    {
+      "source": "/Users/Shared/.AntelopeAudio/logs/discrete4.txt",
+      "snapshot": "devices/discrete4/captures/stock-loaded-guitar-baselines-20261023T004857Z/discrete4.txt",
+      "bytes": 790424,
+      "sha256": "284a59b3e7ff983610da1da03ed98236f1c0b6f75b5c6e6cebb0e868b74f858d"
+    }
+  ],
+  "latest_two_amp_order": {
+    "line": 5079,
+    "header": "[W 22.10.2026 17:45:15.671]  Request: 0x70 0x5B 0x0 0x0 (SET_AFX_ORDER)",
+    "channel_id": 0,
+    "guitar_slots": [
+      {
+        "slot": 0,
+        "inst": 0,
+        "type": 3
+      },
+      {
+        "slot": 1,
+        "inst": 1,
+        "type": 3
+      }
+    ],
+    "stock_success_logged": true,
+    "evidence_kind": "decoded stock order request; not a rack GET"
+  },
+  "latest_amp_states": {
+    "0": {
+      "line": 5051,
+      "header": "[W 22.10.2026 17:45:07.182]  Request: 0x70 0x24 0x0 0x0 (SET_GUITAR_AMP_CONF)",
+      "fields": {
+        "bass": 27,
+        "boost": 0,
+        "density": 0,
+        "gain": 70,
+        "inst_id": 0,
+        "level": 0,
+        "mid": 85,
+        "midfreq": 0,
+        "mode1": 0,
+        "mode2": 0,
+        "mode3": 0,
+        "mode4": 0,
+        "mode5": 0,
+        "model": 0,
+        "nbytes": 18,
+        "nparams": 3,
+        "payload_id": 21,
+        "presence": 50,
+        "treble": 16,
+        "type_id": 3,
+        "volume": 89
+      },
+      "stock_success_logged": true,
+      "evidence_kind": "decoded stock SET request; not a GET readback"
+    },
+    "1": {
+      "line": 5222,
+      "header": "[W 22.10.2026 17:45:23.326]  Request: 0x70 0x24 0x0 0x0 (SET_GUITAR_AMP_CONF)",
+      "fields": {
+        "bass": 50,
+        "boost": 39,
+        "density": 0,
+        "gain": 33,
+        "inst_id": 1,
+        "level": 0,
+        "mid": 26,
+        "midfreq": 0,
+        "mode1": 1,
+        "mode2": 0,
+        "mode3": 1,
+        "mode4": 0,
+        "mode5": 1,
+        "model": 6,
+        "nbytes": 18,
+        "nparams": 3,
+        "payload_id": 21,
+        "presence": 68,
+        "treble": 57,
+        "type_id": 3,
+        "volume": 86
+      },
+      "stock_success_logged": true,
+      "evidence_kind": "decoded stock SET request; not a GET readback"
+    }
+  },
+  "hardware_gets_issued_by_assistant": 0,
+  "hardware_sets_issued_by_assistant": 0,
+  "configuration_authoritative": false,
+  "instance_selection_verified": false,
+  "hardware_writes_enabled": false,
+  "new_gets_added_to_hydration": false,
+  "daw_mode_gets_enabled": false,
+  "computer_use": false,
+  "comparable_get_fields_from_logged_sets": {
+    "0": {
+      "model": 0,
+      "gain": 70,
+      "bass": 27,
+      "mid": 85,
+      "midfreq": 0,
+      "treble": 16,
+      "density": 0,
+      "presence": 50,
+      "volume": 89,
+      "boost": 0,
+      "mode1": 0,
+      "mode2": 0,
+      "mode3": 0,
+      "mode4": 0,
+      "mode5": 0,
+      "level": 0
+    },
+    "1": {
+      "model": 6,
+      "gain": 33,
+      "bass": 50,
+      "mid": 26,
+      "midfreq": 0,
+      "treble": 57,
+      "density": 0,
+      "presence": 68,
+      "volume": 86,
+      "boost": 39,
+      "mode1": 1,
+      "mode2": 0,
+      "mode3": 1,
+      "mode4": 0,
+      "mode5": 1,
+      "level": 0
+    }
+  },
+  "different_logged_fields": {
+    "model": {
+      "instance_0": 0,
+      "instance_1": 6
+    },
+    "gain": {
+      "instance_0": 70,
+      "instance_1": 33
+    },
+    "bass": {
+      "instance_0": 27,
+      "instance_1": 50
+    },
+    "mid": {
+      "instance_0": 85,
+      "instance_1": 26
+    },
+    "treble": {
+      "instance_0": 16,
+      "instance_1": 57
+    },
+    "presence": {
+      "instance_0": 50,
+      "instance_1": 68
+    },
+    "volume": {
+      "instance_0": 89,
+      "instance_1": 86
+    },
+    "boost": {
+      "instance_0": 0,
+      "instance_1": 39
+    },
+    "mode1": {
+      "instance_0": 0,
+      "instance_1": 1
+    },
+    "mode3": {
+      "instance_0": 0,
+      "instance_1": 1
+    },
+    "mode5": {
+      "instance_0": 0,
+      "instance_1": 1
+    }
+  },
+  "get_fields_not_established_by_logged_sets": [
+    "enabled"
+  ],
+  "last_logged_availability": {
+    "3": {
+      "line": 5077,
+      "header_text": "[I 22.10.2026 17:45:11.345] Response: 0x75 0x10 0xC 0x0 ",
+      "type_id": 3,
+      "count": 3
+    },
+    "4": {
+      "line": 5077,
+      "header_text": "[I 22.10.2026 17:45:11.345] Response: 0x75 0x10 0xC 0x0 ",
+      "type_id": 4,
+      "count": 4
+    }
+  },
+  "ownership_handoff": "pending user action; stock panel and root-owned server active; no direct HID test attempted"
+}

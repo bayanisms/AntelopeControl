@@ -1,0 +1,1045 @@
+{
+  "version": 5,
+  "groups": [
+    {
+      "group_id": "PREAMP0",
+      "group_name": "PREAMP",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "PREAMP0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "PREAMP0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "PREAMP0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "PREAMP0CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "COM_PLAY0",
+      "group_name": "COMPUTER PLAY",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "COM_PLAY0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "COM_PLAY0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "COM_PLAY0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "COM_PLAY0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "COM_PLAY0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "COM_PLAY0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "COM_PLAY0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "COM_PLAY0CH8"
+        },
+        {
+          "name": "9",
+          "uniqueid": "COM_PLAY0CH9"
+        },
+        {
+          "name": "10",
+          "uniqueid": "COM_PLAY0CH10"
+        },
+        {
+          "name": "11",
+          "uniqueid": "COM_PLAY0CH11"
+        },
+        {
+          "name": "12",
+          "uniqueid": "COM_PLAY0CH12"
+        },
+        {
+          "name": "13",
+          "uniqueid": "COM_PLAY0CH13"
+        },
+        {
+          "name": "14",
+          "uniqueid": "COM_PLAY0CH14"
+        },
+        {
+          "name": "15",
+          "uniqueid": "COM_PLAY0CH15"
+        },
+        {
+          "name": "16",
+          "uniqueid": "COM_PLAY0CH16"
+        }
+      ]
+    },
+    {
+      "group_id": "ADAT_IN0",
+      "group_name": "ADAT IN",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "ADAT_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "ADAT_IN0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "ADAT_IN0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "ADAT_IN0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "ADAT_IN0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "ADAT_IN0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "ADAT_IN0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "ADAT_IN0CH8"
+        }
+      ]
+    },
+    {
+      "group_id": "SPDIF_IN0",
+      "group_name": "SPDIF IN",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "SPDIF_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "SPDIF_IN0CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "AFX_OUT0",
+      "group_name": "AFX OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "AFX_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "AFX_OUT0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "AFX_OUT0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "AFX_OUT0CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_OUT0",
+      "group_name": "LOOPBACK HP 1/MON",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT0CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_OUT1",
+      "group_name": "LOOPBACK HP 2",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT1CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT1CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_OUT2",
+      "group_name": "MIX3 L/R",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT2CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT2CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_OUT3",
+      "group_name": "MIX4 L/R",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_OUT3CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_OUT3CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "MUTE0",
+      "group_name": "MUTE",
+      "channels": [
+        {
+          "name": "M",
+          "uniqueid": "MUTE0CH1"
+        }
+      ]
+    },
+    {
+      "group_id": "OSCILLATOR0",
+      "group_name": "OSCILLATOR",
+      "channels": [
+        {
+          "name": "O1",
+          "uniqueid": "OSCILLATOR0CH1"
+        },
+        {
+          "name": "O2",
+          "uniqueid": "OSCILLATOR0CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "PREAMP_EMULATED0",
+      "group_name": "EMU MIC",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "PREAMP_EMULATED0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "PREAMP_EMULATED0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "PREAMP_EMULATED0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "PREAMP_EMULATED0CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "LINE_OUT0",
+      "group_name": "LINE OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "LINE_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "LINE_OUT0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "LINE_OUT0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "LINE_OUT0CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "HEADPHONES0",
+      "group_name": "HP1",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "HEADPHONES0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "HEADPHONES0CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "HEADPHONES1",
+      "group_name": "HP2",
+      "channels": [
+        {
+          "name": "3",
+          "uniqueid": "HEADPHONES1CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "HEADPHONES1CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "HEADPHONES2",
+      "group_name": "HP3",
+      "channels": [
+        {
+          "name": "3",
+          "uniqueid": "HEADPHONES2CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "HEADPHONES2CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "HEADPHONES3",
+      "group_name": "HP4",
+      "channels": [
+        {
+          "name": "3",
+          "uniqueid": "HEADPHONES3CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "HEADPHONES3CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "MONITOR0",
+      "group_name": "MONITOR",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MONITOR0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MONITOR0CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "COM_REC0",
+      "group_name": "COMPUTER REC",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "COM_REC0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "COM_REC0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "COM_REC0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "COM_REC0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "COM_REC0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "COM_REC0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "COM_REC0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "COM_REC0CH8"
+        },
+        {
+          "name": "9",
+          "uniqueid": "COM_REC0CH9"
+        },
+        {
+          "name": "10",
+          "uniqueid": "COM_REC0CH10"
+        },
+        {
+          "name": "11",
+          "uniqueid": "COM_REC0CH11"
+        },
+        {
+          "name": "12",
+          "uniqueid": "COM_REC0CH12"
+        },
+        {
+          "name": "13",
+          "uniqueid": "COM_REC0CH13"
+        },
+        {
+          "name": "14",
+          "uniqueid": "COM_REC0CH14"
+        },
+        {
+          "name": "15",
+          "uniqueid": "COM_REC0CH15"
+        },
+        {
+          "name": "16",
+          "uniqueid": "COM_REC0CH16"
+        }
+      ]
+    },
+    {
+      "group_id": "ADAT_OUT0",
+      "group_name": "ADAT OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "ADAT_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "ADAT_OUT0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "ADAT_OUT0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "ADAT_OUT0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "ADAT_OUT0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "ADAT_OUT0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "ADAT_OUT0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "ADAT_OUT0CH8"
+        }
+      ]
+    },
+    {
+      "group_id": "SPDIF_OUT0",
+      "group_name": "SPDIF OUT",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "SPDIF_OUT0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "SPDIF_OUT0CH2"
+        }
+      ]
+    },
+    {
+      "group_id": "AFX_IN0",
+      "group_name": "AFX IN",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "AFX_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "AFX_IN0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "AFX_IN0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "AFX_IN0CH4"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_IN0",
+      "group_name": "MIX CH1",
+      "channels": [
+        {
+          "name": "1",
+          "uniqueid": "MIXER_IN0CH1"
+        },
+        {
+          "name": "2",
+          "uniqueid": "MIXER_IN0CH2"
+        },
+        {
+          "name": "3",
+          "uniqueid": "MIXER_IN0CH3"
+        },
+        {
+          "name": "4",
+          "uniqueid": "MIXER_IN0CH4"
+        },
+        {
+          "name": "5",
+          "uniqueid": "MIXER_IN0CH5"
+        },
+        {
+          "name": "6",
+          "uniqueid": "MIXER_IN0CH6"
+        },
+        {
+          "name": "7",
+          "uniqueid": "MIXER_IN0CH7"
+        },
+        {
+          "name": "8",
+          "uniqueid": "MIXER_IN0CH8"
+        },
+        {
+          "name": "9",
+          "uniqueid": "MIXER_IN0CH9"
+        },
+        {
+          "name": "10",
+          "uniqueid": "MIXER_IN0CH10"
+        },
+        {
+          "name": "11",
+          "uniqueid": "MIXER_IN0CH11"
+        },
+        {
+          "name": "12",
+          "uniqueid": "MIXER_IN0CH12"
+        },
+        {
+          "name": "13",
+          "uniqueid": "MIXER_IN0CH13"
+        },
+        {
+          "name": "14",
+          "uniqueid": "MIXER_IN0CH14"
+        },
+        {
+          "name": "15",
+          "uniqueid": "MIXER_IN0CH15"
+        },
+        {
+          "name": "16",
+          "uniqueid": "MIXER_IN0CH16"
+        },
+        {
+          "name": "17",
+          "uniqueid": "MIXER_IN0CH17"
+        },
+        {
+          "name": "18",
+          "uniqueid": "MIXER_IN0CH18"
+        },
+        {
+          "name": "19",
+          "uniqueid": "MIXER_IN0CH19"
+        },
+        {
+          "name": "20",
+          "uniqueid": "MIXER_IN0CH20"
+        },
+        {
+          "name": "21",
+          "uniqueid": "MIXER_IN0CH21"
+        },
+        {
+          "name": "22",
+          "uniqueid": "MIXER_IN0CH22"
+        },
+        {
+          "name": "23",
+          "uniqueid": "MIXER_IN0CH23"
+        },
+        {
+          "name": "24",
+          "uniqueid": "MIXER_IN0CH24"
+        },
+        {
+          "name": "25",
+          "uniqueid": "MIXER_IN0CH25"
+        },
+        {
+          "name": "26",
+          "uniqueid": "MIXER_IN0CH26"
+        },
+        {
+          "name": "27",
+          "uniqueid": "MIXER_IN0CH27"
+        },
+        {
+          "name": "28",
+          "uniqueid": "MIXER_IN0CH28"
+        },
+        {
+          "name": "29",
+          "uniqueid": "MIXER_IN0CH29"
+        },
+        {
+          "name": "30",
+          "uniqueid": "MIXER_IN0CH30"
+        },
+        {
+          "name": "31",
+          "uniqueid": "MIXER_IN0CH31"
+        },
+        {
+          "name": "32",
+          "uniqueid": "MIXER_IN0CH32"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_IN1",
+      "group_name": "MIX CH2",
+      "channels": [
+        {
+          "name": "33",
+          "uniqueid": "MIXER_IN1CH33"
+        },
+        {
+          "name": "34",
+          "uniqueid": "MIXER_IN1CH34"
+        },
+        {
+          "name": "35",
+          "uniqueid": "MIXER_IN1CH35"
+        },
+        {
+          "name": "36",
+          "uniqueid": "MIXER_IN1CH36"
+        },
+        {
+          "name": "37",
+          "uniqueid": "MIXER_IN1CH37"
+        },
+        {
+          "name": "38",
+          "uniqueid": "MIXER_IN1CH38"
+        },
+        {
+          "name": "39",
+          "uniqueid": "MIXER_IN1CH39"
+        },
+        {
+          "name": "40",
+          "uniqueid": "MIXER_IN1CH40"
+        },
+        {
+          "name": "41",
+          "uniqueid": "MIXER_IN1CH41"
+        },
+        {
+          "name": "42",
+          "uniqueid": "MIXER_IN1CH42"
+        },
+        {
+          "name": "43",
+          "uniqueid": "MIXER_IN1CH43"
+        },
+        {
+          "name": "44",
+          "uniqueid": "MIXER_IN1CH44"
+        },
+        {
+          "name": "45",
+          "uniqueid": "MIXER_IN1CH45"
+        },
+        {
+          "name": "46",
+          "uniqueid": "MIXER_IN1CH46"
+        },
+        {
+          "name": "47",
+          "uniqueid": "MIXER_IN1CH47"
+        },
+        {
+          "name": "48",
+          "uniqueid": "MIXER_IN1CH48"
+        },
+        {
+          "name": "49",
+          "uniqueid": "MIXER_IN1CH49"
+        },
+        {
+          "name": "50",
+          "uniqueid": "MIXER_IN1CH50"
+        },
+        {
+          "name": "51",
+          "uniqueid": "MIXER_IN1CH51"
+        },
+        {
+          "name": "52",
+          "uniqueid": "MIXER_IN1CH52"
+        },
+        {
+          "name": "53",
+          "uniqueid": "MIXER_IN1CH53"
+        },
+        {
+          "name": "54",
+          "uniqueid": "MIXER_IN1CH54"
+        },
+        {
+          "name": "55",
+          "uniqueid": "MIXER_IN1CH55"
+        },
+        {
+          "name": "56",
+          "uniqueid": "MIXER_IN1CH56"
+        },
+        {
+          "name": "57",
+          "uniqueid": "MIXER_IN1CH57"
+        },
+        {
+          "name": "58",
+          "uniqueid": "MIXER_IN1CH58"
+        },
+        {
+          "name": "59",
+          "uniqueid": "MIXER_IN1CH59"
+        },
+        {
+          "name": "60",
+          "uniqueid": "MIXER_IN1CH60"
+        },
+        {
+          "name": "61",
+          "uniqueid": "MIXER_IN1CH61"
+        },
+        {
+          "name": "62",
+          "uniqueid": "MIXER_IN1CH62"
+        },
+        {
+          "name": "63",
+          "uniqueid": "MIXER_IN1CH63"
+        },
+        {
+          "name": "64",
+          "uniqueid": "MIXER_IN1CH64"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_IN2",
+      "group_name": "MIX CH3",
+      "channels": [
+        {
+          "name": "33",
+          "uniqueid": "MIXER_IN2CH33"
+        },
+        {
+          "name": "34",
+          "uniqueid": "MIXER_IN2CH34"
+        },
+        {
+          "name": "35",
+          "uniqueid": "MIXER_IN2CH35"
+        },
+        {
+          "name": "36",
+          "uniqueid": "MIXER_IN2CH36"
+        },
+        {
+          "name": "37",
+          "uniqueid": "MIXER_IN2CH37"
+        },
+        {
+          "name": "38",
+          "uniqueid": "MIXER_IN2CH38"
+        },
+        {
+          "name": "39",
+          "uniqueid": "MIXER_IN2CH39"
+        },
+        {
+          "name": "40",
+          "uniqueid": "MIXER_IN2CH40"
+        },
+        {
+          "name": "41",
+          "uniqueid": "MIXER_IN2CH41"
+        },
+        {
+          "name": "42",
+          "uniqueid": "MIXER_IN2CH42"
+        },
+        {
+          "name": "43",
+          "uniqueid": "MIXER_IN2CH43"
+        },
+        {
+          "name": "44",
+          "uniqueid": "MIXER_IN2CH44"
+        },
+        {
+          "name": "45",
+          "uniqueid": "MIXER_IN2CH45"
+        },
+        {
+          "name": "46",
+          "uniqueid": "MIXER_IN2CH46"
+        },
+        {
+          "name": "47",
+          "uniqueid": "MIXER_IN2CH47"
+        },
+        {
+          "name": "48",
+          "uniqueid": "MIXER_IN2CH48"
+        },
+        {
+          "name": "49",
+          "uniqueid": "MIXER_IN2CH49"
+        },
+        {
+          "name": "50",
+          "uniqueid": "MIXER_IN2CH50"
+        },
+        {
+          "name": "51",
+          "uniqueid": "MIXER_IN2CH51"
+        },
+        {
+          "name": "52",
+          "uniqueid": "MIXER_IN2CH52"
+        },
+        {
+          "name": "53",
+          "uniqueid": "MIXER_IN2CH53"
+        },
+        {
+          "name": "54",
+          "uniqueid": "MIXER_IN2CH54"
+        },
+        {
+          "name": "55",
+          "uniqueid": "MIXER_IN2CH55"
+        },
+        {
+          "name": "56",
+          "uniqueid": "MIXER_IN2CH56"
+        },
+        {
+          "name": "57",
+          "uniqueid": "MIXER_IN2CH57"
+        },
+        {
+          "name": "58",
+          "uniqueid": "MIXER_IN2CH58"
+        },
+        {
+          "name": "59",
+          "uniqueid": "MIXER_IN2CH59"
+        },
+        {
+          "name": "60",
+          "uniqueid": "MIXER_IN2CH60"
+        },
+        {
+          "name": "61",
+          "uniqueid": "MIXER_IN2CH61"
+        },
+        {
+          "name": "62",
+          "uniqueid": "MIXER_IN2CH62"
+        },
+        {
+          "name": "63",
+          "uniqueid": "MIXER_IN2CH63"
+        },
+        {
+          "name": "64",
+          "uniqueid": "MIXER_IN2CH64"
+        }
+      ]
+    },
+    {
+      "group_id": "MIXER_IN3",
+      "group_name": "MIX CH4",
+      "channels": [
+        {
+          "name": "33",
+          "uniqueid": "MIXER_IN3CH33"
+        },
+        {
+          "name": "34",
+          "uniqueid": "MIXER_IN3CH34"
+        },
+        {
+          "name": "35",
+          "uniqueid": "MIXER_IN3CH35"
+        },
+        {
+          "name": "36",
+          "uniqueid": "MIXER_IN3CH36"
+        },
+        {
+          "name": "37",
+          "uniqueid": "MIXER_IN3CH37"
+        },
+        {
+          "name": "38",
+          "uniqueid": "MIXER_IN3CH38"
+        },
+        {
+          "name": "39",
+          "uniqueid": "MIXER_IN3CH39"
+        },
+        {
+          "name": "40",
+          "uniqueid": "MIXER_IN3CH40"
+        },
+        {
+          "name": "41",
+          "uniqueid": "MIXER_IN3CH41"
+        },
+        {
+          "name": "42",
+          "uniqueid": "MIXER_IN3CH42"
+        },
+        {
+          "name": "43",
+          "uniqueid": "MIXER_IN3CH43"
+        },
+        {
+          "name": "44",
+          "uniqueid": "MIXER_IN3CH44"
+        },
+        {
+          "name": "45",
+          "uniqueid": "MIXER_IN3CH45"
+        },
+        {
+          "name": "46",
+          "uniqueid": "MIXER_IN3CH46"
+        },
+        {
+          "name": "47",
+          "uniqueid": "MIXER_IN3CH47"
+        },
+        {
+          "name": "48",
+          "uniqueid": "MIXER_IN3CH48"
+        },
+        {
+          "name": "49",
+          "uniqueid": "MIXER_IN3CH49"
+        },
+        {
+          "name": "50",
+          "uniqueid": "MIXER_IN3CH50"
+        },
+        {
+          "name": "51",
+          "uniqueid": "MIXER_IN3CH51"
+        },
+        {
+          "name": "52",
+          "uniqueid": "MIXER_IN3CH52"
+        },
+        {
+          "name": "53",
+          "uniqueid": "MIXER_IN3CH53"
+        },
+        {
+          "name": "54",
+          "uniqueid": "MIXER_IN3CH54"
+        },
+        {
+          "name": "55",
+          "uniqueid": "MIXER_IN3CH55"
+        },
+        {
+          "name": "56",
+          "uniqueid": "MIXER_IN3CH56"
+        },
+        {
+          "name": "57",
+          "uniqueid": "MIXER_IN3CH57"
+        },
+        {
+          "name": "58",
+          "uniqueid": "MIXER_IN3CH58"
+        },
+        {
+          "name": "59",
+          "uniqueid": "MIXER_IN3CH59"
+        },
+        {
+          "name": "60",
+          "uniqueid": "MIXER_IN3CH60"
+        },
+        {
+          "name": "61",
+          "uniqueid": "MIXER_IN3CH61"
+        },
+        {
+          "name": "62",
+          "uniqueid": "MIXER_IN3CH62"
+        },
+        {
+          "name": "63",
+          "uniqueid": "MIXER_IN3CH63"
+        },
+        {
+          "name": "64",
+          "uniqueid": "MIXER_IN3CH64"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3639 @@
+{
+  "automatic_daw_gets": false,
+  "automatic_new_gets": false,
+  "gain_vectors": [
+    {
+      "channel": 0,
+      "gain_db": -12,
+      "logical_hex": "700000001300000000000000000000005000f4",
+      "mode": 0
+    },
+    {
+      "channel": 0,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500000",
+      "mode": 0
+    },
+    {
+      "channel": 0,
+      "gain_db": 65,
+      "logical_hex": "70000000130000000000000000000000500041",
+      "mode": 0
+    },
+    {
+      "channel": 1,
+      "gain_db": -12,
+      "logical_hex": "700000001300000000000000000000005001f4",
+      "mode": 0
+    },
+    {
+      "channel": 1,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500100",
+      "mode": 0
+    },
+    {
+      "channel": 1,
+      "gain_db": 65,
+      "logical_hex": "70000000130000000000000000000000500141",
+      "mode": 0
+    },
+    {
+      "channel": 2,
+      "gain_db": -12,
+      "logical_hex": "700000001300000000000000000000005002f4",
+      "mode": 0
+    },
+    {
+      "channel": 2,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500200",
+      "mode": 0
+    },
+    {
+      "channel": 2,
+      "gain_db": 65,
+      "logical_hex": "70000000130000000000000000000000500241",
+      "mode": 0
+    },
+    {
+      "channel": 3,
+      "gain_db": -12,
+      "logical_hex": "700000001300000000000000000000005003f4",
+      "mode": 0
+    },
+    {
+      "channel": 3,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500300",
+      "mode": 0
+    },
+    {
+      "channel": 3,
+      "gain_db": 65,
+      "logical_hex": "70000000130000000000000000000000500341",
+      "mode": 0
+    },
+    {
+      "channel": 0,
+      "gain_db": -6,
+      "logical_hex": "700000001300000000000000000000005000fa",
+      "mode": 1
+    },
+    {
+      "channel": 0,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500000",
+      "mode": 1
+    },
+    {
+      "channel": 0,
+      "gain_db": 20,
+      "logical_hex": "70000000130000000000000000000000500014",
+      "mode": 1
+    },
+    {
+      "channel": 1,
+      "gain_db": -6,
+      "logical_hex": "700000001300000000000000000000005001fa",
+      "mode": 1
+    },
+    {
+      "channel": 1,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500100",
+      "mode": 1
+    },
+    {
+      "channel": 1,
+      "gain_db": 20,
+      "logical_hex": "70000000130000000000000000000000500114",
+      "mode": 1
+    },
+    {
+      "channel": 2,
+      "gain_db": -6,
+      "logical_hex": "700000001300000000000000000000005002fa",
+      "mode": 1
+    },
+    {
+      "channel": 2,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500200",
+      "mode": 1
+    },
+    {
+      "channel": 2,
+      "gain_db": 20,
+      "logical_hex": "70000000130000000000000000000000500214",
+      "mode": 1
+    },
+    {
+      "channel": 3,
+      "gain_db": -6,
+      "logical_hex": "700000001300000000000000000000005003fa",
+      "mode": 1
+    },
+    {
+      "channel": 3,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500300",
+      "mode": 1
+    },
+    {
+      "channel": 3,
+      "gain_db": 20,
+      "logical_hex": "70000000130000000000000000000000500314",
+      "mode": 1
+    },
+    {
+      "channel": 0,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500000",
+      "mode": 2
+    },
+    {
+      "channel": 0,
+      "gain_db": 10,
+      "logical_hex": "7000000013000000000000000000000050000a",
+      "mode": 2
+    },
+    {
+      "channel": 0,
+      "gain_db": 40,
+      "logical_hex": "70000000130000000000000000000000500028",
+      "mode": 2
+    },
+    {
+      "channel": 1,
+      "gain_db": 0,
+      "logical_hex": "70000000130000000000000000000000500100",
+      "mode": 2
+    },
+    {
+      "channel": 1,
+      "gain_db": 10,
+      "logical_hex": "7000000013000000000000000000000050010a",
+      "mode": 2
+    },
+    {
+      "channel": 1,
+      "gain_db": 40,
+      "logical_hex": "70000000130000000000000000000000500128",
+      "mode": 2
+    }
+  ],
+  "hardware_io": false,
+  "input_count": 4,
+  "instrument_input_count": 2,
+  "interlocks": [
+    {
+      "channel": 0,
+      "phantom_enabled": true,
+      "phase_enabled": true,
+      "target": 0
+    },
+    {
+      "channel": 1,
+      "phantom_enabled": true,
+      "phase_enabled": true,
+      "target": 0
+    },
+    {
+      "channel": 2,
+      "phantom_enabled": true,
+      "phase_enabled": true,
+      "target": 0
+    },
+    {
+      "channel": 3,
+      "phantom_enabled": true,
+      "phase_enabled": true,
+      "target": 0
+    },
+    {
+      "channel": 0,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 1
+    },
+    {
+      "channel": 1,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 1
+    },
+    {
+      "channel": 2,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 1
+    },
+    {
+      "channel": 3,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 1
+    },
+    {
+      "channel": 0,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 2
+    },
+    {
+      "channel": 1,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 2
+    },
+    {
+      "channel": 2,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 2
+    },
+    {
+      "channel": 3,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 2
+    },
+    {
+      "channel": 0,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 3
+    },
+    {
+      "channel": 1,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 3
+    },
+    {
+      "channel": 2,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 3
+    },
+    {
+      "channel": 3,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 3
+    },
+    {
+      "channel": 0,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 4
+    },
+    {
+      "channel": 1,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 4
+    },
+    {
+      "channel": 2,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 4
+    },
+    {
+      "channel": 3,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 4
+    },
+    {
+      "channel": 0,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 5
+    },
+    {
+      "channel": 1,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 5
+    },
+    {
+      "channel": 2,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 5
+    },
+    {
+      "channel": 3,
+      "phantom_enabled": false,
+      "phase_enabled": false,
+      "target": 5
+    }
+  ],
+  "mic_groups": [
+    {
+      "channel": 0,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 0
+    },
+    {
+      "channel": 1,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 0
+    },
+    {
+      "channel": 2,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 0
+    },
+    {
+      "channel": 3,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 0
+    },
+    {
+      "channel": 0,
+      "linked": true,
+      "preamp_group_size": 2,
+      "target": 1
+    },
+    {
+      "channel": 1,
+      "linked": true,
+      "preamp_group_size": 2,
+      "target": 1
+    },
+    {
+      "channel": 2,
+      "linked": true,
+      "preamp_group_size": 2,
+      "target": 1
+    },
+    {
+      "channel": 3,
+      "linked": true,
+      "preamp_group_size": 2,
+      "target": 1
+    },
+    {
+      "channel": 0,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 2
+    },
+    {
+      "channel": 1,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 2
+    },
+    {
+      "channel": 2,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 2
+    },
+    {
+      "channel": 3,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 2
+    },
+    {
+      "channel": 0,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 3
+    },
+    {
+      "channel": 1,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 3
+    },
+    {
+      "channel": 2,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 3
+    },
+    {
+      "channel": 3,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 3
+    },
+    {
+      "channel": 0,
+      "linked": true,
+      "preamp_group_size": 4,
+      "target": 4
+    },
+    {
+      "channel": 1,
+      "linked": true,
+      "preamp_group_size": 4,
+      "target": 4
+    },
+    {
+      "channel": 2,
+      "linked": true,
+      "preamp_group_size": 4,
+      "target": 4
+    },
+    {
+      "channel": 3,
+      "linked": true,
+      "preamp_group_size": 4,
+      "target": 4
+    },
+    {
+      "channel": 0,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 5
+    },
+    {
+      "channel": 1,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 5
+    },
+    {
+      "channel": 2,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 5
+    },
+    {
+      "channel": 3,
+      "linked": false,
+      "preamp_group_size": 1,
+      "target": 5
+    }
+  ],
+  "preamp_ranges": [
+    {
+      "initial_db": 0,
+      "maximum_db": 65,
+      "minimum_db": -12,
+      "mode": 0
+    },
+    {
+      "initial_db": 0,
+      "maximum_db": 20,
+      "minimum_db": -6,
+      "mode": 1
+    },
+    {
+      "initial_db": 10,
+      "maximum_db": 40,
+      "minimum_db": 0,
+      "mode": 2
+    }
+  ],
+  "proofs": [
+    {
+      "function": "PreampKnob.on_pretype_changed",
+      "instruction_sha256": "ffb051121284b1d68320c951932aff23b96420892ca4c8a93f4e0a92a5bd248e",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "VALUES_CONFIG"
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          "gain"
+        ],
+        [
+          8,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "pretype"
+        ],
+        [
+          12,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          14,
+          "UNPACK_SEQUENCE",
+          3
+        ],
+        [
+          16,
+          "STORE_FAST",
+          "min_"
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "max_"
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "init"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "set_minmax_values"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "min_"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "max_"
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          [
+            "adjust_motion"
+          ]
+        ],
+        [
+          34,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          36,
+          "POP_TOP",
+          null
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "init"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          42,
+          "STORE_ATTR",
+          "initial_value"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          46,
+          "LOAD_METHOD",
+          "get_value"
+        ],
+        [
+          48,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          52,
+          "STORE_ATTR",
+          "_pre_change_value"
+        ],
+        [
+          54,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          56,
+          "LOAD_ATTR",
+          "QTimer"
+        ],
+        [
+          58,
+          "LOAD_METHOD",
+          "singleShot"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "timeout"
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          1000
+        ],
+        [
+          68,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "_cyclic_workaround"
+        ],
+        [
+          74,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          76,
+          "POP_TOP",
+          null
+        ],
+        [
+          78,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          80,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/widgets/knobs.pyc",
+      "module_sha256": "1993632e3523ef582f8c46a4493e63e4bea008046eb027ad6b8f22cb6ff8c838",
+      "source_line": 48
+    },
+    {
+      "function": "CustomizedPreampModel",
+      "instruction_sha256": "682363dbb036a79fa2886763b891cd237ffb6fad7df5b9f9724ea8cb68c9f77b",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "CustomizedPreampModel"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          [
+            -12,
+            65,
+            0
+          ]
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          [
+            -6,
+            20,
+            0
+          ]
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          [
+            0,
+            40,
+            10
+          ]
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          18,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          [
+            "type",
+            "gain",
+            "phantom",
+            "hpf",
+            "phase_inv",
+            "zero_cross"
+          ]
+        ],
+        [
+          30,
+          "BUILD_CONST_KEY_MAP",
+          6
+        ],
+        [
+          32,
+          "STORE_NAME",
+          "VALUES_CONFIG"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          36,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/components/preamps.pyc",
+      "module_sha256": "72c6d2d0a3ba1c0da421be7608aa1d7b8ece44045c904ac174a51f6117345142",
+      "source_line": 6
+    },
+    {
+      "function": "InputsBar",
+      "instruction_sha256": "f223df5d1565b8e43ea2a27c1f9e6a85c8900ea994d96f93f9330eb68084d9f0",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "InputsBar"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_NAME",
+          "inputs"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "Preamp"
+        ],
+        [
+          12,
+          "STORE_NAME",
+          "input_class"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          16,
+          "STORE_NAME",
+          "no_hiz_idx"
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          20,
+          "STORE_NAME",
+          "input_count"
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          8
+        ],
+        [
+          24,
+          "STORE_NAME",
+          "instances_inline"
+        ],
+        [
+          26,
+          "LOAD_CLOSURE",
+          "__class__"
+        ],
+        [
+          28,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          {
+            "code": "__init__",
+            "line": 105
+          }
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "InputsBar.__init__"
+        ],
+        [
+          34,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          36,
+          "STORE_NAME",
+          "__init__"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          {
+            "code": "_setup_widgets",
+            "line": 115
+          }
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          "InputsBar._setup_widgets"
+        ],
+        [
+          42,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          44,
+          "STORE_NAME",
+          "_setup_widgets"
+        ],
+        [
+          46,
+          "LOAD_CLOSURE",
+          "__class__"
+        ],
+        [
+          48,
+          "DUP_TOP",
+          null
+        ],
+        [
+          50,
+          "STORE_NAME",
+          "__classcell__"
+        ],
+        [
+          52,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/bars.pyc",
+      "module_sha256": "c6e495164a152f55842e5cb8064330d4985f1be3bd4a32a615b2c38b91b53d61",
+      "source_line": 99
+    },
+    {
+      "function": "InputsBar._setup_widgets",
+      "instruction_sha256": "63098ac7d0dcf53010ddd35c19404a8a7219be6eef56b0b0ea1f27e54cb9bf05",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "QHBoxLayout"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          8,
+          "STORE_FAST",
+          "lout"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "lout"
+        ],
+        [
+          12,
+          "LOAD_METHOD",
+          "setContentsMargins"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          22,
+          "CALL_METHOD",
+          4
+        ],
+        [
+          24,
+          "POP_TOP",
+          null
+        ],
+        [
+          26,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "instances_inline"
+        ],
+        [
+          32,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          34,
+          "GET_ITER",
+          null
+        ],
+        [
+          36,
+          "FOR_ITER",
+          198
+        ],
+        [
+          38,
+          "STORE_FAST",
+          "idx"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "input_count"
+        ],
+        [
+          46,
+          "COMPARE_OP",
+          "<"
+        ],
+        [
+          48,
+          "POP_JUMP_IF_FALSE",
+          116
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          54,
+          "LOAD_ATTR",
+          "no_hiz_idx"
+        ],
+        [
+          56,
+          "COMPARE_OP",
+          "<"
+        ],
+        [
+          58,
+          "POP_JUMP_IF_FALSE",
+          64
+        ],
+        [
+          60,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          62,
+          "JUMP_FORWARD",
+          66
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          66,
+          "STORE_FAST",
+          "has_hiz"
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "input_class"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          74,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          78,
+          "LOAD_ATTR",
+          "_mic_emu_model"
+        ],
+        [
+          80,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          82,
+          "LOAD_ATTR",
+          "_peaks_model"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          86,
+          "LOAD_FAST",
+          "has_hiz"
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          90,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          92,
+          "BINARY_MODULO",
+          null
+        ],
+        [
+          94,
+          "UNARY_NOT",
+          null
+        ],
+        [
+          96,
+          "LOAD_CONST",
+          [
+            "has_hiz",
+            "has_link"
+          ]
+        ],
+        [
+          98,
+          "CALL_FUNCTION_KW",
+          6
+        ],
+        [
+          100,
+          "STORE_FAST",
+          "input_"
+        ],
+        [
+          102,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          104,
+          "LOAD_ATTR",
+          "inputs"
+        ],
+        [
+          106,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "input_"
+        ],
+        [
+          110,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          112,
+          "POP_TOP",
+          null
+        ],
+        [
+          114,
+          "JUMP_FORWARD",
+          134
+        ],
+        [
+          116,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          118,
+          "LOAD_METHOD",
+          "QWidget"
+        ],
+        [
+          120,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          122,
+          "STORE_FAST",
+          "input_"
+        ],
+        [
+          124,
+          "LOAD_FAST",
+          "input_"
+        ],
+        [
+          126,
+          "LOAD_METHOD",
+          "setFixedWidth"
+        ],
+        [
+          128,
+          "LOAD_CONST",
+          135
+        ],
+        [
+          130,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          132,
+          "POP_TOP",
+          null
+        ],
+        [
+          134,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          136,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          138,
+          "COMPARE_OP",
+          "!="
+        ],
+        [
+          140,
+          "POP_JUMP_IF_FALSE",
+          150
+        ],
+        [
+          142,
+          "LOAD_FAST",
+          "lout"
+        ],
+        [
+          144,
+          "LOAD_METHOD",
+          "addStretch"
+        ],
+        [
+          146,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          148,
+          "POP_TOP",
+          null
+        ],
+        [
+          150,
+          "LOAD_FAST",
+          "lout"
+        ],
+        [
+          152,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          154,
+          "LOAD_FAST",
+          "input_"
+        ],
+        [
+          156,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          158,
+          "POP_TOP",
+          null
+        ],
+        [
+          160,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          162,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          164,
+          "LOAD_ATTR",
+          "instances_inline"
+        ],
+        [
+          166,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          168,
+          "BINARY_SUBTRACT",
+          null
+        ],
+        [
+          170,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          172,
+          "POP_JUMP_IF_TRUE",
+          36
+        ],
+        [
+          174,
+          "LOAD_FAST",
+          "lout"
+        ],
+        [
+          176,
+          "LOAD_METHOD",
+          "addStretch"
+        ],
+        [
+          178,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          180,
+          "POP_TOP",
+          null
+        ],
+        [
+          182,
+          "LOAD_FAST",
+          "lout"
+        ],
+        [
+          184,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          186,
+          "LOAD_GLOBAL",
+          "separators"
+        ],
+        [
+          188,
+          "LOAD_METHOD",
+          "AVSeparator"
+        ],
+        [
+          190,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          192,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          194,
+          "POP_TOP",
+          null
+        ],
+        [
+          196,
+          "JUMP_ABSOLUTE",
+          36
+        ],
+        [
+          198,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          200,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/bars.pyc",
+      "module_sha256": "c6e495164a152f55842e5cb8064330d4985f1be3bd4a32a615b2c38b91b53d61",
+      "source_line": 115
+    },
+    {
+      "function": "PreampStrip._setup_widgets",
+      "instruction_sha256": "1d7be75a0b3fad30fcd3093d474bd9fb3c180cab3483e0d88d3f01f325149fce",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "mic_panel"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "MicSettingsPanel"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "_mic_emu_model"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "ch_idx"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "CALL_METHOD",
+          4
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          22,
+          "STORE_ATTR",
+          "_mic_panel"
+        ],
+        [
+          24,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          26,
+          "LOAD_METHOD",
+          "QHBoxLayout"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          32,
+          "STORE_FAST",
+          "main_hbox"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "main_hbox"
+        ],
+        [
+          36,
+          "LOAD_METHOD",
+          "setContentsMargins"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          7
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          5
+        ],
+        [
+          46,
+          "CALL_METHOD",
+          4
+        ],
+        [
+          48,
+          "POP_TOP",
+          null
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "main_hbox"
+        ],
+        [
+          52,
+          "LOAD_METHOD",
+          "setSpacing"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          56,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          58,
+          "POP_TOP",
+          null
+        ],
+        [
+          60,
+          "LOAD_GLOBAL",
+          "peakmeters"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "PreampPeakmeter"
+        ],
+        [
+          64,
+          "LOAD_GLOBAL",
+          "peakmeters"
+        ],
+        [
+          66,
+          "LOAD_ATTR",
+          "PFLAGS"
+        ],
+        [
+          68,
+          "LOAD_ATTR",
+          "CLIP_LED"
+        ],
+        [
+          70,
+          "LOAD_CONST",
+          [
+            "flags"
+          ]
+        ],
+        [
+          72,
+          "CALL_FUNCTION_KW",
+          1
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          76,
+          "STORE_ATTR",
+          "peakmeter"
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "main_hbox"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "addWidget"
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          84,
+          "LOAD_ATTR",
+          "peakmeter"
+        ],
+        [
+          86,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          88,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          90,
+          "LOAD_ATTR",
+          "AlignHCenter"
+        ],
+        [
+          92,
+          "LOAD_CONST",
+          [
+            "alignment"
+          ]
+        ],
+        [
+          94,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          96,
+          "POP_TOP",
+          null
+        ],
+        [
+          98,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          100,
+          "LOAD_METHOD",
+          "QVBoxLayout"
+        ],
+        [
+          102,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          104,
+          "STORE_FAST",
+          "buttons_vbox"
+        ],
+        [
+          106,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          108,
+          "LOAD_METHOD",
+          "setSizeConstraint"
+        ],
+        [
+          110,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          112,
+          "LOAD_ATTR",
+          "QLayout"
+        ],
+        [
+          114,
+          "LOAD_ATTR",
+          "SetMinimumSize"
+        ],
+        [
+          116,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          118,
+          "POP_TOP",
+          null
+        ],
+        [
+          120,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          122,
+          "LOAD_METHOD",
+          "setSpacing"
+        ],
+        [
+          124,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          126,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          128,
+          "POP_TOP",
+          null
+        ],
+        [
+          130,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          132,
+          "LOAD_ATTR",
+          "has_link"
+        ],
+        [
+          134,
+          "POP_JUMP_IF_FALSE",
+          148
+        ],
+        [
+          136,
+          "LOAD_GLOBAL",
+          "buttons"
+        ],
+        [
+          138,
+          "LOAD_METHOD",
+          "PreampLinkButton"
+        ],
+        [
+          140,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          142,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          144,
+          "STORE_ATTR",
+          "link_btn"
+        ],
+        [
+          146,
+          "JUMP_FORWARD",
+          154
+        ],
+        [
+          148,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          150,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          152,
+          "STORE_ATTR",
+          "link_btn"
+        ],
+        [
+          154,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          156,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          158,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          160,
+          "LOAD_ATTR",
+          "link_btn"
+        ],
+        [
+          162,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          164,
+          "POP_TOP",
+          null
+        ],
+        [
+          166,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          168,
+          "LOAD_METHOD",
+          "addStretch"
+        ],
+        [
+          170,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          172,
+          "POP_TOP",
+          null
+        ],
+        [
+          174,
+          "LOAD_GLOBAL",
+          "buttons"
+        ],
+        [
+          176,
+          "LOAD_ATTR",
+          "PreampTypeButton"
+        ],
+        [
+          178,
+          "LOAD_FAST",
+          "has_hiz"
+        ],
+        [
+          180,
+          "LOAD_CONST",
+          [
+            "has_hiz"
+          ]
+        ],
+        [
+          182,
+          "CALL_FUNCTION_KW",
+          1
+        ],
+        [
+          184,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          186,
+          "STORE_ATTR",
+          "pretype_btn"
+        ],
+        [
+          188,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          190,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          192,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          194,
+          "LOAD_ATTR",
+          "pretype_btn"
+        ],
+        [
+          196,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          198,
+          "POP_TOP",
+          null
+        ],
+        [
+          200,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          202,
+          "LOAD_METHOD",
+          "addStretch"
+        ],
+        [
+          204,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          206,
+          "POP_TOP",
+          null
+        ],
+        [
+          208,
+          "LOAD_GLOBAL",
+          "buttons"
+        ],
+        [
+          210,
+          "LOAD_METHOD",
+          "PreampSettingsButton"
+        ],
+        [
+          212,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          214,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          216,
+          "STORE_ATTR",
+          "settings_btn"
+        ],
+        [
+          218,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          220,
+          "LOAD_ATTR",
+          "settings_btn"
+        ],
+        [
+          222,
+          "LOAD_METHOD",
+          "setFixedSize"
+        ],
+        [
+          224,
+          "LOAD_CONST",
+          15
+        ],
+        [
+          226,
+          "LOAD_CONST",
+          15
+        ],
+        [
+          228,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          230,
+          "POP_TOP",
+          null
+        ],
+        [
+          232,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          234,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          236,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          238,
+          "LOAD_ATTR",
+          "settings_btn"
+        ],
+        [
+          240,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          242,
+          "POP_TOP",
+          null
+        ],
+        [
+          244,
+          "LOAD_GLOBAL",
+          "view"
+        ],
+        [
+          246,
+          "LOAD_METHOD",
+          "AView"
+        ],
+        [
+          248,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          250,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          252,
+          "STORE_ATTR",
+          "dummy_btn"
+        ],
+        [
+          254,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          256,
+          "LOAD_ATTR",
+          "dummy_btn"
+        ],
+        [
+          258,
+          "LOAD_METHOD",
+          "setFixedSize"
+        ],
+        [
+          260,
+          "LOAD_CONST",
+          15
+        ],
+        [
+          262,
+          "LOAD_CONST",
+          15
+        ],
+        [
+          264,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          266,
+          "POP_TOP",
+          null
+        ],
+        [
+          268,
+          "LOAD_FAST",
+          "main_hbox"
+        ],
+        [
+          270,
+          "LOAD_METHOD",
+          "addLayout"
+        ],
+        [
+          272,
+          "LOAD_FAST",
+          "buttons_vbox"
+        ],
+        [
+          274,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          276,
+          "POP_TOP",
+          null
+        ],
+        [
+          278,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          280,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/widgets/inputs.pyc",
+      "module_sha256": "9105f05e88c2e7c670a31e7d434b606ec438332ef782e8848ca95f962b668d35",
+      "source_line": 34
+    },
+    {
+      "function": "PreampStrip._on_pretype_changed",
+      "instruction_sha256": "241f9b5207e507a415a6fea5504179c998143fa04779ae19e811afa68f3c7470",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          4,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          6,
+          "POP_JUMP_IF_FALSE",
+          20
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "dummy_btn"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "settings_btn"
+        ],
+        [
+          16,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          18,
+          "JUMP_FORWARD",
+          30
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          22,
+          "LOAD_ATTR",
+          "settings_btn"
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          26,
+          "LOAD_ATTR",
+          "dummy_btn"
+        ],
+        [
+          28,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          30,
+          "STORE_FAST",
+          "order"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          34,
+          "LOAD_METHOD",
+          "layout"
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "replaceWidget"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "order"
+        ],
+        [
+          42,
+          "CALL_FUNCTION_EX",
+          0
+        ],
+        [
+          44,
+          "STORE_FAST",
+          "replaced_item"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "replaced_item"
+        ],
+        [
+          48,
+          "POP_JUMP_IF_FALSE",
+          62
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "replaced_item"
+        ],
+        [
+          52,
+          "LOAD_METHOD",
+          "widget"
+        ],
+        [
+          54,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          56,
+          "LOAD_METHOD",
+          "hide"
+        ],
+        [
+          58,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          60,
+          "POP_TOP",
+          null
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "order"
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          -1
+        ],
+        [
+          66,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          68,
+          "LOAD_METHOD",
+          "show"
+        ],
+        [
+          70,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          72,
+          "POP_TOP",
+          null
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          76,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/widgets/inputs.pyc",
+      "module_sha256": "9105f05e88c2e7c670a31e7d434b606ec438332ef782e8848ca95f962b668d35",
+      "source_line": 78
+    },
+    {
+      "function": "PreampStrip._on_target_changed",
+      "instruction_sha256": "0f70dbbd11953ccd0a8f6a2fb7caa7cc85bcf04f7128922a5a40740ee50eae6a",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "ch_idx"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          6,
+          "COMPARE_OP",
+          "!="
+        ],
+        [
+          8,
+          "POP_JUMP_IF_FALSE",
+          14
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          12,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          18,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          20,
+          "POP_JUMP_IF_FALSE",
+          32
+        ],
+        [
+          22,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "LINK_1_ACTIVE"
+        ],
+        [
+          26,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          28,
+          "STORE_ATTR",
+          "SKIP_REGROUP_LINKING"
+        ],
+        [
+          30,
+          "JUMP_FORWARD",
+          48
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          36,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          38,
+          "POP_JUMP_IF_FALSE",
+          48
+        ],
+        [
+          40,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "LINK_2_ACTIVE"
+        ],
+        [
+          44,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          46,
+          "STORE_ATTR",
+          "SKIP_REGROUP_LINKING"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          52,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          54,
+          "POP_JUMP_IF_FALSE",
+          64
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          58,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          60,
+          "STORE_ATTR",
+          "QUADRO"
+        ],
+        [
+          62,
+          "JUMP_FORWARD",
+          78
+        ],
+        [
+          64,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          68,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          70,
+          "POP_JUMP_IF_FALSE",
+          78
+        ],
+        [
+          72,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          74,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          76,
+          "STORE_ATTR",
+          "QUADRO"
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "has_link"
+        ],
+        [
+          82,
+          "POP_JUMP_IF_FALSE",
+          100
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          86,
+          "LOAD_ATTR",
+          "link_btn"
+        ],
+        [
+          88,
+          "LOAD_METHOD",
+          "setDisabled"
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          92,
+          "LOAD_CONST",
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          94,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          96,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          98,
+          "POP_TOP",
+          null
+        ],
+        [
+          100,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          102,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/widgets/inputs.pyc",
+      "module_sha256": "9105f05e88c2e7c670a31e7d434b606ec438332ef782e8848ca95f962b668d35",
+      "source_line": 134
+    },
+    {
+      "function": "MicSettingsView._on_target_changed",
+      "instruction_sha256": "27b80f1dd731e36a77bc72a8e83cb322a3a86e02e4d6393f0bdfa191fe89bfb7",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "ch_idx"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          6,
+          "COMPARE_OP",
+          "!="
+        ],
+        [
+          8,
+          "POP_JUMP_IF_FALSE",
+          14
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          12,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          16,
+          "LOAD_ATTR",
+          "emulation_sw"
+        ],
+        [
+          18,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          22,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          24,
+          "POP_TOP",
+          null
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "phase_inv"
+        ],
+        [
+          30,
+          "LOAD_METHOD",
+          "setEnabled"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          34,
+          "UNARY_NOT",
+          null
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          38,
+          "POP_TOP",
+          null
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "phantom_sw"
+        ],
+        [
+          44,
+          "LOAD_METHOD",
+          "setEnabled"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          48,
+          "UNARY_NOT",
+          null
+        ],
+        [
+          50,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          52,
+          "POP_TOP",
+          null
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          56,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/preamps/views/mic_emulation/panes/mic_settings.pyc",
+      "module_sha256": "956d8726482bb3a5d3034f202622c5771b0e552d6791d15165c78b6d509cdddd",
+      "source_line": 119
+    },
+    {
+      "function": "EmulationModel._regroup_link",
+      "instruction_sha256": "5221df986988c168acd5f2fe334981719d43a7ab93ff088aa4a76ad7c56b13d8",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "target"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "MicTarget"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "EDGE_QUADRO"
+        ],
+        [
+          6,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          8,
+          "POP_JUMP_IF_FALSE",
+          16
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          12,
+          "STORE_FAST",
+          "link_len"
+        ],
+        [
+          14,
+          "JUMP_FORWARD",
+          36
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "target"
+        ],
+        [
+          18,
+          "LOAD_GLOBAL",
+          "MicTarget"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "EDGE_DUO"
+        ],
+        [
+          22,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          24,
+          "POP_JUMP_IF_FALSE",
+          32
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "link_len"
+        ],
+        [
+          30,
+          "JUMP_FORWARD",
+          36
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          34,
+          "STORE_FAST",
+          "link_len"
+        ],
+        [
+          36,
+          "LOAD_GLOBAL",
+          "MicModelCatalogue"
+        ],
+        [
+          38,
+          "LOAD_METHOD",
+          "is_edge_duo_or_quadro"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "target"
+        ],
+        [
+          42,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          44,
+          "POP_JUMP_IF_FALSE",
+          58
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          48,
+          "STORE_FAST",
+          "link_value"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          52,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          54,
+          "STORE_ATTR",
+          "SKIP_REGROUP_LINKING"
+        ],
+        [
+          56,
+          "JUMP_FORWARD",
+          62
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          60,
+          "STORE_FAST",
+          "link_value"
+        ],
+        [
+          62,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "SKIP_REGROUP_LINKING"
+        ],
+        [
+          66,
+          "POP_JUMP_IF_TRUE",
+          98
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          72,
+          "LOAD_METHOD",
+          "create_link_group_for"
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "link_len"
+        ],
+        [
+          78,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          80,
+          "POP_TOP",
+          null
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          84,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          86,
+          "LOAD_METHOD",
+          "set_link_state"
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "link_value"
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "interactive"
+        ],
+        [
+          94,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          96,
+          "POP_TOP",
+          null
+        ],
+        [
+          98,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          100,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/preamps/models/mic_emulation/emulation_models.pyc",
+      "module_sha256": "0ae1bc9bd3b09462497a813354f786a0703da1f5978d0d637129f57966c06926",
+      "source_line": 573
+    },
+    {
+      "function": "EmulationModel._on_preamp_type_changed",
+      "instruction_sha256": "f9fac3a09e6e67e3857f9d2ed45588fe06b28f363b5b9dfc57c6edff04ccc8cb",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "preamp_offset"
+        ],
+        [
+          4,
+          "STORE_FAST",
+          "lo"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "lo"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "channel_count"
+        ],
+        [
+          12,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "hi"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "lo"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          20,
+          "DUP_TOP",
+          null
+        ],
+        [
+          22,
+          "ROT_THREE",
+          null
+        ],
+        [
+          24,
+          "COMPARE_OP",
+          "<="
+        ],
+        [
+          26,
+          "POP_JUMP_IF_FALSE",
+          36
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "hi"
+        ],
+        [
+          30,
+          "COMPARE_OP",
+          "<"
+        ],
+        [
+          32,
+          "POP_JUMP_IF_FALSE",
+          60
+        ],
+        [
+          34,
+          "JUMP_FORWARD",
+          40
+        ],
+        [
+          36,
+          "POP_TOP",
+          null
+        ],
+        [
+          38,
+          "JUMP_FORWARD",
+          60
+        ],
+        [
+          40,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "SKIP_REGROUP_LINKING"
+        ],
+        [
+          44,
+          "POP_JUMP_IF_TRUE",
+          60
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          48,
+          "LOAD_METHOD",
+          "on_channel_prop_changed"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          "target"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          56,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          58,
+          "POP_TOP",
+          null
+        ],
+        [
+          60,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          62,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/preamps/models/mic_emulation/emulation_models.pyc",
+      "module_sha256": "0ae1bc9bd3b09462497a813354f786a0703da1f5978d0d637129f57966c06926",
+      "source_line": 150
+    },
+    {
+      "function": "EmulationModel._notify_link_buddy",
+      "instruction_sha256": "5d514a4dce1422f05eac58673615303993361dbeb83ab76d5865c9a75eeccbe2",
+      "instructions": [
+        [
+          0,
+          "BUILD_LIST",
+          0
+        ],
+        [
+          2,
+          "STORE_FAST",
+          "buddies"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "prop"
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          [
+            "target",
+            "ch_swap"
+          ]
+        ],
+        [
+          8,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          10,
+          "POP_JUMP_IF_FALSE",
+          56
+        ],
+        [
+          12,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "_preamp_model"
+        ],
+        [
+          16,
+          "LOAD_ATTR",
+          "linker"
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "linker"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "linker"
+        ],
+        [
+          22,
+          "LOAD_METHOD",
+          "is_linked"
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          26,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          28,
+          "POP_JUMP_IF_FALSE",
+          92
+        ],
+        [
+          30,
+          "LOAD_CLOSURE",
+          "self"
+        ],
+        [
+          32,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          {
+            "code": "<listcomp>",
+            "line": 683
+          }
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          "EmulationModel._notify_link_buddy.<locals>.<listcomp>"
+        ],
+        [
+          38,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "linker"
+        ],
+        [
+          42,
+          "LOAD_METHOD",
+          "get_buddies"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          46,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          48,
+          "GET_ITER",
+          null
+        ],
+        [
+          50,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          52,
+          "STORE_FAST",
+          "buddies"
+        ],
+        [
+          54,
+          "JUMP_FORWARD",
+          92
+        ],
+        [
+          56,
+          "LOAD_FAST",
+          "ch_idx_preamp"
+        ],
+        [
+          58,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "preamp_offset"
+        ],
+        [
+          62,
+          "BINARY_SUBTRACT",
+          null
+        ],
+        [
+          64,
+          "STORE_FAST",
+          "ch_idx"
+        ],
+        [
+          66,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          68,
+          "LOAD_ATTR",
+          "_capsule_linker"
+        ],
+        [
+          70,
+          "STORE_FAST",
+          "linker"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "linker"
+        ],
+        [
+          74,
+          "LOAD_METHOD",
+          "is_linked"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          78,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          80,
+          "POP_JUMP_IF_FALSE",
+          92
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "linker"
+        ],
+        [
+          84,
+          "LOAD_METHOD",
+          "get_buddies"
+        ],
+        [
+          86,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          88,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          90,
+          "STORE_FAST",
+          "buddies"
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "buddies"
+        ],
+        [
+          94,
+          "GET_ITER",
+          null
+        ],
+        [
+          96,
+          "FOR_ITER",
+          116
+        ],
+        [
+          98,
+          "STORE_FAST",
+          "buddy_idx"
+        ],
+        [
+          100,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          102,
+          "LOAD_METHOD",
+          "_change_channel_prop"
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "prop"
+        ],
+        [
+          106,
+          "LOAD_FAST",
+          "buddy_idx"
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          110,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          112,
+          "POP_TOP",
+          null
+        ],
+        [
+          114,
+          "JUMP_ABSOLUTE",
+          96
+        ],
+        [
+          116,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          118,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/preamps/models/mic_emulation/emulation_models.pyc",
+      "module_sha256": "0ae1bc9bd3b09462497a813354f786a0703da1f5978d0d637129f57966c06926",
+      "source_line": 675
+    }
+  ],
+  "version": 1,
+  "vm_calls": 651
+}

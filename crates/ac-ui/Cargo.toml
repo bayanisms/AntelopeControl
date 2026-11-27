@@ -1,0 +1,40 @@
+[package]
+name = "ac-ui"
+version.workspace = true
+edition.workspace = true
+description = "Tauri (web frontend) control surface for Antelope Discrete4 — polished pro console"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde.workspace = true
+serde_json.workspace = true
+ac-schema.workspace = true
+ac-proto.workspace = true
+ac-device = { workspace = true }
+ac-ipc = { workspace = true }
+anyhow.workspace = true
+hex.workspace = true
+dirs.workspace = true
+parking_lot.workspace = true
+tokio.workspace = true
+libc = "0.2"
+
+[dev-dependencies]
+# MockRuntime exercises actual invoke argument extraction without a webview/GUI.
+tauri = { version = "2", features = ["test"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "=0.6.4"
+objc2-foundation = { version = "=0.3.2", default-features = false, features = ["std", "NSArray", "NSString", "NSURL"] }
+objc2-app-kit = { version = "=0.3.2", default-features = false, features = ["std", "NSOpenPanel", "NSSavePanel", "NSPanel", "NSWindow", "NSResponder"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# Same GTK the Tauri webview already links; used for the session file dialogs.
+gtk = "0.18"
+
+[[bin]]
+name = "ac-ui"
+path = "src/main.rs"

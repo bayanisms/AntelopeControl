@@ -1,0 +1,5124 @@
+{
+  "version": 1,
+  "scope": {
+    "device": "Discrete4",
+    "panel": "1.9.22",
+    "serial": "0000000000000"
+  },
+  "evidence": "Static stock consumers establish identities; saved GETs establish record shapes. No vendor code execution or new hardware I/O.",
+  "limitations": [
+    "ADAT/SPDIF GET literals occur only in the stock report schema; no physical pair consumer is established.",
+    "Stock reverb consumes response[1:] through 16 visible strips; record 0 and records 17..32 remain unassigned.",
+    "Routed send and mixer/AFX pair sources must come from same-epoch routing GETs, never fixed physical inputs.",
+    "Read-only labels grant no SET capability or write baseline."
+  ],
+  "sources": {
+    "stock_pyc_sha256": {
+      "antelope/components/preamps/models/preamp_models.pyc": "a5ad099f66bc8822c9101c7c0de0dbd3036ae7c58e8b6741e80228a090571bf4",
+      "antelope/components/mixers/data_model/mixer_models.pyc": "688dddd0a3d6054a01ffa9e9835abe8a1f6d52b5b2cde87bb3882aa6b26796ac",
+      "antelope/ui/afx/platform/afx_model_controller.pyc": "28aad19bfd234e3f02669c263b47405cb039e99b755507092cc25f9809d855c5",
+      "antelope/components/reverb/view/multi_view.pyc": "836918e619c06ce01fc47c483657fb9fa1769cc26ca24b8e0b9947912c7c7d4b",
+      "discrete4/ui/widgets/routings.pyc": "24b9dcdb8173d1d90f4648d487fc5b909c1cb4fe20a6b9a1f9db54aae9102bd8",
+      "discrete4/ui/cpanel.pyc": "15db4e5d29ab10eb8ffbcdb7d3e302a7faabcfff9f08fbce4a0817b58eaff0f4"
+    },
+    "channel_map_sha256": "e103586a8787d1f58f8e027c55fcc47b371f89ec870bc4a891a072b97a91b543",
+    "routing_groups_sha256": "baa7db10a5cd72b1c049748d8511fc0a36cc7edc50203c77d2b406d31984880b"
+  },
+  "capture_checks": {
+    "devices/discrete4/captures/expanded-physical-reconnect-20261021T051116Z/after-snapshot.json": {
+      "sha256": "42ec76c6471de2707b5734f61adebda99b999191694b7024bbba470699e3958f",
+      "link_counts": {
+        "preamps": 2,
+        "adats": 8,
+        "spdifs": 1,
+        "mixer": 64,
+        "afx": 18
+      },
+      "reverb_returns": 4,
+      "reverb_sends": 33
+    }
+  },
+  "saved_reply_checks": {
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/09-get_preamps_links-0-decoded.json": {
+      "sha256": "5b27f8bbf55925e9aae375fc4b65d49689d4c9d081b3ec3d32a05a37c3b45305",
+      "family": "preamps",
+      "records": 2
+    },
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/10-get_adats_links-1-decoded.json": {
+      "sha256": "278d162dee8ada1d4573ee318fe043283675f20826138d4bb1cfa9cf92bf3b9f",
+      "family": "adats",
+      "records": 8
+    },
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/11-get_spdifs_links-2-decoded.json": {
+      "sha256": "b2e7ff963e561d95da5c1251dc175d1b104f9b56108422d9ac864a1de59baf50",
+      "family": "spdifs",
+      "records": 1
+    },
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/12-get_mixer_links-3-decoded.json": {
+      "sha256": "a04edaffb1bbeb7ffeb7c9ff7d0f1c5d90b68b3d4ecb0f4972082d2814c3fcc4",
+      "family": "mixer",
+      "records": 64
+    },
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/13-get_afx_links-4-decoded.json": {
+      "sha256": "e471650fe654ce378c6c7188bdcf52db488668c877f9f295127aa8e6bd2be1d2",
+      "family": "afx",
+      "records": 18
+    },
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/15-get_reverb_returns-0-decoded.json": {
+      "sha256": "a0128d08225b414b1e58a9b5b466143d8f531d8858cf55961dfdd5ca0a39ab8f",
+      "field": "reverb_returns",
+      "records": 4
+    },
+    "devices/discrete4/captures/extended-get-verification-20261021T044347Z/16-get_reverb_sends-0-decoded.json": {
+      "sha256": "8c8f846d02bc6facf9e1732bd43b8dfab7f56294cecdf15da557d0171f648111",
+      "field": "reverb_sends",
+      "records": 33
+    }
+  },
+  "digital_get_literal_audit": {
+    "get_adats_links": [
+      "discrete4/report_format.pyc"
+    ],
+    "get_spdifs_links": [
+      "discrete4/report_format.pyc"
+    ]
+  },
+  "proof": [
+    {
+      "module": "antelope/components/preamps/models/preamp_models.pyc",
+      "function": "PreampModel.__init__",
+      "source_line": 74,
+      "instructions": [
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "_routing_model"
+        ],
+        [
+          26,
+          "LOAD_METHOD",
+          "get_groups_of_type"
+        ],
+        [
+          28,
+          "LOAD_GLOBAL",
+          "routing_model_controller"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "RoutingInputGroupType"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "PREAMP"
+        ],
+        [
+          34,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          36,
+          "STORE_FAST",
+          "routing_preamp_group"
+        ],
+        [
+          38,
+          "LOAD_GLOBAL",
+          "len"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "routing_preamp_group"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          44,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          46,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          48,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          52,
+          "STORE_ATTR",
+          "channel_count"
+        ],
+        [
+          68,
+          "LOAD_GLOBAL",
+          "links"
+        ],
+        [
+          70,
+          "LOAD_METHOD",
+          "Linker"
+        ],
+        [
+          72,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          76,
+          "STORE_ATTR",
+          "linker"
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "create_links_by"
+        ],
+        [
+          82,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          [
+            "link_len"
+          ]
+        ],
+        [
+          86,
+          "CALL_FUNCTION_KW",
+          1
+        ],
+        [
+          88,
+          "POP_TOP",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/preamps/models/preamp_models.pyc",
+      "function": "PreampModel.get_device_data",
+      "source_line": 113,
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          "get_preamps_links"
+        ],
+        [
+          8,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          10,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          14,
+          "POP_JUMP_IF_FALSE",
+          66
+        ],
+        [
+          16,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          20,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          22,
+          "GET_ITER",
+          null
+        ],
+        [
+          24,
+          "FOR_ITER",
+          66
+        ],
+        [
+          26,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "link_idx"
+        ],
+        [
+          30,
+          "STORE_FAST",
+          "link_data"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "link_idx"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          36,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          38,
+          "STORE_FAST",
+          "ch_idx"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "link_data"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          "linked"
+        ],
+        [
+          44,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          46,
+          "STORE_FAST",
+          "linked"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "set_link_state"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "linked"
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          [
+            "interactive"
+          ]
+        ],
+        [
+          60,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          62,
+          "POP_TOP",
+          null
+        ],
+        [
+          64,
+          "JUMP_ABSOLUTE",
+          24
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/mixers/data_model/mixer_models.pyc",
+      "function": "MixerModel.__init__",
+      "source_line": 40,
+      "instructions": [
+        [
+          28,
+          "LOAD_FAST",
+          "routing_table"
+        ],
+        [
+          30,
+          "LOAD_METHOD",
+          "get_groups_of_type"
+        ],
+        [
+          32,
+          "LOAD_GLOBAL",
+          "routing_model_controller"
+        ],
+        [
+          34,
+          "LOAD_ATTR",
+          "RoutingOutputGroupType"
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "MIXER_IN"
+        ],
+        [
+          38,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "mixer_id"
+        ],
+        [
+          42,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          44,
+          "STORE_FAST",
+          "routing_mixer_group"
+        ],
+        [
+          46,
+          "LOAD_GLOBAL",
+          "len"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "routing_mixer_group"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          52,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          56,
+          "STORE_ATTR",
+          "channel_count"
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          84,
+          "LOAD_ATTR",
+          "channel_count"
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          88,
+          "BINARY_FLOOR_DIVIDE",
+          null
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          92,
+          "STORE_ATTR",
+          "links_count"
+        ],
+        [
+          94,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          96,
+          "BUILD_LIST",
+          1
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          100,
+          "LOAD_ATTR",
+          "links_count"
+        ],
+        [
+          102,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          106,
+          "STORE_ATTR",
+          "links"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/mixers/data_model/mixer_models.pyc",
+      "function": "MixerModel.get_device_data",
+      "source_line": 123,
+      "instructions": [
+        [
+          92,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          94,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          96,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          100,
+          "LOAD_ATTR",
+          "get_mixer_stereo_links_cmd"
+        ],
+        [
+          102,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          104,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          106,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          108,
+          "POP_JUMP_IF_FALSE",
+          178
+        ],
+        [
+          110,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          112,
+          "LOAD_ATTR",
+          "mixer_id"
+        ],
+        [
+          114,
+          "LOAD_CONST",
+          16
+        ],
+        [
+          116,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          118,
+          "STORE_FAST",
+          "_b"
+        ],
+        [
+          120,
+          "LOAD_FAST",
+          "_b"
+        ],
+        [
+          122,
+          "LOAD_CONST",
+          16
+        ],
+        [
+          124,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          126,
+          "STORE_FAST",
+          "_e"
+        ],
+        [
+          128,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          130,
+          "LOAD_FAST",
+          "_b"
+        ],
+        [
+          132,
+          "LOAD_FAST",
+          "_e"
+        ],
+        [
+          134,
+          "BUILD_SLICE",
+          2
+        ],
+        [
+          136,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          138,
+          "STORE_FAST",
+          "response"
+        ],
+        [
+          140,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          142,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          144,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          146,
+          "GET_ITER",
+          null
+        ],
+        [
+          148,
+          "FOR_ITER",
+          178
+        ],
+        [
+          150,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          152,
+          "STORE_FAST",
+          "ch_idx"
+        ],
+        [
+          154,
+          "STORE_FAST",
+          "ch_data"
+        ],
+        [
+          156,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          158,
+          "LOAD_METHOD",
+          "switch_link_state"
+        ],
+        [
+          160,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          162,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          164,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          166,
+          "LOAD_FAST",
+          "ch_data"
+        ],
+        [
+          168,
+          "LOAD_CONST",
+          "linked"
+        ],
+        [
+          170,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          172,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          174,
+          "POP_TOP",
+          null
+        ],
+        [
+          176,
+          "JUMP_ABSOLUTE",
+          148
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/mixers/data_model/mixer_models.pyc",
+      "function": "MixerModel.set_device_stereo_links",
+      "source_line": 223,
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "ch_id"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "mixer_id"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "channel_count"
+        ],
+        [
+          10,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          12,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "st_idx"
+        ],
+        [
+          16,
+          "LOAD_GLOBAL",
+          "divmod"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "st_idx"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          22,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          24,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "st_idx"
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "_"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          34,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "set_mixer_stereo_links_cmd"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "STEREO_LINK_ID"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "st_idx"
+        ],
+        [
+          46,
+          "LOAD_GLOBAL",
+          "int"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "val"
+        ],
+        [
+          50,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          52,
+          "CALL_METHOD",
+          4
+        ],
+        [
+          54,
+          "POP_TOP",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/ui/afx/platform/afx_model_controller.pyc",
+      "function": "AfxModelController.get_device_data",
+      "source_line": 194,
+      "instructions": [
+        [
+          196,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          198,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          200,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          202,
+          "LOAD_CONST",
+          "get_afx_links"
+        ],
+        [
+          204,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          206,
+          "STORE_FAST",
+          "afx_response"
+        ],
+        [
+          208,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          210,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          212,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          214,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          216,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          218,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          220,
+          "BUILD_SLICE",
+          3
+        ],
+        [
+          222,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          224,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          226,
+          "GET_ITER",
+          null
+        ],
+        [
+          228,
+          "FOR_ITER",
+          342
+        ],
+        [
+          230,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          232,
+          "STORE_FAST",
+          "idx"
+        ],
+        [
+          234,
+          "STORE_FAST",
+          "afx_view"
+        ],
+        [
+          236,
+          "SETUP_FINALLY",
+          290
+        ],
+        [
+          238,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          240,
+          "STORE_FAST",
+          "slave"
+        ],
+        [
+          242,
+          "LOAD_FAST",
+          "afx_response"
+        ],
+        [
+          244,
+          "LOAD_FAST",
+          "idx"
+        ],
+        [
+          246,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          248,
+          "LOAD_CONST",
+          "linked"
+        ],
+        [
+          250,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          252,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          254,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          256,
+          "EXTENDED_ARG",
+          1
+        ],
+        [
+          258,
+          "POP_JUMP_IF_FALSE",
+          270
+        ],
+        [
+          260,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          262,
+          "LOAD_METHOD",
+          "get_afx_view_sibling"
+        ],
+        [
+          264,
+          "LOAD_FAST",
+          "afx_view"
+        ],
+        [
+          266,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          268,
+          "STORE_FAST",
+          "slave"
+        ],
+        [
+          270,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          272,
+          "LOAD_ATTR",
+          "link_afx_chain"
+        ],
+        [
+          274,
+          "LOAD_FAST",
+          "afx_view"
+        ],
+        [
+          276,
+          "LOAD_FAST",
+          "slave"
+        ],
+        [
+          278,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          280,
+          "LOAD_CONST",
+          [
+            "manual"
+          ]
+        ],
+        [
+          282,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          284,
+          "POP_TOP",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/ui/afx/platform/afx_model_controller.pyc",
+      "function": "AfxModelController.get_afx_view_sibling",
+      "source_line": 709,
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "index"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "view"
+        ],
+        [
+          8,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          10,
+          "STORE_FAST",
+          "ch_idx"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          16,
+          "BINARY_MODULO",
+          null
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          20,
+          "COMPARE_OP",
+          "!="
+        ],
+        [
+          22,
+          "POP_JUMP_IF_FALSE",
+          28
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          26,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "afx_view_by_channel_index"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "ch_idx"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          36,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          38,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          40,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "function": "ReverbPanel.sync_sends",
+      "source_line": 73,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "zip"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          8,
+          "BUILD_SLICE",
+          2
+        ],
+        [
+          10,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "send"
+        ],
+        [
+          16,
+          "LOAD_METHOD",
+          "get_strips"
+        ],
+        [
+          18,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          20,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          22,
+          "GET_ITER",
+          null
+        ],
+        [
+          24,
+          "FOR_ITER",
+          62
+        ],
+        [
+          26,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "resp"
+        ],
+        [
+          30,
+          "STORE_FAST",
+          "strip"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          34,
+          "LOAD_METHOD",
+          "set_send"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "resp"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "level"
+        ],
+        [
+          40,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          42,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          44,
+          "POP_TOP",
+          null
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          48,
+          "LOAD_METHOD",
+          "set_pan"
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "resp"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          "pan"
+        ],
+        [
+          54,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          56,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          58,
+          "POP_TOP",
+          null
+        ],
+        [
+          60,
+          "JUMP_ABSOLUTE",
+          24
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "function": "ReverbSendPanView.__init__",
+      "source_line": 136,
+      "instructions": [
+        [
+          66,
+          "LOAD_FAST",
+          "num_strips"
+        ],
+        [
+          68,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          70,
+          "COMPARE_OP",
+          "is"
+        ],
+        [
+          72,
+          "POP_JUMP_IF_FALSE",
+          82
+        ],
+        [
+          74,
+          "LOAD_GLOBAL",
+          "len"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "outp_ch"
+        ],
+        [
+          78,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          80,
+          "STORE_FAST",
+          "num_strips"
+        ],
+        [
+          82,
+          "LOAD_GLOBAL",
+          "range"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "num_strips"
+        ],
+        [
+          86,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          88,
+          "GET_ITER",
+          null
+        ],
+        [
+          90,
+          "FOR_ITER",
+          168
+        ],
+        [
+          92,
+          "STORE_FAST",
+          "i"
+        ],
+        [
+          94,
+          "LOAD_GLOBAL",
+          "_VerbStrip"
+        ],
+        [
+          96,
+          "LOAD_FAST",
+          "routing_table"
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "outp_ch"
+        ],
+        [
+          100,
+          "LOAD_FAST",
+          "i"
+        ],
+        [
+          102,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "show"
+        ],
+        [
+          106,
+          "CALL_FUNCTION",
+          3
+        ],
+        [
+          108,
+          "STORE_FAST",
+          "strip"
+        ],
+        [
+          110,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          112,
+          "LOAD_ATTR",
+          "strips"
+        ],
+        [
+          114,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          116,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          118,
+          "CALL_METHOD",
+          1
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "function": "ReverbSendPanView.bind_to_device",
+      "source_line": 171,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "strips"
+        ],
+        [
+          6,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          8,
+          "GET_ITER",
+          null
+        ],
+        [
+          10,
+          "FOR_ITER",
+          92
+        ],
+        [
+          12,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "num"
+        ],
+        [
+          16,
+          "STORE_FAST",
+          "strip"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "send"
+        ],
+        [
+          22,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "pan"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          34,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          36,
+          "GET_ITER",
+          null
+        ],
+        [
+          38,
+          "FOR_ITER",
+          90
+        ],
+        [
+          40,
+          "STORE_FAST",
+          "knob"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "knob"
+        ],
+        [
+          48,
+          "LOAD_CONST",
+          "set_reverb_send"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "num"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          56,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "send"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          66,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          68,
+          "LOAD_ATTR",
+          "pan"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "get_sender"
+        ],
+        [
+          82,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          84,
+          "CALL_FUNCTION_KW",
+          9
+        ],
+        [
+          86,
+          "POP_TOP",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "discrete4/ui/widgets/routings.pyc",
+      "function": "get_monitor_channels",
+      "source_line": 117,
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "routing_model"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "get_groups_of_type"
+        ],
+        [
+          4,
+          "LOAD_GLOBAL",
+          "__O_TYPE"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "AFX_IN"
+        ],
+        [
+          8,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          12,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "afx_in_group"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "afx_in_group"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          24,
+          "BUILD_SLICE",
+          2
+        ],
+        [
+          26,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "_channels"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "_channels"
+        ],
+        [
+          32,
+          "LOAD_METHOD",
+          "extend"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "mixer_group"
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          42,
+          "BUILD_SLICE",
+          2
+        ],
+        [
+          44,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          46,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          48,
+          "POP_TOP",
+          null
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "_channels"
+        ],
+        [
+          52,
+          "RETURN_VALUE",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "discrete4/ui/cpanel.pyc",
+      "function": "ControlPanel._setup_widgets",
+      "source_line": 287,
+      "instructions": [
+        [
+          400,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          402,
+          "LOAD_ATTR",
+          "routing_table_model"
+        ],
+        [
+          404,
+          "LOAD_METHOD",
+          "get_groups_of_type"
+        ],
+        [
+          406,
+          "LOAD_GLOBAL",
+          "routing_model_controller"
+        ],
+        [
+          408,
+          "LOAD_ATTR",
+          "RoutingOutputGroupType"
+        ],
+        [
+          410,
+          "LOAD_ATTR",
+          "MIXER_IN"
+        ],
+        [
+          412,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          414,
+          "STORE_FAST",
+          "_m_group"
+        ],
+        [
+          416,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          418,
+          "LOAD_METHOD",
+          "getreg"
+        ],
+        [
+          420,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          422,
+          "LOAD_METHOD",
+          "assign_id"
+        ],
+        [
+          424,
+          "LOAD_CONST",
+          "MONITOR/HP 1"
+        ],
+        [
+          426,
+          "LOAD_CONST",
+          "HEADPHONES 2"
+        ],
+        [
+          428,
+          "LOAD_CONST",
+          "HEADPHONES 3"
+        ],
+        [
+          430,
+          "LOAD_CONST",
+          "HEADPHONES 4"
+        ],
+        [
+          432,
+          "BUILD_LIST",
+          4
+        ],
+        [
+          434,
+          "LOAD_GLOBAL",
+          "ReverbReturnsDisplay"
+        ],
+        [
+          436,
+          "LOAD_ATTR",
+          "returns_labels"
+        ],
+        [
+          438,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          440,
+          "POP_TOP",
+          null
+        ],
+        [
+          442,
+          "LOAD_GLOBAL",
+          "ReverbPanel"
+        ],
+        [
+          444,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          446,
+          "LOAD_ATTR",
+          "routing_table_model"
+        ],
+        [
+          448,
+          "LOAD_GLOBAL",
+          "routings"
+        ],
+        [
+          450,
+          "LOAD_METHOD",
+          "get_monitor_channels"
+        ],
+        [
+          452,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          454,
+          "LOAD_ATTR",
+          "routing_table_model"
+        ],
+        [
+          456,
+          "LOAD_FAST",
+          "_m_group"
+        ],
+        [
+          458,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          460,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          462,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          464,
+          "LOAD_GLOBAL",
+          "routings"
+        ],
+        [
+          466,
+          "LOAD_METHOD",
+          "get_show_routing"
+        ],
+        [
+          468,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          470,
+          "LOAD_ATTR",
+          "routing_table_model"
+        ],
+        [
+          472,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          474,
+          "LOAD_CONST",
+          16
+        ],
+        [
+          476,
+          "LOAD_GLOBAL",
+          "report_format"
+        ],
+        [
+          478,
+          "LOAD_ATTR",
+          "REPORT_FORMAT"
+        ],
+        [
+          480,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          482,
+          "LOAD_CONST",
+          [
+            "num_strips",
+            "report_format",
+            "parent"
+          ]
+        ],
+        [
+          484,
+          "CALL_FUNCTION_KW",
+          6
+        ],
+        [
+          486,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          488,
+          "STORE_ATTR",
+          "reverb_window"
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "function": "ReverbReturnsDisplay.set_returns",
+      "source_line": 336,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "zip"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "sliders"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "mutes"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          3
+        ],
+        [
+          14,
+          "GET_ITER",
+          null
+        ],
+        [
+          16,
+          "FOR_ITER",
+          56
+        ],
+        [
+          18,
+          "UNPACK_SEQUENCE",
+          3
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "resp"
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "slider"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "mute"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "slider"
+        ],
+        [
+          28,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "resp"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "level"
+        ],
+        [
+          34,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          38,
+          "POP_TOP",
+          null
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "mute"
+        ],
+        [
+          42,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "resp"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          "mute"
+        ],
+        [
+          48,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          50,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          52,
+          "POP_TOP",
+          null
+        ],
+        [
+          54,
+          "JUMP_ABSOLUTE",
+          16
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          null
+        ]
+      ]
+    },
+    {
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "function": "ReverbReturnsDisplay.bind_to_device",
+      "source_line": 347,
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "zip"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "sliders"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "mutes"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          14,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          16,
+          "GET_ITER",
+          null
+        ],
+        [
+          18,
+          "FOR_ITER",
+          112
+        ],
+        [
+          20,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "num"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "dual"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          34,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "set_reverb_return"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "num"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          46,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          54,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          56,
+          "LOAD_ATTR",
+          "get_value_as_int"
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "get_sender"
+        ],
+        [
+          62,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          64,
+          "CALL_FUNCTION_KW",
+          6
+        ],
+        [
+          66,
+          "POP_TOP",
+          null
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          76,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          78,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          80,
+          "LOAD_CONST",
+          "set_reverb_return"
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "num"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          88,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          90,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          94,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          96,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          98,
+          "LOAD_ATTR",
+          "get_value_as_int"
+        ],
+        [
+          100,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          102,
+          "LOAD_ATTR",
+          "get_sender"
+        ],
+        [
+          104,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          106,
+          "CALL_FUNCTION_KW",
+          6
+        ],
+        [
+          108,
+          "POP_TOP",
+          null
+        ],
+        [
+          110,
+          "JUMP_ABSOLUTE",
+          18
+        ]
+      ]
+    }
+  ],
+  "stereo_links": {
+    "preamps": [
+      {
+        "record_index": 0,
+        "mapping_status": "stock_confirmed",
+        "label": "PREAMP 1 + PREAMP 2",
+        "role": "preamp_pair",
+        "members": [
+          {
+            "domain": "preamp",
+            "channel_index": 0,
+            "label": "PREAMP 1",
+            "source_uid": "PREAMP0CH1"
+          },
+          {
+            "domain": "preamp",
+            "channel_index": 1,
+            "label": "PREAMP 2",
+            "source_uid": "PREAMP0CH2"
+          }
+        ]
+      },
+      {
+        "record_index": 1,
+        "mapping_status": "stock_confirmed",
+        "label": "PREAMP 3 + PREAMP 4",
+        "role": "preamp_pair",
+        "members": [
+          {
+            "domain": "preamp",
+            "channel_index": 2,
+            "label": "PREAMP 3",
+            "source_uid": "PREAMP0CH3"
+          },
+          {
+            "domain": "preamp",
+            "channel_index": 3,
+            "label": "PREAMP 4",
+            "source_uid": "PREAMP0CH4"
+          }
+        ]
+      }
+    ],
+    "adats": [
+      {
+        "record_index": 0,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 0",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 1,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 1",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 2,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 2",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 3,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 3",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 4,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 4",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 5,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 5",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 6,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 6",
+        "role": "unmapped",
+        "members": []
+      },
+      {
+        "record_index": 7,
+        "mapping_status": "unconfirmed",
+        "label": "ADATS link record 7",
+        "role": "unmapped",
+        "members": []
+      }
+    ],
+    "spdifs": [
+      {
+        "record_index": 0,
+        "mapping_status": "unconfirmed",
+        "label": "SPDIFS link record 0",
+        "role": "unmapped",
+        "members": []
+      }
+    ],
+    "mixer": [
+      {
+        "record_index": 0,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 1 + 2",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 1,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 0,
+            "label": "Mixer input 1",
+            "routing_destination_uid": "MIXER_IN0CH1",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 2,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 1,
+            "label": "Mixer input 2",
+            "routing_destination_uid": "MIXER_IN0CH2",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 1,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 3 + 4",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 3,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 2,
+            "label": "Mixer input 3",
+            "routing_destination_uid": "MIXER_IN0CH3",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 4,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 3,
+            "label": "Mixer input 4",
+            "routing_destination_uid": "MIXER_IN0CH4",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 2,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 5 + 6",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 5,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 4,
+            "label": "Mixer input 5",
+            "routing_destination_uid": "MIXER_IN0CH5",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 6,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 5,
+            "label": "Mixer input 6",
+            "routing_destination_uid": "MIXER_IN0CH6",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 3,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 7 + 8",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 7,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 6,
+            "label": "Mixer input 7",
+            "routing_destination_uid": "MIXER_IN0CH7",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 8,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 7,
+            "label": "Mixer input 8",
+            "routing_destination_uid": "MIXER_IN0CH8",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 4,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 9 + 10",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 9,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 8,
+            "label": "Mixer input 9",
+            "routing_destination_uid": "MIXER_IN0CH9",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 10,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 9,
+            "label": "Mixer input 10",
+            "routing_destination_uid": "MIXER_IN0CH10",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 5,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 11 + 12",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 11,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 10,
+            "label": "Mixer input 11",
+            "routing_destination_uid": "MIXER_IN0CH11",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 12,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 11,
+            "label": "Mixer input 12",
+            "routing_destination_uid": "MIXER_IN0CH12",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 6,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 13 + 14",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 13,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 12,
+            "label": "Mixer input 13",
+            "routing_destination_uid": "MIXER_IN0CH13",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 14,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 13,
+            "label": "Mixer input 14",
+            "routing_destination_uid": "MIXER_IN0CH14",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 7,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 15 + 16",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 15,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 14,
+            "label": "Mixer input 15",
+            "routing_destination_uid": "MIXER_IN0CH15",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 16,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 15,
+            "label": "Mixer input 16",
+            "routing_destination_uid": "MIXER_IN0CH16",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 8,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 17 + 18",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 17,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 16,
+            "label": "Mixer input 17",
+            "routing_destination_uid": "MIXER_IN0CH17",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 18,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 17,
+            "label": "Mixer input 18",
+            "routing_destination_uid": "MIXER_IN0CH18",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 9,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 19 + 20",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 19,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 18,
+            "label": "Mixer input 19",
+            "routing_destination_uid": "MIXER_IN0CH19",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 20,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 19,
+            "label": "Mixer input 20",
+            "routing_destination_uid": "MIXER_IN0CH20",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 10,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 21 + 22",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 21,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 20,
+            "label": "Mixer input 21",
+            "routing_destination_uid": "MIXER_IN0CH21",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 22,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 21,
+            "label": "Mixer input 22",
+            "routing_destination_uid": "MIXER_IN0CH22",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 11,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 23 + 24",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 23,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 22,
+            "label": "Mixer input 23",
+            "routing_destination_uid": "MIXER_IN0CH23",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 24,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 23,
+            "label": "Mixer input 24",
+            "routing_destination_uid": "MIXER_IN0CH24",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 12,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 25 + 26",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 25,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 24,
+            "label": "Mixer input 25",
+            "routing_destination_uid": "MIXER_IN0CH25",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 26,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 25,
+            "label": "Mixer input 26",
+            "routing_destination_uid": "MIXER_IN0CH26",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 13,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 27 + 28",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 27,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 26,
+            "label": "Mixer input 27",
+            "routing_destination_uid": "MIXER_IN0CH27",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 28,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 27,
+            "label": "Mixer input 28",
+            "routing_destination_uid": "MIXER_IN0CH28",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 14,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 29 + 30",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 29,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 28,
+            "label": "Mixer input 29",
+            "routing_destination_uid": "MIXER_IN0CH29",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 30,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 29,
+            "label": "Mixer input 30",
+            "routing_destination_uid": "MIXER_IN0CH30",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 15,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 1 inputs 31 + 32",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 31,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 30,
+            "label": "Mixer input 31",
+            "routing_destination_uid": "MIXER_IN0CH31",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 32,
+            "mixer_id": 0,
+            "role": "routed_input",
+            "channel_index": 31,
+            "label": "Mixer input 32",
+            "routing_destination_uid": "MIXER_IN0CH32",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 16,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 1 + 2",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 1,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 0,
+            "label": "Mixer input 1",
+            "routing_destination_uid": "MIXER_IN1CH33",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 2,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 1,
+            "label": "Mixer input 2",
+            "routing_destination_uid": "MIXER_IN1CH34",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 17,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 3 + 4",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 3,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 2,
+            "label": "Mixer input 3",
+            "routing_destination_uid": "MIXER_IN1CH35",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 4,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 3,
+            "label": "Mixer input 4",
+            "routing_destination_uid": "MIXER_IN1CH36",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 18,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 5 + 6",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 5,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 4,
+            "label": "Mixer input 5",
+            "routing_destination_uid": "MIXER_IN1CH37",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 6,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 5,
+            "label": "Mixer input 6",
+            "routing_destination_uid": "MIXER_IN1CH38",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 19,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 7 + 8",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 7,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 6,
+            "label": "Mixer input 7",
+            "routing_destination_uid": "MIXER_IN1CH39",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 8,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 7,
+            "label": "Mixer input 8",
+            "routing_destination_uid": "MIXER_IN1CH40",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 20,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 9 + 10",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 9,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 8,
+            "label": "Mixer input 9",
+            "routing_destination_uid": "MIXER_IN1CH41",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 10,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 9,
+            "label": "Mixer input 10",
+            "routing_destination_uid": "MIXER_IN1CH42",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 21,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 11 + 12",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 11,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 10,
+            "label": "Mixer input 11",
+            "routing_destination_uid": "MIXER_IN1CH43",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 12,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 11,
+            "label": "Mixer input 12",
+            "routing_destination_uid": "MIXER_IN1CH44",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 22,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 13 + 14",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 13,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 12,
+            "label": "Mixer input 13",
+            "routing_destination_uid": "MIXER_IN1CH45",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 14,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 13,
+            "label": "Mixer input 14",
+            "routing_destination_uid": "MIXER_IN1CH46",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 23,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 15 + 16",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 15,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 14,
+            "label": "Mixer input 15",
+            "routing_destination_uid": "MIXER_IN1CH47",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 16,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 15,
+            "label": "Mixer input 16",
+            "routing_destination_uid": "MIXER_IN1CH48",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 24,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 17 + 18",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 17,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 16,
+            "label": "Mixer input 17",
+            "routing_destination_uid": "MIXER_IN1CH49",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 18,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 17,
+            "label": "Mixer input 18",
+            "routing_destination_uid": "MIXER_IN1CH50",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 25,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 19 + 20",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 19,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 18,
+            "label": "Mixer input 19",
+            "routing_destination_uid": "MIXER_IN1CH51",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 20,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 19,
+            "label": "Mixer input 20",
+            "routing_destination_uid": "MIXER_IN1CH52",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 26,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 21 + 22",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 21,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 20,
+            "label": "Mixer input 21",
+            "routing_destination_uid": "MIXER_IN1CH53",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 22,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 21,
+            "label": "Mixer input 22",
+            "routing_destination_uid": "MIXER_IN1CH54",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 27,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 23 + 24",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 23,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 22,
+            "label": "Mixer input 23",
+            "routing_destination_uid": "MIXER_IN1CH55",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 24,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 23,
+            "label": "Mixer input 24",
+            "routing_destination_uid": "MIXER_IN1CH56",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 28,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 25 + 26",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 25,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 24,
+            "label": "Mixer input 25",
+            "routing_destination_uid": "MIXER_IN1CH57",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 26,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 25,
+            "label": "Mixer input 26",
+            "routing_destination_uid": "MIXER_IN1CH58",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 29,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 27 + 28",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 27,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 26,
+            "label": "Mixer input 27",
+            "routing_destination_uid": "MIXER_IN1CH59",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 28,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 27,
+            "label": "Mixer input 28",
+            "routing_destination_uid": "MIXER_IN1CH60",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 30,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 29 + 30",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 29,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 28,
+            "label": "Mixer input 29",
+            "routing_destination_uid": "MIXER_IN1CH61",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 30,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 29,
+            "label": "Mixer input 30",
+            "routing_destination_uid": "MIXER_IN1CH62",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 31,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 2 inputs 31 + 32",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 31,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 30,
+            "label": "Mixer input 31",
+            "routing_destination_uid": "MIXER_IN1CH63",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 32,
+            "mixer_id": 1,
+            "role": "routed_input",
+            "channel_index": 31,
+            "label": "Mixer input 32",
+            "routing_destination_uid": "MIXER_IN1CH64",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 32,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 1 + 2",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 1,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 0,
+            "label": "Mixer input 1",
+            "routing_destination_uid": "MIXER_IN2CH33",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 2,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 1,
+            "label": "Mixer input 2",
+            "routing_destination_uid": "MIXER_IN2CH34",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 33,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 3 + 4",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 3,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 2,
+            "label": "Mixer input 3",
+            "routing_destination_uid": "MIXER_IN2CH35",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 4,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 3,
+            "label": "Mixer input 4",
+            "routing_destination_uid": "MIXER_IN2CH36",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 34,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 5 + 6",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 5,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 4,
+            "label": "Mixer input 5",
+            "routing_destination_uid": "MIXER_IN2CH37",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 6,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 5,
+            "label": "Mixer input 6",
+            "routing_destination_uid": "MIXER_IN2CH38",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 35,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 7 + 8",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 7,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 6,
+            "label": "Mixer input 7",
+            "routing_destination_uid": "MIXER_IN2CH39",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 8,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 7,
+            "label": "Mixer input 8",
+            "routing_destination_uid": "MIXER_IN2CH40",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 36,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 9 + 10",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 9,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 8,
+            "label": "Mixer input 9",
+            "routing_destination_uid": "MIXER_IN2CH41",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 10,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 9,
+            "label": "Mixer input 10",
+            "routing_destination_uid": "MIXER_IN2CH42",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 37,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 11 + 12",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 11,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 10,
+            "label": "Mixer input 11",
+            "routing_destination_uid": "MIXER_IN2CH43",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 12,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 11,
+            "label": "Mixer input 12",
+            "routing_destination_uid": "MIXER_IN2CH44",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 38,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 13 + 14",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 13,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 12,
+            "label": "Mixer input 13",
+            "routing_destination_uid": "MIXER_IN2CH45",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 14,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 13,
+            "label": "Mixer input 14",
+            "routing_destination_uid": "MIXER_IN2CH46",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 39,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 15 + 16",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 15,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 14,
+            "label": "Mixer input 15",
+            "routing_destination_uid": "MIXER_IN2CH47",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 16,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 15,
+            "label": "Mixer input 16",
+            "routing_destination_uid": "MIXER_IN2CH48",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 40,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 17 + 18",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 17,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 16,
+            "label": "Mixer input 17",
+            "routing_destination_uid": "MIXER_IN2CH49",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 18,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 17,
+            "label": "Mixer input 18",
+            "routing_destination_uid": "MIXER_IN2CH50",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 41,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 19 + 20",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 19,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 18,
+            "label": "Mixer input 19",
+            "routing_destination_uid": "MIXER_IN2CH51",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 20,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 19,
+            "label": "Mixer input 20",
+            "routing_destination_uid": "MIXER_IN2CH52",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 42,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 21 + 22",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 21,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 20,
+            "label": "Mixer input 21",
+            "routing_destination_uid": "MIXER_IN2CH53",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 22,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 21,
+            "label": "Mixer input 22",
+            "routing_destination_uid": "MIXER_IN2CH54",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 43,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 23 + 24",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 23,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 22,
+            "label": "Mixer input 23",
+            "routing_destination_uid": "MIXER_IN2CH55",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 24,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 23,
+            "label": "Mixer input 24",
+            "routing_destination_uid": "MIXER_IN2CH56",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 44,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 25 + 26",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 25,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 24,
+            "label": "Mixer input 25",
+            "routing_destination_uid": "MIXER_IN2CH57",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 26,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 25,
+            "label": "Mixer input 26",
+            "routing_destination_uid": "MIXER_IN2CH58",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 45,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 27 + 28",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 27,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 26,
+            "label": "Mixer input 27",
+            "routing_destination_uid": "MIXER_IN2CH59",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 28,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 27,
+            "label": "Mixer input 28",
+            "routing_destination_uid": "MIXER_IN2CH60",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 46,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 29 + 30",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 29,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 28,
+            "label": "Mixer input 29",
+            "routing_destination_uid": "MIXER_IN2CH61",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 30,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 29,
+            "label": "Mixer input 30",
+            "routing_destination_uid": "MIXER_IN2CH62",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 47,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 3 inputs 31 + 32",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 31,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 30,
+            "label": "Mixer input 31",
+            "routing_destination_uid": "MIXER_IN2CH63",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 32,
+            "mixer_id": 2,
+            "role": "routed_input",
+            "channel_index": 31,
+            "label": "Mixer input 32",
+            "routing_destination_uid": "MIXER_IN2CH64",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 48,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 1 + 2",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 1,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 0,
+            "label": "Mixer input 1",
+            "routing_destination_uid": "MIXER_IN3CH33",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 2,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 1,
+            "label": "Mixer input 2",
+            "routing_destination_uid": "MIXER_IN3CH34",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 49,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 3 + 4",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 3,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 2,
+            "label": "Mixer input 3",
+            "routing_destination_uid": "MIXER_IN3CH35",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 4,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 3,
+            "label": "Mixer input 4",
+            "routing_destination_uid": "MIXER_IN3CH36",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 50,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 5 + 6",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 5,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 4,
+            "label": "Mixer input 5",
+            "routing_destination_uid": "MIXER_IN3CH37",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 6,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 5,
+            "label": "Mixer input 6",
+            "routing_destination_uid": "MIXER_IN3CH38",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 51,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 7 + 8",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 7,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 6,
+            "label": "Mixer input 7",
+            "routing_destination_uid": "MIXER_IN3CH39",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 8,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 7,
+            "label": "Mixer input 8",
+            "routing_destination_uid": "MIXER_IN3CH40",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 52,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 9 + 10",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 9,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 8,
+            "label": "Mixer input 9",
+            "routing_destination_uid": "MIXER_IN3CH41",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 10,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 9,
+            "label": "Mixer input 10",
+            "routing_destination_uid": "MIXER_IN3CH42",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 53,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 11 + 12",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 11,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 10,
+            "label": "Mixer input 11",
+            "routing_destination_uid": "MIXER_IN3CH43",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 12,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 11,
+            "label": "Mixer input 12",
+            "routing_destination_uid": "MIXER_IN3CH44",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 54,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 13 + 14",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 13,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 12,
+            "label": "Mixer input 13",
+            "routing_destination_uid": "MIXER_IN3CH45",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 14,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 13,
+            "label": "Mixer input 14",
+            "routing_destination_uid": "MIXER_IN3CH46",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 55,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 15 + 16",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 15,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 14,
+            "label": "Mixer input 15",
+            "routing_destination_uid": "MIXER_IN3CH47",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 16,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 15,
+            "label": "Mixer input 16",
+            "routing_destination_uid": "MIXER_IN3CH48",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 56,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 17 + 18",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 17,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 16,
+            "label": "Mixer input 17",
+            "routing_destination_uid": "MIXER_IN3CH49",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 18,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 17,
+            "label": "Mixer input 18",
+            "routing_destination_uid": "MIXER_IN3CH50",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 57,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 19 + 20",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 19,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 18,
+            "label": "Mixer input 19",
+            "routing_destination_uid": "MIXER_IN3CH51",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 20,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 19,
+            "label": "Mixer input 20",
+            "routing_destination_uid": "MIXER_IN3CH52",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 58,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 21 + 22",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 21,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 20,
+            "label": "Mixer input 21",
+            "routing_destination_uid": "MIXER_IN3CH53",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 22,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 21,
+            "label": "Mixer input 22",
+            "routing_destination_uid": "MIXER_IN3CH54",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 59,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 23 + 24",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 23,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 22,
+            "label": "Mixer input 23",
+            "routing_destination_uid": "MIXER_IN3CH55",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 24,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 23,
+            "label": "Mixer input 24",
+            "routing_destination_uid": "MIXER_IN3CH56",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 60,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 25 + 26",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 25,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 24,
+            "label": "Mixer input 25",
+            "routing_destination_uid": "MIXER_IN3CH57",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 26,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 25,
+            "label": "Mixer input 26",
+            "routing_destination_uid": "MIXER_IN3CH58",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 61,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 27 + 28",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 27,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 26,
+            "label": "Mixer input 27",
+            "routing_destination_uid": "MIXER_IN3CH59",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 28,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 27,
+            "label": "Mixer input 28",
+            "routing_destination_uid": "MIXER_IN3CH60",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 62,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 29 + 30",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 29,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 28,
+            "label": "Mixer input 29",
+            "routing_destination_uid": "MIXER_IN3CH61",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 30,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 29,
+            "label": "Mixer input 30",
+            "routing_destination_uid": "MIXER_IN3CH62",
+            "domain": "mixer"
+          }
+        ]
+      },
+      {
+        "record_index": 63,
+        "mapping_status": "stock_confirmed",
+        "label": "Mixer 4 inputs 31 + 32",
+        "role": "mixer_input_pair",
+        "members": [
+          {
+            "record_index": 31,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 30,
+            "label": "Mixer input 31",
+            "routing_destination_uid": "MIXER_IN3CH63",
+            "domain": "mixer"
+          },
+          {
+            "record_index": 32,
+            "mixer_id": 3,
+            "role": "routed_input",
+            "channel_index": 31,
+            "label": "Mixer input 32",
+            "routing_destination_uid": "MIXER_IN3CH64",
+            "domain": "mixer"
+          }
+        ]
+      }
+    ],
+    "afx": [
+      {
+        "record_index": 0,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX 1 + AFX 2",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 0,
+            "role": "routed_afx",
+            "channel_index": 0,
+            "label": "AFX 1",
+            "routing_destination_uid": "AFX_IN0CH1",
+            "domain": "afx"
+          },
+          {
+            "strip_id": 1,
+            "role": "routed_afx",
+            "channel_index": 1,
+            "label": "AFX 2",
+            "routing_destination_uid": "AFX_IN0CH2",
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 1,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX 3 + AFX 4",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 2,
+            "role": "routed_afx",
+            "channel_index": 2,
+            "label": "AFX 3",
+            "routing_destination_uid": "AFX_IN0CH3",
+            "domain": "afx"
+          },
+          {
+            "strip_id": 3,
+            "role": "routed_afx",
+            "channel_index": 3,
+            "label": "AFX 4",
+            "routing_destination_uid": "AFX_IN0CH4",
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 2,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 1 + AFX2DAW 2",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 4,
+            "role": "afx2daw",
+            "channel_index": 0,
+            "label": "AFX2DAW 1",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 5,
+            "role": "afx2daw",
+            "channel_index": 1,
+            "label": "AFX2DAW 2",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 3,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 3 + AFX2DAW 4",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 6,
+            "role": "afx2daw",
+            "channel_index": 2,
+            "label": "AFX2DAW 3",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 7,
+            "role": "afx2daw",
+            "channel_index": 3,
+            "label": "AFX2DAW 4",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 4,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 5 + AFX2DAW 6",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 8,
+            "role": "afx2daw",
+            "channel_index": 4,
+            "label": "AFX2DAW 5",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 9,
+            "role": "afx2daw",
+            "channel_index": 5,
+            "label": "AFX2DAW 6",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 5,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 7 + AFX2DAW 8",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 10,
+            "role": "afx2daw",
+            "channel_index": 6,
+            "label": "AFX2DAW 7",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 11,
+            "role": "afx2daw",
+            "channel_index": 7,
+            "label": "AFX2DAW 8",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 6,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 9 + AFX2DAW 10",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 12,
+            "role": "afx2daw",
+            "channel_index": 8,
+            "label": "AFX2DAW 9",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 13,
+            "role": "afx2daw",
+            "channel_index": 9,
+            "label": "AFX2DAW 10",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 7,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 11 + AFX2DAW 12",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 14,
+            "role": "afx2daw",
+            "channel_index": 10,
+            "label": "AFX2DAW 11",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 15,
+            "role": "afx2daw",
+            "channel_index": 11,
+            "label": "AFX2DAW 12",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 8,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 13 + AFX2DAW 14",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 16,
+            "role": "afx2daw",
+            "channel_index": 12,
+            "label": "AFX2DAW 13",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 17,
+            "role": "afx2daw",
+            "channel_index": 13,
+            "label": "AFX2DAW 14",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 9,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 15 + AFX2DAW 16",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 18,
+            "role": "afx2daw",
+            "channel_index": 14,
+            "label": "AFX2DAW 15",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 19,
+            "role": "afx2daw",
+            "channel_index": 15,
+            "label": "AFX2DAW 16",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 10,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 17 + AFX2DAW 18",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 20,
+            "role": "afx2daw",
+            "channel_index": 16,
+            "label": "AFX2DAW 17",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 21,
+            "role": "afx2daw",
+            "channel_index": 17,
+            "label": "AFX2DAW 18",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 11,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 19 + AFX2DAW 20",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 22,
+            "role": "afx2daw",
+            "channel_index": 18,
+            "label": "AFX2DAW 19",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 23,
+            "role": "afx2daw",
+            "channel_index": 19,
+            "label": "AFX2DAW 20",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 12,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 21 + AFX2DAW 22",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 24,
+            "role": "afx2daw",
+            "channel_index": 20,
+            "label": "AFX2DAW 21",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 25,
+            "role": "afx2daw",
+            "channel_index": 21,
+            "label": "AFX2DAW 22",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 13,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 23 + AFX2DAW 24",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 26,
+            "role": "afx2daw",
+            "channel_index": 22,
+            "label": "AFX2DAW 23",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 27,
+            "role": "afx2daw",
+            "channel_index": 23,
+            "label": "AFX2DAW 24",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 14,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 25 + AFX2DAW 26",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 28,
+            "role": "afx2daw",
+            "channel_index": 24,
+            "label": "AFX2DAW 25",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 29,
+            "role": "afx2daw",
+            "channel_index": 25,
+            "label": "AFX2DAW 26",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 15,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 27 + AFX2DAW 28",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 30,
+            "role": "afx2daw",
+            "channel_index": 26,
+            "label": "AFX2DAW 27",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 31,
+            "role": "afx2daw",
+            "channel_index": 27,
+            "label": "AFX2DAW 28",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 16,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 29 + AFX2DAW 30",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 32,
+            "role": "afx2daw",
+            "channel_index": 28,
+            "label": "AFX2DAW 29",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 33,
+            "role": "afx2daw",
+            "channel_index": 29,
+            "label": "AFX2DAW 30",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      },
+      {
+        "record_index": 17,
+        "mapping_status": "stock_confirmed",
+        "label": "AFX2DAW 31 + AFX2DAW 32",
+        "role": "afx_pair",
+        "members": [
+          {
+            "strip_id": 34,
+            "role": "afx2daw",
+            "channel_index": 30,
+            "label": "AFX2DAW 31",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          },
+          {
+            "strip_id": 35,
+            "role": "afx2daw",
+            "channel_index": 31,
+            "label": "AFX2DAW 32",
+            "routing_destination_uid": null,
+            "domain": "afx"
+          }
+        ]
+      }
+    ]
+  },
+  "reverb_sends": [
+    {
+      "record_index": 0,
+      "mapping_status": "unconfirmed",
+      "role": "stock_skipped",
+      "label": "Send record 0 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "strip_id": 0,
+      "role": "routed_afx_send",
+      "channel_index": 0,
+      "label": "AFX 1 input",
+      "routing_destination_uid": "AFX_IN0CH1",
+      "record_index": 1,
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "strip_id": 1,
+      "role": "routed_afx_send",
+      "channel_index": 1,
+      "label": "AFX 2 input",
+      "routing_destination_uid": "AFX_IN0CH2",
+      "record_index": 2,
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "strip_id": 2,
+      "role": "routed_afx_send",
+      "channel_index": 2,
+      "label": "AFX 3 input",
+      "routing_destination_uid": "AFX_IN0CH3",
+      "record_index": 3,
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "strip_id": 3,
+      "role": "routed_afx_send",
+      "channel_index": 3,
+      "label": "AFX 4 input",
+      "routing_destination_uid": "AFX_IN0CH4",
+      "record_index": 4,
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 5,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 4,
+      "label": "Monitor mixer input 5",
+      "routing_destination_uid": "MIXER_IN0CH5",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 6,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 5,
+      "label": "Monitor mixer input 6",
+      "routing_destination_uid": "MIXER_IN0CH6",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 7,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 6,
+      "label": "Monitor mixer input 7",
+      "routing_destination_uid": "MIXER_IN0CH7",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 8,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 7,
+      "label": "Monitor mixer input 8",
+      "routing_destination_uid": "MIXER_IN0CH8",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 9,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 8,
+      "label": "Monitor mixer input 9",
+      "routing_destination_uid": "MIXER_IN0CH9",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 10,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 9,
+      "label": "Monitor mixer input 10",
+      "routing_destination_uid": "MIXER_IN0CH10",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 11,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 10,
+      "label": "Monitor mixer input 11",
+      "routing_destination_uid": "MIXER_IN0CH11",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 12,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 11,
+      "label": "Monitor mixer input 12",
+      "routing_destination_uid": "MIXER_IN0CH12",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 13,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 12,
+      "label": "Monitor mixer input 13",
+      "routing_destination_uid": "MIXER_IN0CH13",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 14,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 13,
+      "label": "Monitor mixer input 14",
+      "routing_destination_uid": "MIXER_IN0CH14",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 15,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 14,
+      "label": "Monitor mixer input 15",
+      "routing_destination_uid": "MIXER_IN0CH15",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 16,
+      "mixer_id": 0,
+      "role": "monitor_mixer_send",
+      "channel_index": 15,
+      "label": "Monitor mixer input 16",
+      "routing_destination_uid": "MIXER_IN0CH16",
+      "mapping_status": "stock_confirmed"
+    },
+    {
+      "record_index": 17,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 17 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 18,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 18 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 19,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 19 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 20,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 20 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 21,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 21 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 22,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 22 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 23,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 23 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 24,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 24 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 25,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 25 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 26,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 26 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 27,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 27 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 28,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 28 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 29,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 29 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 30,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 30 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 31,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 31 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    },
+    {
+      "record_index": 32,
+      "mapping_status": "unconfirmed",
+      "role": "outside_stock_view",
+      "label": "Send record 32 (mapping unconfirmed)",
+      "routing_destination_uid": null
+    }
+  ],
+  "reverb_returns": [
+    {
+      "record_index": 0,
+      "mapping_status": "stock_confirmed",
+      "role": "output_bus_return",
+      "label": "MONITOR/HP 1"
+    },
+    {
+      "record_index": 1,
+      "mapping_status": "stock_confirmed",
+      "role": "output_bus_return",
+      "label": "HEADPHONES 2"
+    },
+    {
+      "record_index": 2,
+      "mapping_status": "stock_confirmed",
+      "role": "output_bus_return",
+      "label": "HEADPHONES 3"
+    },
+    {
+      "record_index": 3,
+      "mapping_status": "stock_confirmed",
+      "role": "output_bus_return",
+      "label": "HEADPHONES 4"
+    }
+  ]
+}

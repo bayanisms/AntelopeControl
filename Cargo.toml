@@ -1,0 +1,43 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ac-schema",
+    "crates/ac-proto",
+    "crates/ac-device",
+    "crates/ac-ipc",
+    "crates/anteloped",
+    "crates/acctl",
+    "crates/ac-ui",
+]
+default-members = ["crates/acctl", "crates/anteloped", "crates/ac-ui"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["AntelopeControl"]
+repository = "https://github.com/bayanisms/AntelopeControl"
+
+[workspace.dependencies]
+ac-schema = { path = "crates/ac-schema" }
+ac-proto = { path = "crates/ac-proto" }
+ac-device = { path = "crates/ac-device" }
+ac-ipc = { path = "crates/ac-ipc" }
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+bitvec = "1"
+hidapi = "2"
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "io-util", "signal"] }
+eframe = { version = "0.31", default-features = true }
+egui = "0.31"
+parking_lot = "0.12"
+bytes = "1"
+hex = "0.4"
+getrandom = "0.3"
+sha2 = "0.10"
+dirs = "6"

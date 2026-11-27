@@ -1,0 +1,26 @@
+[package]
+name = "anteloped"
+version.workspace = true
+edition.workspace = true
+description = "Discrete4 control daemon: read-only observer by default, live-write owner when explicitly activated"
+
+[[bin]]
+name = "anteloped"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true }
+ac-device = { workspace = true }
+ac-ipc = { workspace = true }
+ac-proto = { workspace = true }
+ac-schema = { workspace = true }
+parking_lot = { workspace = true }
+serde_json = { workspace = true }
+serde = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+libc = "0.2"
+getrandom = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }

@@ -1,0 +1,2 @@
+/* Generated from pinned stock Discrete4 driver settings; no I/O. */
+(function(r){const v={"thunderbolt_modes":["Fast","Normal","Safe"],"component_macos_thunderbolt_requires_local_connection":true,"discrete4_parent_overrides_enabled_to_connection_type":true,"asio_platforms":["win32"],"application_control_transport":"usb_hid","application_thunderbolt_transport_implemented":false};if(typeof module==='object')module.exports=v;else r.DriverSettingsCatalog=v;})(typeof window==='object'?window:globalThis);

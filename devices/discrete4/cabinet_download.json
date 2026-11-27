@@ -1,0 +1,8 @@
+{
+  "version": "1.9.22",
+  "url": "https://cdn01.antelopeaudio.com/software/discrete4/panel/osx/discrete4_1.9.22_osx.tar.bz2",
+  "archive_sha512": "697be2e71730ed0befc7a7fae38900a5789c516e1b2da2ca729166e5a24b38e6850e279ba709aca529602812b10df92e0b8fc47c84da75fa9af685454809ae8e",
+  "library_sha256": "003902b7d9d17cd78e4a60710c33a856fe7ad99d3d2380c0dda000d793fc0628",
+  "source": "Antelope public model catalog, verified 2026-11-26; model-only request, no real device identifier or credentials",
+  "archive_bytes": 342470181
+}

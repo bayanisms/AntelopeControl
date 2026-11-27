@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "writes_enabled": true,
+  "usage": 1,
+  "interface": 3,
+  "authorization": "User: writes enabled",
+  "automatic_daw_gets": false,
+  "automatic_new_gets": false
+}

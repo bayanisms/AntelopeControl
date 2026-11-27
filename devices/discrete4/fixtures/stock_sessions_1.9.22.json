@@ -1,0 +1,2323 @@
+{
+  "factory_preset_count": 24,
+  "hardware_io": false,
+  "memento_vectors": {
+    "component_envelope": {
+      "com.antelope.components.common.trim": {
+        "cmp_category": "Digital I/O",
+        "cmp_default_persist": true,
+        "cmp_description": "",
+        "cmp_display_name": "Trims",
+        "cmp_grouped_by": null,
+        "cmp_id": "com.antelope.components.common.trim",
+        "cmp_session_memento": {
+          "channel_data": {
+            "level": [
+              0,
+              1.25,
+              3,
+              6
+            ]
+          },
+          "data": {
+            "control": 1
+          },
+          "id": 1
+        },
+        "cmp_version": 1
+      }
+    },
+    "compressor_stock_binder": [
+      {
+        "logical_hex": "70000000260000000000000000000000d51402001027000050c30000ffff6c01000000211100",
+        "preset": "Drums - Basic Kick",
+        "values": {
+          "attack": 10000,
+          "ctrl": 0,
+          "gain": 0,
+          "inst_id": 0,
+          "knee": 17,
+          "linked": false,
+          "ratio": 364,
+          "release": 50000,
+          "taw": 65535,
+          "threshold": 33,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d514020010270000f8a10100ffff0401000000180700",
+        "preset": "Drums - Basic Snare",
+        "values": {
+          "attack": 10000,
+          "ctrl": 0,
+          "gain": 0,
+          "inst_id": 0,
+          "knee": 7,
+          "linked": false,
+          "ratio": 260,
+          "release": 107000,
+          "taw": 65535,
+          "threshold": 24,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d514020024f40000383e0200fffff400000000190500",
+        "preset": "FSH Clean Sponge",
+        "values": {
+          "attack": 62500,
+          "ctrl": 0,
+          "gain": 0,
+          "inst_id": 0,
+          "knee": 5,
+          "linked": false,
+          "ratio": 244,
+          "release": 147000,
+          "taw": 65535,
+          "threshold": 25,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d514020024f40000383e0200fffff400000000190500",
+        "preset": "FSH Dirty Hawk",
+        "values": {
+          "attack": 62500,
+          "ctrl": 0,
+          "gain": 0,
+          "inst_id": 0,
+          "knee": 5,
+          "linked": false,
+          "ratio": 244,
+          "release": 147000,
+          "taw": 65535,
+          "threshold": 25,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d514020024f40000383e0200ffffc400000000150500",
+        "preset": "FSH Hairy Arp",
+        "values": {
+          "attack": 62500,
+          "ctrl": 0,
+          "gain": 0,
+          "inst_id": 0,
+          "knee": 5,
+          "linked": false,
+          "ratio": 196,
+          "release": 147000,
+          "taw": 65535,
+          "threshold": 21,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d514020024f40000383e0200fffff400000000190500",
+        "preset": "FSH Smooth Solo",
+        "values": {
+          "attack": 62500,
+          "ctrl": 0,
+          "gain": 0,
+          "inst_id": 0,
+          "knee": 5,
+          "linked": false,
+          "ratio": 244,
+          "release": 147000,
+          "taw": 65535,
+          "threshold": 25,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d51402001027000010270000ffffa800580200180000",
+        "preset": "FSH Solo 2",
+        "values": {
+          "attack": 10000,
+          "ctrl": 0,
+          "gain": 600,
+          "inst_id": 0,
+          "knee": 0,
+          "linked": false,
+          "ratio": 168,
+          "release": 10000,
+          "taw": 65535,
+          "threshold": 24,
+          "type_id": 2
+        }
+      },
+      {
+        "logical_hex": "70000000260000000000000000000000d51402001027000010270000ffffa800580200180000",
+        "preset": "FSH Tiny Amp",
+        "values": {
+          "attack": 10000,
+          "ctrl": 0,
+          "gain": 600,
+          "inst_id": 0,
+          "knee": 0,
+          "linked": false,
+          "ratio": 168,
+          "release": 10000,
+          "taw": 65535,
+          "threshold": 24,
+          "type_id": 2
+        }
+      }
+    ],
+    "mixer": {
+      "data": {
+        "0": [
+          {
+            "level": 70,
+            "mute": 0,
+            "pan": 32,
+            "solo": 0
+          }
+        ],
+        "1": [
+          {
+            "level": 80,
+            "mute": 1,
+            "pan": 22,
+            "solo": 0
+          }
+        ]
+      },
+      "memento_ver": 1
+    },
+    "sample_rate": {
+      "rate": 2,
+      "source": 4
+    },
+    "trim": {
+      "channel_data": {
+        "level": [
+          0,
+          1.25,
+          3,
+          6
+        ]
+      },
+      "data": {
+        "control": 1
+      },
+      "id": 1
+    }
+  },
+  "proofs": [
+    {
+      "function": "Session.to_dict",
+      "instruction_sha256": "13fc204693966415f1ad17300581bb3bfa3be77f0f4373f5a2543eea82cccbee",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "dict"
+        ],
+        [
+          2,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          4,
+          "STORE_FAST",
+          "all_cmps"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "session_components"
+        ],
+        [
+          10,
+          "LOAD_METHOD",
+          "values"
+        ],
+        [
+          12,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          14,
+          "GET_ITER",
+          null
+        ],
+        [
+          16,
+          "FOR_ITER",
+          36
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "v"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "all_cmps"
+        ],
+        [
+          22,
+          "LOAD_METHOD",
+          "update"
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "v"
+        ],
+        [
+          26,
+          "LOAD_METHOD",
+          "to_persist"
+        ],
+        [
+          28,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          30,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          32,
+          "POP_TOP",
+          null
+        ],
+        [
+          34,
+          "JUMP_ABSOLUTE",
+          16
+        ],
+        [
+          36,
+          "LOAD_GLOBAL",
+          "dict"
+        ],
+        [
+          38,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          40,
+          "STORE_FAST",
+          "d"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "__dict__"
+        ],
+        [
+          46,
+          "LOAD_METHOD",
+          "items"
+        ],
+        [
+          48,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          50,
+          "GET_ITER",
+          null
+        ],
+        [
+          52,
+          "FOR_ITER",
+          80
+        ],
+        [
+          54,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          56,
+          "STORE_FAST",
+          "k"
+        ],
+        [
+          58,
+          "STORE_FAST",
+          "v"
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "k"
+        ],
+        [
+          62,
+          "LOAD_METHOD",
+          "startswith"
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          "session_"
+        ],
+        [
+          66,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          68,
+          "POP_JUMP_IF_FALSE",
+          52
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "v"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "d"
+        ],
+        [
+          74,
+          "LOAD_FAST",
+          "k"
+        ],
+        [
+          76,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          78,
+          "JUMP_ABSOLUTE",
+          52
+        ],
+        [
+          80,
+          "LOAD_FAST",
+          "all_cmps"
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "d"
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          "session_components"
+        ],
+        [
+          86,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "d"
+        ],
+        [
+          90,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/sessions/session_manager.pyc",
+      "module_sha256": "bc5392e39fe8c6202ccab43d505980cf64680fea7d8c5e5a9231588b980817c5",
+      "source_line": 83
+    },
+    {
+      "function": "SessionStorableMixin.to_persist",
+      "instruction_sha256": "dc250306798260cabec33be81c4392aa58135b2197231c058861f6011c697b4f",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "save_to_memento"
+        ],
+        [
+          4,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "STORE_ATTR",
+          "cmp_session_memento"
+        ],
+        [
+          10,
+          "LOAD_GLOBAL",
+          "dict"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "fields"
+        ],
+        [
+          16,
+          "LOAD_GLOBAL",
+          "SessionStorableMixin"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "__dict__"
+        ],
+        [
+          20,
+          "LOAD_METHOD",
+          "keys"
+        ],
+        [
+          22,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          24,
+          "GET_ITER",
+          null
+        ],
+        [
+          26,
+          "FOR_ITER",
+          58
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "k"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "k"
+        ],
+        [
+          32,
+          "LOAD_METHOD",
+          "startswith"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          "cmp_"
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          38,
+          "POP_JUMP_IF_TRUE",
+          42
+        ],
+        [
+          40,
+          "JUMP_ABSOLUTE",
+          26
+        ],
+        [
+          42,
+          "LOAD_GLOBAL",
+          "getattr"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "k"
+        ],
+        [
+          48,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "fields"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "k"
+        ],
+        [
+          54,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          56,
+          "JUMP_ABSOLUTE",
+          26
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "cmp_id"
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "fields"
+        ],
+        [
+          64,
+          "BUILD_MAP",
+          1
+        ],
+        [
+          66,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/sessions/session_manager.pyc",
+      "module_sha256": "bc5392e39fe8c6202ccab43d505980cf64680fea7d8c5e5a9231588b980817c5",
+      "source_line": 348
+    },
+    {
+      "function": "MixerData.get_memento",
+      "instruction_sha256": "a554f865fa0204519f7b1301555aa3e92da99c0ab25e75f12b68d1a30ffce720",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "copy"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "deepcopy"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "_MixerData__data"
+        ],
+        [
+          10,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          [
+            "memento_ver",
+            "data"
+          ]
+        ],
+        [
+          14,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          16,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/mixers/data_model/data_model.pyc",
+      "module_sha256": "f8a0e55ba875ae76d473ad2aeb7ca8d4ad47cc3be38673f9c444134e9b66ee2e",
+      "source_line": 56
+    },
+    {
+      "function": "PreampData.get_memento",
+      "instruction_sha256": "89820757c66858651ede99fb31bf9842e65cda95f8c2ad149df721b1041d28f9",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "copy"
+        ],
+        [
+          4,
+          "LOAD_METHOD",
+          "deepcopy"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "_data"
+        ],
+        [
+          10,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          [
+            "memento_ver",
+            "data"
+          ]
+        ],
+        [
+          14,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          16,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/preamps/models/preamp_data.pyc",
+      "module_sha256": "5b9ab75be39b06c7f68c82d9b6a13de6fce31e386288cd072c4605f151ca80db",
+      "source_line": 56
+    },
+    {
+      "function": "TrimData.get_memento",
+      "instruction_sha256": "30e27fe400afa04ad4e52e7971de3a08100327991cf9f4ffa4b45254d0a27abf",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "trim_id"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "_TrimData__data"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "_TrimData__channel_data"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          [
+            "id",
+            "data",
+            "channel_data"
+          ]
+        ],
+        [
+          14,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          16,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/trim/data.pyc",
+      "module_sha256": "a9a7ec7623786c74d226af04c205a4a02eb62d980568e22979eca069e2544f1b",
+      "source_line": 80
+    },
+    {
+      "function": "GenericRoutingTableData.save_to_memento",
+      "instruction_sha256": "17434acce2ae06a42fd765d3e5b01745fcf410a353b6fa3f346c05381b37d07f",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "list"
+        ],
+        [
+          2,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          4,
+          "STORE_FAST",
+          "memo"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "inputs"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          12,
+          "LOAD_ATTR",
+          "outputs"
+        ],
+        [
+          14,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          16,
+          "GET_ITER",
+          null
+        ],
+        [
+          18,
+          "FOR_ITER",
+          122
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "inout"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "inout"
+        ],
+        [
+          24,
+          "GET_ITER",
+          null
+        ],
+        [
+          26,
+          "FOR_ITER",
+          120
+        ],
+        [
+          28,
+          "STORE_FAST",
+          "group"
+        ],
+        [
+          30,
+          "LOAD_GLOBAL",
+          "list"
+        ],
+        [
+          32,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          34,
+          "STORE_FAST",
+          "group_list"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "group"
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "entries"
+        ],
+        [
+          40,
+          "GET_ITER",
+          null
+        ],
+        [
+          42,
+          "FOR_ITER",
+          96
+        ],
+        [
+          44,
+          "STORE_FAST",
+          "channel"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "channel"
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "connected_to"
+        ],
+        [
+          50,
+          "STORE_FAST",
+          "link"
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "link"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          56,
+          "COMPARE_OP",
+          "is-not"
+        ],
+        [
+          58,
+          "POP_JUMP_IF_FALSE",
+          68
+        ],
+        [
+          60,
+          "LOAD_FAST",
+          "channel"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "connected_to"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "uniqueid"
+        ],
+        [
+          66,
+          "STORE_FAST",
+          "link"
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "channel"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "name"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "channel"
+        ],
+        [
+          74,
+          "LOAD_ATTR",
+          "uniqueid"
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "link"
+        ],
+        [
+          78,
+          "LOAD_CONST",
+          [
+            "name",
+            "uniqueid",
+            "connected_to"
+          ]
+        ],
+        [
+          80,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          82,
+          "STORE_FAST",
+          "channel_data"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "group_list"
+        ],
+        [
+          86,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "channel_data"
+        ],
+        [
+          90,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          92,
+          "POP_TOP",
+          null
+        ],
+        [
+          94,
+          "JUMP_ABSOLUTE",
+          42
+        ],
+        [
+          96,
+          "LOAD_FAST",
+          "memo"
+        ],
+        [
+          98,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          100,
+          "LOAD_FAST",
+          "group"
+        ],
+        [
+          102,
+          "LOAD_ATTR",
+          "id"
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "group"
+        ],
+        [
+          106,
+          "LOAD_ATTR",
+          "name"
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "group_list"
+        ],
+        [
+          110,
+          "LOAD_CONST",
+          [
+            "group_id",
+            "group_name",
+            "channels"
+          ]
+        ],
+        [
+          112,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          114,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          116,
+          "POP_TOP",
+          null
+        ],
+        [
+          118,
+          "JUMP_ABSOLUTE",
+          26
+        ],
+        [
+          120,
+          "JUMP_ABSOLUTE",
+          18
+        ],
+        [
+          122,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          124,
+          "LOAD_ATTR",
+          "PERSISTENCE_VERSION"
+        ],
+        [
+          126,
+          "LOAD_FAST",
+          "memo"
+        ],
+        [
+          128,
+          "LOAD_CONST",
+          [
+            "version",
+            "routing_matrix"
+          ]
+        ],
+        [
+          130,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          132,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/routing/data_model/routing_model_controller.pyc",
+      "module_sha256": "dfe1f22791f6c7e64172455a20af9fa1af0ce35f14f8d181266ee3dc54915127",
+      "source_line": 1251
+    },
+    {
+      "function": "GenericSampleRateModelController.save_to_memento",
+      "instruction_sha256": "1d9999855c3cc853bc7788ea523800c856497ce2dee6cc38fa8c90f447d9ff46",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "sync_source"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "sample_rate_index"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          [
+            "source",
+            "rate"
+          ]
+        ],
+        [
+          10,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          12,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/sample_rate/data_model/__init__.pyc",
+      "module_sha256": "cfb667864815f208ad7ba6a8c0a97fba512338ec3524f35b30f5db8f77fdc1ea",
+      "source_line": 30
+    },
+    {
+      "function": "MonitorTab.save_to_memento",
+      "instruction_sha256": "3349f5ea89195f4c7b4713234e5865a0dcd7e907222a28b653ffb9f4a344056a",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "list"
+        ],
+        [
+          2,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          4,
+          "STORE_FAST",
+          "memo"
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "_output_vmds"
+        ],
+        [
+          10,
+          "GET_ITER",
+          null
+        ],
+        [
+          12,
+          "FOR_ITER",
+          42
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "vmd"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "memo"
+        ],
+        [
+          18,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          {
+            "code": "<dictcomp>",
+            "line": 176
+          }
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          "MonitorTab.save_to_memento.<locals>.<dictcomp>"
+        ],
+        [
+          24,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "vmd"
+        ],
+        [
+          28,
+          "LOAD_METHOD",
+          "items"
+        ],
+        [
+          30,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          32,
+          "GET_ITER",
+          null
+        ],
+        [
+          34,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          38,
+          "POP_TOP",
+          null
+        ],
+        [
+          40,
+          "JUMP_ABSOLUTE",
+          12
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "memo"
+        ],
+        [
+          44,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "discrete4/ui/tabs/monitors.pyc",
+      "module_sha256": "6f7c3400724917e84edfbcc9ef3f9c9638ecb5a1bc883d1e37b3d28ddb695dfe",
+      "source_line": 173
+    },
+    {
+      "function": "AfxChainView.save_to_memento",
+      "instruction_sha256": "d16dde0b7e6dd7ee522a2617f28572ad1e329527231e587fe31af01feff62057",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "_purpose"
+        ],
+        [
+          4,
+          "LOAD_GLOBAL",
+          "AfxChainPurpose"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "INACTIVE"
+        ],
+        [
+          8,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          10,
+          "POP_JUMP_IF_FALSE",
+          16
+        ],
+        [
+          12,
+          "BUILD_LIST",
+          0
+        ],
+        [
+          14,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          16,
+          "LOAD_GLOBAL",
+          "list"
+        ],
+        [
+          18,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "effects"
+        ],
+        [
+          22,
+          "LOAD_GLOBAL",
+          "list"
+        ],
+        [
+          24,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "effect_daw_automation_slots"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "LOAD_METHOD",
+          "get_effects"
+        ],
+        [
+          32,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          34,
+          "GET_ITER",
+          null
+        ],
+        [
+          36,
+          "FOR_ITER",
+          112
+        ],
+        [
+          38,
+          "STORE_FAST",
+          "effect"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "including_demo"
+        ],
+        [
+          42,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          44,
+          "COMPARE_OP",
+          "is"
+        ],
+        [
+          46,
+          "POP_JUMP_IF_FALSE",
+          62
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          50,
+          "LOAD_METHOD",
+          "is_demo_mode"
+        ],
+        [
+          52,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          56,
+          "COMPARE_OP",
+          "is"
+        ],
+        [
+          58,
+          "POP_JUMP_IF_FALSE",
+          62
+        ],
+        [
+          60,
+          "JUMP_ABSOLUTE",
+          36
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "effects"
+        ],
+        [
+          64,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          66,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          68,
+          "LOAD_ATTR",
+          "name"
+        ],
+        [
+          70,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          72,
+          "LOAD_METHOD",
+          "save_to_memento"
+        ],
+        [
+          74,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          [
+            "name",
+            "state"
+          ]
+        ],
+        [
+          78,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          80,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          82,
+          "POP_TOP",
+          null
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          86,
+          "LOAD_ATTR",
+          "daw_automation_table_slot_id"
+        ],
+        [
+          88,
+          "STORE_FAST",
+          "daw_automation_slot_id"
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "daw_automation_slot_id"
+        ],
+        [
+          92,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          94,
+          "COMPARE_OP",
+          "is-not"
+        ],
+        [
+          96,
+          "POP_JUMP_IF_FALSE",
+          36
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "effect_daw_automation_slots"
+        ],
+        [
+          100,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          102,
+          "LOAD_FAST",
+          "effect"
+        ],
+        [
+          104,
+          "LOAD_ATTR",
+          "daw_automation_table_slot_id"
+        ],
+        [
+          106,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          108,
+          "POP_TOP",
+          null
+        ],
+        [
+          110,
+          "JUMP_ABSOLUTE",
+          36
+        ],
+        [
+          112,
+          "LOAD_FAST",
+          "effects"
+        ],
+        [
+          114,
+          "LOAD_FAST",
+          "effect_daw_automation_slots"
+        ],
+        [
+          116,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          118,
+          "LOAD_ATTR",
+          "AFX_VERSION"
+        ],
+        [
+          120,
+          "LOAD_CONST",
+          [
+            "effects",
+            "daw_slots",
+            "VERSION"
+          ]
+        ],
+        [
+          122,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          124,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/platform/chain_view.pyc",
+      "module_sha256": "4a70f13af6b58c79130e9886f638777b2868591af904e7feb974177924348a29",
+      "source_line": 900
+    },
+    {
+      "function": "GuitarAmp.save_to_memento",
+      "instruction_sha256": "b37eef602dfe5d45a082d99fef2c574052fdccdc291bad7a3368416d4c9bc013",
+      "instructions": [
+        [
+          0,
+          "LOAD_CLOSURE",
+          "self"
+        ],
+        [
+          2,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          {
+            "code": "<dictcomp>",
+            "line": 449
+          }
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          "GuitarAmp.save_to_memento.<locals>.<dictcomp>"
+        ],
+        [
+          8,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          10,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          12,
+          "LOAD_ATTR",
+          "params"
+        ],
+        [
+          14,
+          "GET_ITER",
+          null
+        ],
+        [
+          16,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "memento"
+        ],
+        [
+          20,
+          "LOAD_DEREF",
+          "self"
+        ],
+        [
+          22,
+          "LOAD_METHOD",
+          "get_bypass"
+        ],
+        [
+          24,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "memento"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          "bp"
+        ],
+        [
+          30,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "memento"
+        ],
+        [
+          34,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/guitar_amp.pyc",
+      "module_sha256": "61352e242a1c561bd9f17622571dde917ace11a44760e01bb5c03e07a386082b",
+      "source_line": 448
+    },
+    {
+      "function": "Equalizer.save_to_memento",
+      "instruction_sha256": "89b49ef04330f7961ad567c2fadc5a614144c79dc4234d5977b3cd03b70c021d",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          {
+            "code": "<listcomp>",
+            "line": 313
+          }
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          "Equalizer.save_to_memento.<locals>.<listcomp>"
+        ],
+        [
+          4,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          6,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "controlw"
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          "strips"
+        ],
+        [
+          12,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          14,
+          "GET_ITER",
+          null
+        ],
+        [
+          16,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "strips"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          22,
+          "LOAD_METHOD",
+          "get_bypass"
+        ],
+        [
+          24,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "bp"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "strips"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "bp"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          [
+            "strips",
+            "bp"
+          ]
+        ],
+        [
+          34,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          36,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/equalizer.pyc",
+      "module_sha256": "0a4213e349cea8fb7aa91ed7cbb4d39a281bc826c67e303ee80e116721cad304",
+      "source_line": 312
+    },
+    {
+      "function": "Compressor.bind",
+      "instruction_sha256": "a3c26a7fbf9a704987a75afb4515fdb09124e84cbd754c3114821445d41f8ba8",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "_flush_and_send_command"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          14,
+          "LOAD_ATTR",
+          "type_id"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "id"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          22,
+          "LOAD_ATTR",
+          "get_attack_value"
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          26,
+          "LOAD_ATTR",
+          "get_release_value"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "get_taw_value"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          34,
+          "LOAD_ATTR",
+          "get_ratio_value"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_ATTR",
+          "get_gain_value"
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "get_threshold_value"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "get_knee_value"
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          52,
+          "LOAD_ATTR",
+          "get_output_related"
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          56,
+          "LOAD_ATTR",
+          "_request_sender_mode"
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          60,
+          "CALL_FUNCTION_KW",
+          14
+        ],
+        [
+          62,
+          "POP_TOP",
+          null
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          66,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/compressor.pyc",
+      "module_sha256": "ac5a40524a776f73c500749f82d8c6e6284d30de9f862290afc9a490d03fccd0",
+      "source_line": 237
+    },
+    {
+      "function": "AttackPan",
+      "instruction_sha256": "8b699955061369c8a1082b63bd442148508629f9dfcbea29933f8ddc5fb70a44",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "AttackPan"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          100
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          150000
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          100
+        ],
+        [
+          18,
+          "STORE_NAME",
+          "initial_value"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          4
+        ],
+        [
+          22,
+          "STORE_NAME",
+          "sens_treshold"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          {
+            "code": "value_to_text",
+            "line": 276
+          }
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          "AttackPan.value_to_text"
+        ],
+        [
+          28,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          30,
+          "STORE_NAME",
+          "value_to_text"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          {
+            "code": "step",
+            "line": 279
+          }
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          "AttackPan.step"
+        ],
+        [
+          36,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          38,
+          "STORE_NAME",
+          "step"
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          42,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/compressor.pyc",
+      "module_sha256": "ac5a40524a776f73c500749f82d8c6e6284d30de9f862290afc9a490d03fccd0",
+      "source_line": 270
+    },
+    {
+      "function": "ReleasePan",
+      "instruction_sha256": "cfb433cb4c556922dae51fa7e4678776dd0fb16da7c1ca2cb3cc335b4df1aeef",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "ReleasePan"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          1000
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          600000
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          1000
+        ],
+        [
+          18,
+          "STORE_NAME",
+          "initial_value"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          {
+            "code": "value_to_text",
+            "line": 290
+          }
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          "ReleasePan.value_to_text"
+        ],
+        [
+          24,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          26,
+          "STORE_NAME",
+          "value_to_text"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          {
+            "code": "step",
+            "line": 293
+          }
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          "ReleasePan.step"
+        ],
+        [
+          32,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          34,
+          "STORE_NAME",
+          "step"
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          38,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/ui/afx/compressor.pyc",
+      "module_sha256": "ac5a40524a776f73c500749f82d8c6e6284d30de9f862290afc9a490d03fccd0",
+      "source_line": 285
+    }
+  ],
+  "sources_sha256": {
+    "devices/discrete4/fixtures/stock_settings_mementos_1.9.22.json": "8dd5e59540ed64fd9efd767d9c9b9c8a627109356467f3912d876a60eca33d04",
+    "phase1-decomp/discrete4/resources/afx_presets/Drums - Basic Kick.afx": "0aa666519d1df31800b32623f26c2a2bb51a0b79ba84f6b5bdeb7f33ef401949",
+    "phase1-decomp/discrete4/resources/afx_presets/Drums - Basic Snare.afx": "1556230447885f387caf9d4590159d9b04e5b265d4f82f783a5b2c7744790175",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Clean Sponge.afx": "218e847eba099259fab7787752a0aa6e0fcb3c566232a08eede92fd5e1019932",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Clean Telefunkin.afx": "88588f3e8a2f6d5994ac67e114133a72fd0f81975d2ac722e75bb9e1512738c8",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Dirty Hawk.afx": "42b39c9cf72189fb8ce230fdf85b984de0e228515a2a097f79d240db4ae3a83d",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Hairy Arp.afx": "ea5991eb53131abc16802d5bc43391edbff28b92e7b5fadc74ea3f910f503232",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Smooth Solo.afx": "50a2b4dc8ac4569fd0e6b0c58d11d431d354f8f45808e10d8afe87cc000b3b16",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Solo 1.afx": "456fb77d857cb7846b68217e048caa8e4173b1c87a7de4284fae87f910a9cd9d",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Solo 2.afx": "10a2aebaf247ce9d079a0ff60979120397d984271eb50bccdee332a7b59e970c",
+    "phase1-decomp/discrete4/resources/afx_presets/FSH Tiny Amp.afx": "4df728df76ea7f9995ee2d15da3da6579b2f61a270f5dd96a0ff33610f4224cf",
+    "phase1-decomp/discrete4/resources/afx_presets/Hell Shall Burn.afx": "5c7bf2f365df637520e9ef34fc9403e01092d694d3b6a79f68c6962fd1658794",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - BurnSphere (DE) Lead.afx": "7d66d6b712a04f55ab7a9e0f635a1bbb2d76a608c9e4392707fb6109821debc9",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Darkface '65 (US).afx": "e68dfa5c6b5238f2e7e15572e75430bed6f5f1f0f8a94e8d32b65f4ea23153f4",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Marcus II (US) Lead.afx": "c099b82dcd7691471b70d6b1ec8bdf7fc21b20e0b4dc447e5f6161dddc7c667f",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Modern (US) CH3.afx": "9eacd0d0ae4b0ab1547ca70008cf584791e9ff5d07c202ac677b09e2211886bf",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Overange 120 (UK).afx": "4c41fa899047cccd9e27604125e82ecd0d012a51ff56175573dbdc01cdc80294",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Plexi 59 (UK).afx": "3fbc727d383908c1f724eeec35d63dfeba147eecc1fc2e962de508fe3175b650",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Rock 22.10 (UK).afx": "22bce99e3fddcf3bf3edf6735bd58a1538e1417585594068674fc90bcb185ff4",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Rock 75 (UK).afx": "81cf544e5f2586d97546ba30296fbeaf57560e64e1d0a80a1cd314067ffbfb6a",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Top30 (UK) Bright.afx": "f5654876733b2f9456f0365b59c801aad5589b0dc3297db5e275b9b929544ff0",
+    "phase1-decomp/discrete4/resources/afx_presets/OverLoud - Tweed Deluxe (US).afx": "6684fe323dac3c38ffb6bcae10dc1ae1ffc7d5c93d5e4646088ae57b08b37ebd",
+    "phase1-decomp/discrete4/resources/afx_presets/RectiFat Guitar.afx": "d3400d61e7bfa0b293797bdfcb366a51eeb4c6ca862387845610e7a2acb4562d",
+    "phase1-decomp/discrete4/resources/afx_presets/Sludge Magnet.afx": "821dc37bdb28e703c3d3f662c0b46a61e177f9eba54aa9bf879226c516b0e1ff",
+    "phase1-decomp/discrete4/resources/afx_presets/Vintage Equalization.afx": "5094671378421d8b505fb1d28c96c866555893f591ae9ea5e7fec8d19250cb25",
+    "phase1-decomp/discrete4/resources/session/defaults.as": "8f443e9f5a328c8a1fdc4ab0b18deb657008b64ae7c01a5f57d9625efb97ff8f"
+  },
+  "stock_component_count": 50,
+  "version": 1
+}

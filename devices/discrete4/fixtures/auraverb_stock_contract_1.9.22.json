@@ -1,0 +1,6995 @@
+{
+  "hardware_io": false,
+  "legacy_vectors": [
+    {
+      "after": {
+        "TYPE": "AURAVERB",
+        "VERSION": 3,
+        "color": 20,
+        "early_ref_gain": 10,
+        "late_ref_delay": 11,
+        "predelay": 9,
+        "reverb_level": 25,
+        "reverb_time": 13,
+        "richness": 12,
+        "room_size": 14
+      },
+      "before": {
+        "color": 20,
+        "dry/wet": 25,
+        "early reflections": 10,
+        "in_peak_left": 50,
+        "in_peak_right": 51,
+        "later reflections": 11,
+        "on": 0,
+        "out_peak_left": 52,
+        "out_peak_right": 53,
+        "predelay": 9,
+        "reverb envelopement": 12,
+        "reverb time": 13,
+        "room size": 14,
+        "version": 1
+      }
+    },
+    {
+      "after": {
+        "TYPE": "AURAVERB",
+        "VERSION": 3,
+        "color": 20,
+        "early_ref_gain": 10,
+        "late_ref_delay": 11,
+        "predelay": 9,
+        "reverb_level": 25,
+        "reverb_time": 13,
+        "richness": 12,
+        "room_size": 14
+      },
+      "before": {
+        "color": 20,
+        "dry/wet": 25,
+        "early reflections": 10,
+        "in_peak_left": 50,
+        "in_peak_right": 51,
+        "later reflections": 11,
+        "on": 0,
+        "out_peak_left": 52,
+        "out_peak_right": 53,
+        "predelay": 9,
+        "reverb envelopement": 12,
+        "reverb time": 13,
+        "room size": 14,
+        "version": 2
+      }
+    }
+  ],
+  "limits": [
+    "Return 96 is a retained observed value outside the stock slider range; its outgoing readback needs separate live qualification.",
+    "Send mute/solo are constant zero arguments in the stock binder, rather than editable widgets; existing flags must be preserved.",
+    "Density is the schema default 100, omitted by the original eight-control model call.",
+    "No vendor imports, hardware I/O or GUI execution."
+  ],
+  "metadata": {
+    "controls": [
+      {
+        "field": "color",
+        "initial": 0,
+        "maximum": 100,
+        "minimum": 0
+      },
+      {
+        "field": "predelay",
+        "initial": 0,
+        "maximum": 150,
+        "minimum": 0
+      },
+      {
+        "field": "early_ref_gain",
+        "initial": 0,
+        "maximum": 100,
+        "minimum": 0
+      },
+      {
+        "field": "late_ref_delay",
+        "initial": 0,
+        "maximum": 150,
+        "minimum": 0
+      },
+      {
+        "field": "richness",
+        "initial": 0,
+        "maximum": 100,
+        "minimum": 0
+      },
+      {
+        "field": "reverb_time",
+        "initial": 0,
+        "maximum": 100,
+        "minimum": 0
+      },
+      {
+        "field": "room_size",
+        "initial": 0,
+        "maximum": 100,
+        "minimum": 0
+      },
+      {
+        "field": "reverb_level",
+        "initial": 25,
+        "maximum": 100,
+        "minimum": 1
+      }
+    ],
+    "density": 100,
+    "displays": {
+      "gain": [
+        {
+          "raw": 1,
+          "text": "-28"
+        },
+        {
+          "raw": 2,
+          "text": "-22"
+        },
+        {
+          "raw": 3,
+          "text": "-18"
+        },
+        {
+          "raw": 4,
+          "text": "-16"
+        },
+        {
+          "raw": 5,
+          "text": "-14"
+        },
+        {
+          "raw": 6,
+          "text": "-12"
+        },
+        {
+          "raw": 7,
+          "text": "-11"
+        },
+        {
+          "raw": 8,
+          "text": "-10"
+        },
+        {
+          "raw": 9,
+          "text": "-9"
+        },
+        {
+          "raw": 10,
+          "text": "-8"
+        },
+        {
+          "raw": 11,
+          "text": "-7"
+        },
+        {
+          "raw": 12,
+          "text": "-6"
+        },
+        {
+          "raw": 13,
+          "text": "-6"
+        },
+        {
+          "raw": 14,
+          "text": "-5"
+        },
+        {
+          "raw": 15,
+          "text": "-4"
+        },
+        {
+          "raw": 16,
+          "text": "-4"
+        },
+        {
+          "raw": 17,
+          "text": "-3"
+        },
+        {
+          "raw": 18,
+          "text": "-3"
+        },
+        {
+          "raw": 19,
+          "text": "-2"
+        },
+        {
+          "raw": 20,
+          "text": "-2"
+        },
+        {
+          "raw": 21,
+          "text": "-2"
+        },
+        {
+          "raw": 22,
+          "text": "-1"
+        },
+        {
+          "raw": 23,
+          "text": "-1"
+        },
+        {
+          "raw": 24,
+          "text": "-0"
+        },
+        {
+          "raw": 25,
+          "text": "+0"
+        },
+        {
+          "raw": 26,
+          "text": "+0"
+        },
+        {
+          "raw": 27,
+          "text": "+1"
+        },
+        {
+          "raw": 28,
+          "text": "+1"
+        },
+        {
+          "raw": 29,
+          "text": "+1"
+        },
+        {
+          "raw": 30,
+          "text": "+2"
+        },
+        {
+          "raw": 31,
+          "text": "+2"
+        },
+        {
+          "raw": 32,
+          "text": "+2"
+        },
+        {
+          "raw": 33,
+          "text": "+2"
+        },
+        {
+          "raw": 34,
+          "text": "+3"
+        },
+        {
+          "raw": 35,
+          "text": "+3"
+        },
+        {
+          "raw": 36,
+          "text": "+3"
+        },
+        {
+          "raw": 37,
+          "text": "+3"
+        },
+        {
+          "raw": 38,
+          "text": "+4"
+        },
+        {
+          "raw": 39,
+          "text": "+4"
+        },
+        {
+          "raw": 40,
+          "text": "+4"
+        },
+        {
+          "raw": 41,
+          "text": "+4"
+        },
+        {
+          "raw": 42,
+          "text": "+5"
+        },
+        {
+          "raw": 43,
+          "text": "+5"
+        },
+        {
+          "raw": 44,
+          "text": "+5"
+        },
+        {
+          "raw": 45,
+          "text": "+5"
+        },
+        {
+          "raw": 46,
+          "text": "+5"
+        },
+        {
+          "raw": 47,
+          "text": "+5"
+        },
+        {
+          "raw": 48,
+          "text": "+6"
+        },
+        {
+          "raw": 49,
+          "text": "+6"
+        },
+        {
+          "raw": 50,
+          "text": "+6"
+        },
+        {
+          "raw": 51,
+          "text": "+6"
+        },
+        {
+          "raw": 52,
+          "text": "+6"
+        },
+        {
+          "raw": 53,
+          "text": "+7"
+        },
+        {
+          "raw": 54,
+          "text": "+7"
+        },
+        {
+          "raw": 55,
+          "text": "+7"
+        },
+        {
+          "raw": 56,
+          "text": "+7"
+        },
+        {
+          "raw": 57,
+          "text": "+7"
+        },
+        {
+          "raw": 58,
+          "text": "+7"
+        },
+        {
+          "raw": 59,
+          "text": "+7"
+        },
+        {
+          "raw": 60,
+          "text": "+8"
+        },
+        {
+          "raw": 61,
+          "text": "+8"
+        },
+        {
+          "raw": 62,
+          "text": "+8"
+        },
+        {
+          "raw": 63,
+          "text": "+8"
+        },
+        {
+          "raw": 64,
+          "text": "+8"
+        },
+        {
+          "raw": 65,
+          "text": "+8"
+        },
+        {
+          "raw": 66,
+          "text": "+8"
+        },
+        {
+          "raw": 67,
+          "text": "+9"
+        },
+        {
+          "raw": 68,
+          "text": "+9"
+        },
+        {
+          "raw": 69,
+          "text": "+9"
+        },
+        {
+          "raw": 70,
+          "text": "+9"
+        },
+        {
+          "raw": 71,
+          "text": "+9"
+        },
+        {
+          "raw": 72,
+          "text": "+9"
+        },
+        {
+          "raw": 73,
+          "text": "+9"
+        },
+        {
+          "raw": 74,
+          "text": "+9"
+        },
+        {
+          "raw": 75,
+          "text": "+10"
+        },
+        {
+          "raw": 76,
+          "text": "+10"
+        },
+        {
+          "raw": 77,
+          "text": "+10"
+        },
+        {
+          "raw": 78,
+          "text": "+10"
+        },
+        {
+          "raw": 79,
+          "text": "+10"
+        },
+        {
+          "raw": 80,
+          "text": "+10"
+        },
+        {
+          "raw": 81,
+          "text": "+10"
+        },
+        {
+          "raw": 82,
+          "text": "+10"
+        },
+        {
+          "raw": 83,
+          "text": "+10"
+        },
+        {
+          "raw": 84,
+          "text": "+11"
+        },
+        {
+          "raw": 85,
+          "text": "+11"
+        },
+        {
+          "raw": 86,
+          "text": "+11"
+        },
+        {
+          "raw": 87,
+          "text": "+11"
+        },
+        {
+          "raw": 88,
+          "text": "+11"
+        },
+        {
+          "raw": 89,
+          "text": "+11"
+        },
+        {
+          "raw": 90,
+          "text": "+11"
+        },
+        {
+          "raw": 91,
+          "text": "+11"
+        },
+        {
+          "raw": 92,
+          "text": "+11"
+        },
+        {
+          "raw": 93,
+          "text": "+11"
+        },
+        {
+          "raw": 94,
+          "text": "+12"
+        },
+        {
+          "raw": 95,
+          "text": "+12"
+        },
+        {
+          "raw": 96,
+          "text": "+12"
+        },
+        {
+          "raw": 97,
+          "text": "+12"
+        },
+        {
+          "raw": 98,
+          "text": "+12"
+        },
+        {
+          "raw": 99,
+          "text": "+12"
+        },
+        {
+          "raw": 100,
+          "text": "+12"
+        }
+      ],
+      "room": [
+        {
+          "raw": 0,
+          "text": "4/2/2"
+        },
+        {
+          "raw": 1,
+          "text": "5/3/2"
+        },
+        {
+          "raw": 2,
+          "text": "5/3/2"
+        },
+        {
+          "raw": 3,
+          "text": "5/3/2"
+        },
+        {
+          "raw": 4,
+          "text": "6/3/2"
+        },
+        {
+          "raw": 5,
+          "text": "6/3/2"
+        },
+        {
+          "raw": 6,
+          "text": "7/4/3"
+        },
+        {
+          "raw": 7,
+          "text": "7/4/3"
+        },
+        {
+          "raw": 8,
+          "text": "8/4/3"
+        },
+        {
+          "raw": 9,
+          "text": "8/4/3"
+        },
+        {
+          "raw": 10,
+          "text": "8/5/3"
+        },
+        {
+          "raw": 11,
+          "text": "9/5/3"
+        },
+        {
+          "raw": 12,
+          "text": "9/5/4"
+        },
+        {
+          "raw": 13,
+          "text": "10/5/4"
+        },
+        {
+          "raw": 14,
+          "text": "10/6/4"
+        },
+        {
+          "raw": 15,
+          "text": "10/6/4"
+        },
+        {
+          "raw": 16,
+          "text": "11/6/4"
+        },
+        {
+          "raw": 17,
+          "text": "11/6/4"
+        },
+        {
+          "raw": 18,
+          "text": "12/6/5"
+        },
+        {
+          "raw": 19,
+          "text": "12/7/5"
+        },
+        {
+          "raw": 20,
+          "text": "13/7/5"
+        },
+        {
+          "raw": 21,
+          "text": "13/7/5"
+        },
+        {
+          "raw": 22,
+          "text": "13/7/5"
+        },
+        {
+          "raw": 23,
+          "text": "14/8/5"
+        },
+        {
+          "raw": 24,
+          "text": "14/8/6"
+        },
+        {
+          "raw": 25,
+          "text": "15/8/6"
+        },
+        {
+          "raw": 26,
+          "text": "15/8/6"
+        },
+        {
+          "raw": 27,
+          "text": "16/9/6"
+        },
+        {
+          "raw": 28,
+          "text": "16/9/6"
+        },
+        {
+          "raw": 29,
+          "text": "16/9/6"
+        },
+        {
+          "raw": 30,
+          "text": "17/9/7"
+        },
+        {
+          "raw": 31,
+          "text": "17/9/7"
+        },
+        {
+          "raw": 32,
+          "text": "18/10/7"
+        },
+        {
+          "raw": 33,
+          "text": "18/10/7"
+        },
+        {
+          "raw": 34,
+          "text": "18/10/7"
+        },
+        {
+          "raw": 35,
+          "text": "19/10/7"
+        },
+        {
+          "raw": 36,
+          "text": "19/11/7"
+        },
+        {
+          "raw": 37,
+          "text": "20/11/8"
+        },
+        {
+          "raw": 38,
+          "text": "20/11/8"
+        },
+        {
+          "raw": 39,
+          "text": "21/11/8"
+        },
+        {
+          "raw": 40,
+          "text": "21/12/8"
+        },
+        {
+          "raw": 41,
+          "text": "21/12/8"
+        },
+        {
+          "raw": 42,
+          "text": "22/12/8"
+        },
+        {
+          "raw": 43,
+          "text": "22/12/9"
+        },
+        {
+          "raw": 44,
+          "text": "23/12/9"
+        },
+        {
+          "raw": 45,
+          "text": "23/13/9"
+        },
+        {
+          "raw": 46,
+          "text": "24/13/9"
+        },
+        {
+          "raw": 47,
+          "text": "24/13/9"
+        },
+        {
+          "raw": 48,
+          "text": "24/13/9"
+        },
+        {
+          "raw": 49,
+          "text": "25/14/10"
+        },
+        {
+          "raw": 50,
+          "text": "25/14/10"
+        },
+        {
+          "raw": 51,
+          "text": "26/14/10"
+        },
+        {
+          "raw": 52,
+          "text": "26/14/10"
+        },
+        {
+          "raw": 53,
+          "text": "26/14/10"
+        },
+        {
+          "raw": 54,
+          "text": "27/15/10"
+        },
+        {
+          "raw": 55,
+          "text": "27/15/11"
+        },
+        {
+          "raw": 56,
+          "text": "28/15/11"
+        },
+        {
+          "raw": 57,
+          "text": "28/15/11"
+        },
+        {
+          "raw": 58,
+          "text": "29/16/11"
+        },
+        {
+          "raw": 59,
+          "text": "29/16/11"
+        },
+        {
+          "raw": 60,
+          "text": "29/16/11"
+        },
+        {
+          "raw": 61,
+          "text": "30/16/12"
+        },
+        {
+          "raw": 62,
+          "text": "30/17/12"
+        },
+        {
+          "raw": 63,
+          "text": "31/17/12"
+        },
+        {
+          "raw": 64,
+          "text": "31/17/12"
+        },
+        {
+          "raw": 65,
+          "text": "32/17/12"
+        },
+        {
+          "raw": 66,
+          "text": "32/17/12"
+        },
+        {
+          "raw": 67,
+          "text": "32/18/13"
+        },
+        {
+          "raw": 68,
+          "text": "33/18/13"
+        },
+        {
+          "raw": 69,
+          "text": "33/18/13"
+        },
+        {
+          "raw": 70,
+          "text": "34/18/13"
+        },
+        {
+          "raw": 71,
+          "text": "34/19/13"
+        },
+        {
+          "raw": 72,
+          "text": "34/19/13"
+        },
+        {
+          "raw": 73,
+          "text": "35/19/14"
+        },
+        {
+          "raw": 74,
+          "text": "35/19/14"
+        },
+        {
+          "raw": 75,
+          "text": "36/20/14"
+        },
+        {
+          "raw": 76,
+          "text": "36/20/14"
+        },
+        {
+          "raw": 77,
+          "text": "37/20/14"
+        },
+        {
+          "raw": 78,
+          "text": "37/20/14"
+        },
+        {
+          "raw": 79,
+          "text": "37/20/15"
+        },
+        {
+          "raw": 80,
+          "text": "38/21/15"
+        },
+        {
+          "raw": 81,
+          "text": "38/21/15"
+        },
+        {
+          "raw": 82,
+          "text": "39/21/15"
+        },
+        {
+          "raw": 83,
+          "text": "39/21/15"
+        },
+        {
+          "raw": 84,
+          "text": "39/22/15"
+        },
+        {
+          "raw": 85,
+          "text": "40/22/15"
+        },
+        {
+          "raw": 86,
+          "text": "40/22/16"
+        },
+        {
+          "raw": 87,
+          "text": "41/22/16"
+        },
+        {
+          "raw": 88,
+          "text": "41/23/16"
+        },
+        {
+          "raw": 89,
+          "text": "42/23/16"
+        },
+        {
+          "raw": 90,
+          "text": "42/23/16"
+        },
+        {
+          "raw": 91,
+          "text": "42/23/16"
+        },
+        {
+          "raw": 92,
+          "text": "43/23/17"
+        },
+        {
+          "raw": 93,
+          "text": "43/24/17"
+        },
+        {
+          "raw": 94,
+          "text": "44/24/17"
+        },
+        {
+          "raw": 95,
+          "text": "44/24/17"
+        },
+        {
+          "raw": 96,
+          "text": "45/24/17"
+        },
+        {
+          "raw": 97,
+          "text": "45/25/17"
+        },
+        {
+          "raw": 98,
+          "text": "45/25/18"
+        },
+        {
+          "raw": 99,
+          "text": "46/25/18"
+        },
+        {
+          "raw": 100,
+          "text": "46/25/18"
+        }
+      ],
+      "send": [
+        {
+          "raw": 0,
+          "text": "0"
+        },
+        {
+          "raw": 1,
+          "text": "-1"
+        },
+        {
+          "raw": 2,
+          "text": "-2"
+        },
+        {
+          "raw": 3,
+          "text": "-3"
+        },
+        {
+          "raw": 4,
+          "text": "-4"
+        },
+        {
+          "raw": 5,
+          "text": "-5"
+        },
+        {
+          "raw": 6,
+          "text": "-6"
+        },
+        {
+          "raw": 7,
+          "text": "-7"
+        },
+        {
+          "raw": 8,
+          "text": "-8"
+        },
+        {
+          "raw": 9,
+          "text": "-9"
+        },
+        {
+          "raw": 10,
+          "text": "-10"
+        },
+        {
+          "raw": 11,
+          "text": "-11"
+        },
+        {
+          "raw": 12,
+          "text": "-12"
+        },
+        {
+          "raw": 13,
+          "text": "-13"
+        },
+        {
+          "raw": 14,
+          "text": "-14"
+        },
+        {
+          "raw": 15,
+          "text": "-15"
+        },
+        {
+          "raw": 16,
+          "text": "-16"
+        },
+        {
+          "raw": 17,
+          "text": "-17"
+        },
+        {
+          "raw": 18,
+          "text": "-18"
+        },
+        {
+          "raw": 19,
+          "text": "-19"
+        },
+        {
+          "raw": 20,
+          "text": "-20"
+        },
+        {
+          "raw": 21,
+          "text": "-21"
+        },
+        {
+          "raw": 22,
+          "text": "-22"
+        },
+        {
+          "raw": 23,
+          "text": "-23"
+        },
+        {
+          "raw": 24,
+          "text": "-24"
+        },
+        {
+          "raw": 25,
+          "text": "-25"
+        },
+        {
+          "raw": 26,
+          "text": "-26"
+        },
+        {
+          "raw": 27,
+          "text": "-27"
+        },
+        {
+          "raw": 28,
+          "text": "-28"
+        },
+        {
+          "raw": 29,
+          "text": "-29"
+        },
+        {
+          "raw": 30,
+          "text": "-30"
+        },
+        {
+          "raw": 31,
+          "text": "-31"
+        },
+        {
+          "raw": 32,
+          "text": "-32"
+        },
+        {
+          "raw": 33,
+          "text": "-33"
+        },
+        {
+          "raw": 34,
+          "text": "-34"
+        },
+        {
+          "raw": 35,
+          "text": "-35"
+        },
+        {
+          "raw": 36,
+          "text": "-36"
+        },
+        {
+          "raw": 37,
+          "text": "-37"
+        },
+        {
+          "raw": 38,
+          "text": "-38"
+        },
+        {
+          "raw": 39,
+          "text": "-39"
+        },
+        {
+          "raw": 40,
+          "text": "-40"
+        },
+        {
+          "raw": 41,
+          "text": "-41"
+        },
+        {
+          "raw": 42,
+          "text": "-42"
+        },
+        {
+          "raw": 43,
+          "text": "-43"
+        },
+        {
+          "raw": 44,
+          "text": "-44"
+        },
+        {
+          "raw": 45,
+          "text": "-45"
+        },
+        {
+          "raw": 46,
+          "text": "-46"
+        },
+        {
+          "raw": 47,
+          "text": "-47"
+        },
+        {
+          "raw": 48,
+          "text": "-48"
+        },
+        {
+          "raw": 49,
+          "text": "-49"
+        },
+        {
+          "raw": 50,
+          "text": "-50"
+        },
+        {
+          "raw": 51,
+          "text": "-51"
+        },
+        {
+          "raw": 52,
+          "text": "-52"
+        },
+        {
+          "raw": 53,
+          "text": "-53"
+        },
+        {
+          "raw": 54,
+          "text": "-54"
+        },
+        {
+          "raw": 55,
+          "text": "-55"
+        },
+        {
+          "raw": 56,
+          "text": "-56"
+        },
+        {
+          "raw": 57,
+          "text": "-57"
+        },
+        {
+          "raw": 58,
+          "text": "-58"
+        },
+        {
+          "raw": 59,
+          "text": "-59"
+        },
+        {
+          "raw": 60,
+          "text": "-60"
+        },
+        {
+          "raw": 61,
+          "text": "-61"
+        },
+        {
+          "raw": 62,
+          "text": "-62"
+        },
+        {
+          "raw": 63,
+          "text": "-63"
+        },
+        {
+          "raw": 64,
+          "text": "-64"
+        },
+        {
+          "raw": 65,
+          "text": "-65"
+        },
+        {
+          "raw": 66,
+          "text": "-66"
+        },
+        {
+          "raw": 67,
+          "text": "-67"
+        },
+        {
+          "raw": 68,
+          "text": "-68"
+        },
+        {
+          "raw": 69,
+          "text": "-69"
+        },
+        {
+          "raw": 70,
+          "text": "-70"
+        },
+        {
+          "raw": 71,
+          "text": "-71"
+        },
+        {
+          "raw": 72,
+          "text": "-72"
+        },
+        {
+          "raw": 73,
+          "text": "-73"
+        },
+        {
+          "raw": 74,
+          "text": "-74"
+        },
+        {
+          "raw": 75,
+          "text": "-75"
+        },
+        {
+          "raw": 76,
+          "text": "-76"
+        },
+        {
+          "raw": 77,
+          "text": "-77"
+        },
+        {
+          "raw": 78,
+          "text": "-78"
+        },
+        {
+          "raw": 79,
+          "text": "-79"
+        },
+        {
+          "raw": 80,
+          "text": "-80"
+        },
+        {
+          "raw": 81,
+          "text": "-81"
+        },
+        {
+          "raw": 82,
+          "text": "-82"
+        },
+        {
+          "raw": 83,
+          "text": "-83"
+        },
+        {
+          "raw": 84,
+          "text": "-84"
+        },
+        {
+          "raw": 85,
+          "text": "-85"
+        },
+        {
+          "raw": 86,
+          "text": "-86"
+        },
+        {
+          "raw": 87,
+          "text": "-87"
+        },
+        {
+          "raw": 88,
+          "text": "-88"
+        },
+        {
+          "raw": 89,
+          "text": "-89"
+        },
+        {
+          "raw": 90,
+          "text": "-90"
+        },
+        {
+          "raw": 91,
+          "text": "-91"
+        },
+        {
+          "raw": 92,
+          "text": "-92"
+        },
+        {
+          "raw": 93,
+          "text": "-93"
+        },
+        {
+          "raw": 94,
+          "text": "-94"
+        },
+        {
+          "raw": 95,
+          "text": "-95"
+        },
+        {
+          "raw": 96,
+          "text": "-inf"
+        }
+      ]
+    },
+    "factory": [
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 60,
+          "early_ref_gain": 21,
+          "late_ref_delay": 9,
+          "predelay": 30,
+          "reverb_level": 40,
+          "reverb_time": 27,
+          "richness": 34,
+          "room_size": 0
+        },
+        "name": "BV Acoustic Guitar Thickener",
+        "source_sha256": "f9be07ccff7296751edf90e81c5edf6c011d891c355f99130fea9d66ed319b9e"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 60,
+          "early_ref_gain": 9,
+          "late_ref_delay": 9,
+          "predelay": 21,
+          "reverb_level": 40,
+          "reverb_time": 0,
+          "richness": 34,
+          "room_size": 0
+        },
+        "name": "BV DeTune Snare Thickener",
+        "source_sha256": "46ce89643bf1c3d0364131c77abf2dbd0bc3fd1973bb323976423797e4dcb381"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 49,
+          "early_ref_gain": 0,
+          "late_ref_delay": 24,
+          "predelay": 18,
+          "reverb_level": 40,
+          "reverb_time": 100,
+          "richness": 0,
+          "room_size": 100
+        },
+        "name": "BV EDM Break, High End",
+        "source_sha256": "06f85d083bdc5476bbdb8c7e2c6fb2df48e100894a9df50813a0788c7927a3e7"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 40,
+          "early_ref_gain": 9,
+          "late_ref_delay": 150,
+          "predelay": 51,
+          "reverb_level": 40,
+          "reverb_time": 100,
+          "richness": 94,
+          "room_size": 100
+        },
+        "name": "BV EDM Drum Hit into Break",
+        "source_sha256": "451f93f6ed8cb0e28fead5879dd51478160a230d7215c99d91a9040525872d2a"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 67,
+          "early_ref_gain": 30,
+          "late_ref_delay": 54,
+          "predelay": 39,
+          "reverb_level": 40,
+          "reverb_time": 37,
+          "richness": 63,
+          "room_size": 34
+        },
+        "name": "BV EDM Synth Thickener",
+        "source_sha256": "e48a27bbeac0bbd9a9e5c13e4a5d79609c3922907de73bc501d06d9646469e96"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 70,
+          "early_ref_gain": 0,
+          "late_ref_delay": 30,
+          "predelay": 36,
+          "reverb_level": 40,
+          "reverb_time": 100,
+          "richness": 91,
+          "room_size": 100
+        },
+        "name": "BV EDM into Break, Full Sound",
+        "source_sha256": "50159d4a48cdcc72cb0269677e806c6893289256693685c45914736af4a9c324"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 69,
+          "early_ref_gain": 33,
+          "late_ref_delay": 54,
+          "predelay": 48,
+          "reverb_level": 40,
+          "reverb_time": 37,
+          "richness": 69,
+          "room_size": 34
+        },
+        "name": "BV El Guitar Chord Thickener",
+        "source_sha256": "cacfa4874eb22883d94f642832f9d47e98eb284f4b9b8dc59911d930c8f05634"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 42,
+          "early_ref_gain": 18,
+          "late_ref_delay": 0,
+          "predelay": 15,
+          "reverb_level": 40,
+          "reverb_time": 0,
+          "richness": 57,
+          "room_size": 0
+        },
+        "name": "BV El Guitar Med Reverb",
+        "source_sha256": "ac67b091b41a7666e17d88a8066d3e8abe2ed5ea352709b331572ba36a061082"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 70,
+          "early_ref_gain": 45,
+          "late_ref_delay": 24,
+          "predelay": 99,
+          "reverb_level": 40,
+          "reverb_time": 52,
+          "richness": 36,
+          "room_size": 40
+        },
+        "name": "BV FX Double Em Up into Reverb",
+        "source_sha256": "7e7f739eb6a0556112b5b3de681c2a63f6ce5fa373b53e259eb065f3fd545a7c"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 64,
+          "early_ref_gain": 0,
+          "late_ref_delay": 42,
+          "predelay": 30,
+          "reverb_level": 40,
+          "reverb_time": 57,
+          "richness": 78,
+          "room_size": 60
+        },
+        "name": "BV FX Percussion Wash 1",
+        "source_sha256": "3643d07290463a510f7dd1b9c1d893b1fec3fc582ae419be93b6c21ec0c3cf53"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 64,
+          "early_ref_gain": 6,
+          "late_ref_delay": 93,
+          "predelay": 30,
+          "reverb_level": 40,
+          "reverb_time": 69,
+          "richness": 100,
+          "room_size": 72
+        },
+        "name": "BV FX Percussion Wash 2",
+        "source_sha256": "813d7050a4ca592719ef1a77a60ca162e27a963d022aa98d9eba0916a17a6426"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 100,
+          "early_ref_gain": 12,
+          "late_ref_delay": 87,
+          "predelay": 39,
+          "reverb_level": 40,
+          "reverb_time": 76,
+          "richness": 100,
+          "room_size": 79
+        },
+        "name": "BV Film Score 2",
+        "source_sha256": "997252380605bed5182b84187a82323a53f4907ed2dc31dc9380732873617758"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 70,
+          "early_ref_gain": 0,
+          "late_ref_delay": 0,
+          "predelay": 0,
+          "reverb_level": 40,
+          "reverb_time": 37,
+          "richness": 60,
+          "room_size": 34
+        },
+        "name": "BV Hits and Claps Reverb",
+        "source_sha256": "33ab5502421627d96fee2e9cfab982c783b4a5e3e9c98e16b7bd88ecd4d6989a"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 15,
+          "early_ref_gain": 0,
+          "late_ref_delay": 0,
+          "predelay": 0,
+          "reverb_level": 40,
+          "reverb_time": 0,
+          "richness": 34,
+          "room_size": 0
+        },
+        "name": "BV Percussion Med Reverb",
+        "source_sha256": "199c18bcedd943d2c51cf560f1b9b398f41180a5630757cd736b4f282d99c536"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 40,
+          "early_ref_gain": 0,
+          "late_ref_delay": 21,
+          "predelay": 30,
+          "reverb_level": 40,
+          "reverb_time": 15,
+          "richness": 45,
+          "room_size": 18
+        },
+        "name": "BV Percussion Reverb Medium",
+        "source_sha256": "26ec3f9ef1eefaa85f1ea848d8413f9f9fc64c7c0af3fbc1a117a77910aa1261"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 100,
+          "early_ref_gain": 12,
+          "late_ref_delay": 87,
+          "predelay": 39,
+          "reverb_level": 40,
+          "reverb_time": 100,
+          "richness": 100,
+          "room_size": 100
+        },
+        "name": "BV Piano Delicate Film Score",
+        "source_sha256": "60f409d68416ab41c0d9038380838f484d65358b3afd1bf01adebf9f11cd1814"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 73,
+          "early_ref_gain": 6,
+          "late_ref_delay": 0,
+          "predelay": 18,
+          "reverb_level": 40,
+          "reverb_time": 37,
+          "richness": 40,
+          "room_size": 31
+        },
+        "name": "BV Piano Reverb Medium",
+        "source_sha256": "cb82607ce8649754bd65e6944d85e381edec998f44cbea49fa5b9767d8285223"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 84,
+          "early_ref_gain": 57,
+          "late_ref_delay": 12,
+          "predelay": 13,
+          "reverb_level": 25,
+          "reverb_time": 53,
+          "richness": 73,
+          "room_size": 34
+        },
+        "name": "BV Room 1",
+        "source_sha256": "de65365492df5af2a4baea43f191f4aa7bee2459cab8cabdf92f27b441c86dd2"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 38,
+          "early_ref_gain": 53,
+          "late_ref_delay": 13,
+          "predelay": 67,
+          "reverb_level": 25,
+          "reverb_time": 86,
+          "richness": 79,
+          "room_size": 78
+        },
+        "name": "BV Room 2",
+        "source_sha256": "32bf8b5eb95e56e995e74ebcf35543343987fa24849dfb816ecd5142290ce9ee"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 70,
+          "early_ref_gain": 0,
+          "late_ref_delay": 0,
+          "predelay": 36,
+          "reverb_level": 40,
+          "reverb_time": 10,
+          "richness": 70,
+          "room_size": 6
+        },
+        "name": "BV Snare Long Reverb",
+        "source_sha256": "1f1a4fd37be2e0bf79c6e7f824218b3acfa180595adf0a95739ecdf6973420c8"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 19,
+          "early_ref_gain": 0,
+          "late_ref_delay": 24,
+          "predelay": 18,
+          "reverb_level": 40,
+          "reverb_time": 0,
+          "richness": 12,
+          "room_size": 0
+        },
+        "name": "BV Snare Medium Reverb",
+        "source_sha256": "a9e59ccd9c26022d4ec141d945604c4d0195a8abbbdf0017690d2b78df7136a2"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 28,
+          "early_ref_gain": 0,
+          "late_ref_delay": 0,
+          "predelay": 0,
+          "reverb_level": 40,
+          "reverb_time": 0,
+          "richness": 48,
+          "room_size": 0
+        },
+        "name": "BV Vocal Reverb Medium",
+        "source_sha256": "63b301b2caaeef5d4b3a62a4a05cb4e31e42f3be89432c1af0b0837219070898"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 42,
+          "early_ref_gain": 12,
+          "late_ref_delay": 0,
+          "predelay": 9,
+          "reverb_level": 40,
+          "reverb_time": 0,
+          "richness": 36,
+          "room_size": 0
+        },
+        "name": "BV Widen That Bass",
+        "source_sha256": "e87bf07f0cc78fcb58ecc8827810fb9ee21ff89f0de07d1f3b1ed08a6b7e98f3"
+      },
+      {
+        "document": {
+          "TYPE": "AURAVERB",
+          "VERSION": 3,
+          "color": 53,
+          "early_ref_gain": 0,
+          "late_ref_delay": 0,
+          "predelay": 0,
+          "reverb_level": 100,
+          "reverb_time": 100,
+          "richness": 87,
+          "room_size": 91
+        },
+        "name": "BV's Universe",
+        "source_sha256": "f28cb68a3f1345df6ef1994b2df4a8bf429a9eee61f5dbb7317b5e586d9f72ea"
+      }
+    ],
+    "observed_return_values": [
+      96
+    ],
+    "ranges": {
+      "pan": [
+        2,
+        62
+      ],
+      "return": [
+        0,
+        90
+      ],
+      "send": [
+        0,
+        96
+      ]
+    }
+  },
+  "preset_vectors": [
+    {
+      "gains": {
+        "color": 60,
+        "early_ref_gain": 21,
+        "late_ref_delay": 9,
+        "predelay": 30,
+        "reverb_level": 40,
+        "reverb_time": 27,
+        "richness": 34,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00003c1e641509221b2801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        60,
+        30,
+        21,
+        9,
+        34,
+        27,
+        40,
+        1
+      ],
+      "name": "BV Acoustic Guitar Thickener"
+    },
+    {
+      "gains": {
+        "color": 60,
+        "early_ref_gain": 9,
+        "late_ref_delay": 9,
+        "predelay": 21,
+        "reverb_level": 40,
+        "reverb_time": 0,
+        "richness": 34,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00003c1564090922002801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        60,
+        21,
+        9,
+        9,
+        34,
+        0,
+        40,
+        1
+      ],
+      "name": "BV DeTune Snare Thickener"
+    },
+    {
+      "gains": {
+        "color": 49,
+        "early_ref_gain": 0,
+        "late_ref_delay": 24,
+        "predelay": 18,
+        "reverb_level": 40,
+        "reverb_time": 100,
+        "richness": 0,
+        "room_size": 100
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b0064311264001800642801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        100,
+        49,
+        18,
+        0,
+        24,
+        0,
+        100,
+        40,
+        1
+      ],
+      "name": "BV EDM Break, High End"
+    },
+    {
+      "gains": {
+        "color": 40,
+        "early_ref_gain": 9,
+        "late_ref_delay": 150,
+        "predelay": 51,
+        "reverb_level": 40,
+        "reverb_time": 100,
+        "richness": 94,
+        "room_size": 100
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b006428336409965e642801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        100,
+        40,
+        51,
+        9,
+        150,
+        94,
+        100,
+        40,
+        1
+      ],
+      "name": "BV EDM Drum Hit into Break"
+    },
+    {
+      "gains": {
+        "color": 67,
+        "early_ref_gain": 30,
+        "late_ref_delay": 54,
+        "predelay": 39,
+        "reverb_level": 40,
+        "reverb_time": 37,
+        "richness": 63,
+        "room_size": 34
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00224327641e363f252801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        34,
+        67,
+        39,
+        30,
+        54,
+        63,
+        37,
+        40,
+        1
+      ],
+      "name": "BV EDM Synth Thickener"
+    },
+    {
+      "gains": {
+        "color": 70,
+        "early_ref_gain": 0,
+        "late_ref_delay": 30,
+        "predelay": 36,
+        "reverb_level": 40,
+        "reverb_time": 100,
+        "richness": 91,
+        "room_size": 100
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b0064462464001e5b642801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        100,
+        70,
+        36,
+        0,
+        30,
+        91,
+        100,
+        40,
+        1
+      ],
+      "name": "BV EDM into Break, Full Sound"
+    },
+    {
+      "gains": {
+        "color": 69,
+        "early_ref_gain": 33,
+        "late_ref_delay": 54,
+        "predelay": 48,
+        "reverb_level": 40,
+        "reverb_time": 37,
+        "richness": 69,
+        "room_size": 34
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b0022453064213645252801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        34,
+        69,
+        48,
+        33,
+        54,
+        69,
+        37,
+        40,
+        1
+      ],
+      "name": "BV El Guitar Chord Thickener"
+    },
+    {
+      "gains": {
+        "color": 42,
+        "early_ref_gain": 18,
+        "late_ref_delay": 0,
+        "predelay": 15,
+        "reverb_level": 40,
+        "reverb_time": 0,
+        "richness": 57,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00002a0f64120039002801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        42,
+        15,
+        18,
+        0,
+        57,
+        0,
+        40,
+        1
+      ],
+      "name": "BV El Guitar Med Reverb"
+    },
+    {
+      "gains": {
+        "color": 70,
+        "early_ref_gain": 45,
+        "late_ref_delay": 24,
+        "predelay": 99,
+        "reverb_level": 40,
+        "reverb_time": 52,
+        "richness": 36,
+        "room_size": 40
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00284663642d1824342801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        40,
+        70,
+        99,
+        45,
+        24,
+        36,
+        52,
+        40,
+        1
+      ],
+      "name": "BV FX Double Em Up into Reverb"
+    },
+    {
+      "gains": {
+        "color": 64,
+        "early_ref_gain": 0,
+        "late_ref_delay": 42,
+        "predelay": 30,
+        "reverb_level": 40,
+        "reverb_time": 57,
+        "richness": 78,
+        "room_size": 60
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b003c401e64002a4e392801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        60,
+        64,
+        30,
+        0,
+        42,
+        78,
+        57,
+        40,
+        1
+      ],
+      "name": "BV FX Percussion Wash 1"
+    },
+    {
+      "gains": {
+        "color": 64,
+        "early_ref_gain": 6,
+        "late_ref_delay": 93,
+        "predelay": 30,
+        "reverb_level": 40,
+        "reverb_time": 69,
+        "richness": 100,
+        "room_size": 72
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b0048401e64065d64452801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        72,
+        64,
+        30,
+        6,
+        93,
+        100,
+        69,
+        40,
+        1
+      ],
+      "name": "BV FX Percussion Wash 2"
+    },
+    {
+      "gains": {
+        "color": 100,
+        "early_ref_gain": 12,
+        "late_ref_delay": 87,
+        "predelay": 39,
+        "reverb_level": 40,
+        "reverb_time": 76,
+        "richness": 100,
+        "room_size": 79
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b004f6427640c57644c2801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        79,
+        100,
+        39,
+        12,
+        87,
+        100,
+        76,
+        40,
+        1
+      ],
+      "name": "BV Film Score 2"
+    },
+    {
+      "gains": {
+        "color": 70,
+        "early_ref_gain": 0,
+        "late_ref_delay": 0,
+        "predelay": 0,
+        "reverb_level": 40,
+        "reverb_time": 37,
+        "richness": 60,
+        "room_size": 34
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b002246006400003c252801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        34,
+        70,
+        0,
+        0,
+        0,
+        60,
+        37,
+        40,
+        1
+      ],
+      "name": "BV Hits and Claps Reverb"
+    },
+    {
+      "gains": {
+        "color": 15,
+        "early_ref_gain": 0,
+        "late_ref_delay": 0,
+        "predelay": 0,
+        "reverb_level": 40,
+        "reverb_time": 0,
+        "richness": 34,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00000f0064000022002801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        34,
+        0,
+        40,
+        1
+      ],
+      "name": "BV Percussion Med Reverb"
+    },
+    {
+      "gains": {
+        "color": 40,
+        "early_ref_gain": 0,
+        "late_ref_delay": 21,
+        "predelay": 30,
+        "reverb_level": 40,
+        "reverb_time": 15,
+        "richness": 45,
+        "room_size": 18
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b0012281e6400152d0f2801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        18,
+        40,
+        30,
+        0,
+        21,
+        45,
+        15,
+        40,
+        1
+      ],
+      "name": "BV Percussion Reverb Medium"
+    },
+    {
+      "gains": {
+        "color": 100,
+        "early_ref_gain": 12,
+        "late_ref_delay": 87,
+        "predelay": 39,
+        "reverb_level": 40,
+        "reverb_time": 100,
+        "richness": 100,
+        "room_size": 100
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00646427640c5764642801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        100,
+        100,
+        39,
+        12,
+        87,
+        100,
+        100,
+        40,
+        1
+      ],
+      "name": "BV Piano Delicate Film Score"
+    },
+    {
+      "gains": {
+        "color": 73,
+        "early_ref_gain": 6,
+        "late_ref_delay": 0,
+        "predelay": 18,
+        "reverb_level": 40,
+        "reverb_time": 37,
+        "richness": 40,
+        "room_size": 31
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b001f491264060028252801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        31,
+        73,
+        18,
+        6,
+        0,
+        40,
+        37,
+        40,
+        1
+      ],
+      "name": "BV Piano Reverb Medium"
+    },
+    {
+      "gains": {
+        "color": 84,
+        "early_ref_gain": 57,
+        "late_ref_delay": 12,
+        "predelay": 13,
+        "reverb_level": 25,
+        "reverb_time": 53,
+        "richness": 73,
+        "room_size": 34
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b0022540d64390c49351901",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        34,
+        84,
+        13,
+        57,
+        12,
+        73,
+        53,
+        25,
+        1
+      ],
+      "name": "BV Room 1"
+    },
+    {
+      "gains": {
+        "color": 38,
+        "early_ref_gain": 53,
+        "late_ref_delay": 13,
+        "predelay": 67,
+        "reverb_level": 25,
+        "reverb_time": 86,
+        "richness": 79,
+        "room_size": 78
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b004e264364350d4f561901",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        78,
+        38,
+        67,
+        53,
+        13,
+        79,
+        86,
+        25,
+        1
+      ],
+      "name": "BV Room 2"
+    },
+    {
+      "gains": {
+        "color": 70,
+        "early_ref_gain": 0,
+        "late_ref_delay": 0,
+        "predelay": 36,
+        "reverb_level": 40,
+        "reverb_time": 10,
+        "richness": 70,
+        "room_size": 6
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00064624640000460a2801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        6,
+        70,
+        36,
+        0,
+        0,
+        70,
+        10,
+        40,
+        1
+      ],
+      "name": "BV Snare Long Reverb"
+    },
+    {
+      "gains": {
+        "color": 19,
+        "early_ref_gain": 0,
+        "late_ref_delay": 24,
+        "predelay": 18,
+        "reverb_level": 40,
+        "reverb_time": 0,
+        "richness": 12,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b000013126400180c002801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        19,
+        18,
+        0,
+        24,
+        12,
+        0,
+        40,
+        1
+      ],
+      "name": "BV Snare Medium Reverb"
+    },
+    {
+      "gains": {
+        "color": 28,
+        "early_ref_gain": 0,
+        "late_ref_delay": 0,
+        "predelay": 0,
+        "reverb_level": 40,
+        "reverb_time": 0,
+        "richness": 48,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00001c0064000030002801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        28,
+        0,
+        0,
+        0,
+        48,
+        0,
+        40,
+        1
+      ],
+      "name": "BV Vocal Reverb Medium"
+    },
+    {
+      "gains": {
+        "color": 42,
+        "early_ref_gain": 12,
+        "late_ref_delay": 0,
+        "predelay": 9,
+        "reverb_level": 40,
+        "reverb_time": 0,
+        "richness": 36,
+        "room_size": 0
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b00002a09640c0024002801",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        0,
+        42,
+        9,
+        12,
+        0,
+        36,
+        0,
+        40,
+        1
+      ],
+      "name": "BV Widen That Bass"
+    },
+    {
+      "gains": {
+        "color": 53,
+        "early_ref_gain": 0,
+        "late_ref_delay": 0,
+        "predelay": 0,
+        "reverb_level": 100,
+        "reverb_time": 100,
+        "richness": 87,
+        "room_size": 91
+      },
+      "logical_hex": "700000001d0000000000000000000000da0b005b350064000057646401",
+      "model_call": [
+        "set_reverb_config",
+        0,
+        91,
+        53,
+        0,
+        0,
+        0,
+        87,
+        100,
+        100,
+        1
+      ],
+      "name": "BV's Universe"
+    }
+  ],
+  "proofs": [
+    {
+      "function": "ReverbData",
+      "instruction_sha256": "ba9d474471b2f3914fad03c21641547466553c8cdfb3642932478f491561ea94",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "ReverbData"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          [
+            0,
+            100,
+            0
+          ]
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          [
+            0,
+            150,
+            0
+          ]
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          [
+            0,
+            100,
+            0
+          ]
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          [
+            0,
+            150,
+            0
+          ]
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          [
+            0,
+            100,
+            0
+          ]
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          [
+            0,
+            100,
+            0
+          ]
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          [
+            0,
+            100,
+            0
+          ]
+        ],
+        [
+          22,
+          "LOAD_CONST",
+          [
+            1,
+            100,
+            25
+          ]
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          [
+            "color",
+            "predelay",
+            "early_ref_gain",
+            "late_ref_delay",
+            "richness",
+            "reverb_time",
+            "room_size",
+            "reverb_level"
+          ]
+        ],
+        [
+          26,
+          "BUILD_CONST_KEY_MAP",
+          8
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          [
+            0,
+            60,
+            60
+          ]
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          [
+            "gains",
+            "on",
+            "peaks"
+          ]
+        ],
+        [
+          34,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          36,
+          "STORE_NAME",
+          "VALUES"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          {
+            "code": "__init__",
+            "line": 63
+          }
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          "ReverbData.__init__"
+        ],
+        [
+          42,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          44,
+          "STORE_NAME",
+          "__init__"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          [
+            false
+          ]
+        ],
+        [
+          48,
+          "LOAD_NAME",
+          "bool"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          [
+            "return"
+          ]
+        ],
+        [
+          52,
+          "BUILD_CONST_KEY_MAP",
+          1
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          {
+            "code": "set_gain_value",
+            "line": 75
+          }
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          "ReverbData.set_gain_value"
+        ],
+        [
+          58,
+          "MAKE_FUNCTION",
+          5
+        ],
+        [
+          60,
+          "STORE_NAME",
+          "set_gain_value"
+        ],
+        [
+          62,
+          "LOAD_NAME",
+          "bool"
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          [
+            "return"
+          ]
+        ],
+        [
+          66,
+          "BUILD_CONST_KEY_MAP",
+          1
+        ],
+        [
+          68,
+          "LOAD_CONST",
+          {
+            "code": "set_on_value",
+            "line": 82
+          }
+        ],
+        [
+          70,
+          "LOAD_CONST",
+          "ReverbData.set_on_value"
+        ],
+        [
+          72,
+          "MAKE_FUNCTION",
+          4
+        ],
+        [
+          74,
+          "STORE_NAME",
+          "set_on_value"
+        ],
+        [
+          76,
+          "LOAD_NAME",
+          "dict"
+        ],
+        [
+          78,
+          "LOAD_NAME",
+          "bool"
+        ],
+        [
+          80,
+          "LOAD_CONST",
+          [
+            "data",
+            "return"
+          ]
+        ],
+        [
+          82,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          {
+            "code": "set_config",
+            "line": 89
+          }
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          "ReverbData.set_config"
+        ],
+        [
+          88,
+          "MAKE_FUNCTION",
+          4
+        ],
+        [
+          90,
+          "STORE_NAME",
+          "set_config"
+        ],
+        [
+          92,
+          "LOAD_NAME",
+          "list"
+        ],
+        [
+          94,
+          "LOAD_NAME",
+          "list"
+        ],
+        [
+          96,
+          "LOAD_NAME",
+          "bool"
+        ],
+        [
+          98,
+          "LOAD_CONST",
+          [
+            "in_peaks",
+            "out_peaks",
+            "return"
+          ]
+        ],
+        [
+          100,
+          "BUILD_CONST_KEY_MAP",
+          3
+        ],
+        [
+          102,
+          "LOAD_CONST",
+          {
+            "code": "set_peakmeters",
+            "line": 98
+          }
+        ],
+        [
+          104,
+          "LOAD_CONST",
+          "ReverbData.set_peakmeters"
+        ],
+        [
+          106,
+          "MAKE_FUNCTION",
+          4
+        ],
+        [
+          108,
+          "STORE_NAME",
+          "set_peakmeters"
+        ],
+        [
+          110,
+          "LOAD_NAME",
+          "dict"
+        ],
+        [
+          112,
+          "LOAD_NAME",
+          "bool"
+        ],
+        [
+          114,
+          "LOAD_CONST",
+          [
+            "data",
+            "return"
+          ]
+        ],
+        [
+          116,
+          "BUILD_CONST_KEY_MAP",
+          2
+        ],
+        [
+          118,
+          "LOAD_CONST",
+          {
+            "code": "set_memento",
+            "line": 110
+          }
+        ],
+        [
+          120,
+          "LOAD_CONST",
+          "ReverbData.set_memento"
+        ],
+        [
+          122,
+          "MAKE_FUNCTION",
+          4
+        ],
+        [
+          124,
+          "STORE_NAME",
+          "set_memento"
+        ],
+        [
+          126,
+          "LOAD_NAME",
+          "dict"
+        ],
+        [
+          128,
+          "LOAD_CONST",
+          [
+            "return"
+          ]
+        ],
+        [
+          130,
+          "BUILD_CONST_KEY_MAP",
+          1
+        ],
+        [
+          132,
+          "LOAD_CONST",
+          {
+            "code": "get_memento",
+            "line": 117
+          }
+        ],
+        [
+          134,
+          "LOAD_CONST",
+          "ReverbData.get_memento"
+        ],
+        [
+          136,
+          "MAKE_FUNCTION",
+          4
+        ],
+        [
+          138,
+          "STORE_NAME",
+          "get_memento"
+        ],
+        [
+          140,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          142,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/data_model/reverb_model_controller.pyc",
+      "module_sha256": "1af62ca6bf0cb2a7be4cdea80bf5d60be47868dc7bce82d756751ce32d13925e",
+      "source_line": 45
+    },
+    {
+      "function": "ReverbData.set_gain_value",
+      "instruction_sha256": "682e0d74df85a92cbc4e2ebbe14cb76cdfd33eab24d95fbe9f0db8e303335eb4",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "widget_name"
+        ],
+        [
+          6,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          10,
+          "COMPARE_OP",
+          "!="
+        ],
+        [
+          12,
+          "POP_JUMP_IF_FALSE",
+          28
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "widget_name"
+        ],
+        [
+          22,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          26,
+          "RETURN_VALUE",
+          null
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          30,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/data_model/reverb_model_controller.pyc",
+      "module_sha256": "1af62ca6bf0cb2a7be4cdea80bf5d60be47868dc7bce82d756751ce32d13925e",
+      "source_line": 75
+    },
+    {
+      "function": "ReverbData.set_memento",
+      "instruction_sha256": "31244cfbb3b41e1bc9f628210f45f54a3345f1bd8d52291626f22c147919ba12",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          false
+        ],
+        [
+          2,
+          "STORE_FAST",
+          "changed"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          8,
+          "GET_ITER",
+          null
+        ],
+        [
+          10,
+          "FOR_ITER",
+          36
+        ],
+        [
+          12,
+          "STORE_FAST",
+          "key"
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "changed"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          18,
+          "LOAD_METHOD",
+          "set_gain_value"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "key"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "data"
+        ],
+        [
+          24,
+          "LOAD_FAST",
+          "key"
+        ],
+        [
+          26,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          28,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          30,
+          "INPLACE_OR",
+          null
+        ],
+        [
+          32,
+          "STORE_FAST",
+          "changed"
+        ],
+        [
+          34,
+          "JUMP_ABSOLUTE",
+          10
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "changed"
+        ],
+        [
+          38,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/data_model/reverb_model_controller.pyc",
+      "module_sha256": "1af62ca6bf0cb2a7be4cdea80bf5d60be47868dc7bce82d756751ce32d13925e",
+      "source_line": 110
+    },
+    {
+      "function": "GenericReverbModelController.set_device_data",
+      "instruction_sha256": "8967935dd6b2a6c0401cebea8ec42f1d4b6f9ff783a4c68aaa6410ffb0fd26bf",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "has_session_change"
+        ],
+        [
+          4,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          6,
+          "POP_TOP",
+          null
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          12,
+          "POP_JUMP_IF_FALSE",
+          118
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          16,
+          "LOAD_ATTR",
+          "_device"
+        ],
+        [
+          18,
+          "LOAD_METHOD",
+          "request"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          "set_reverb_config"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          26,
+          "LOAD_ATTR",
+          "mixer_id"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          34,
+          "LOAD_CONST",
+          "room_size"
+        ],
+        [
+          36,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          38,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          40,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          "color"
+        ],
+        [
+          46,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          50,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          52,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          "predelay"
+        ],
+        [
+          56,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          "early_ref_gain"
+        ],
+        [
+          66,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          "late_ref_delay"
+        ],
+        [
+          76,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          82,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          84,
+          "LOAD_CONST",
+          "richness"
+        ],
+        [
+          86,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          88,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          90,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          92,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          94,
+          "LOAD_CONST",
+          "reverb_time"
+        ],
+        [
+          96,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          98,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          100,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          102,
+          "LOAD_ATTR",
+          "gains"
+        ],
+        [
+          104,
+          "LOAD_CONST",
+          "reverb_level"
+        ],
+        [
+          106,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          108,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          110,
+          "LOAD_ATTR",
+          "data"
+        ],
+        [
+          112,
+          "LOAD_ATTR",
+          "reverb_on"
+        ],
+        [
+          114,
+          "CALL_METHOD",
+          11
+        ],
+        [
+          116,
+          "POP_TOP",
+          null
+        ],
+        [
+          118,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          120,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/data_model/reverb_model_controller.pyc",
+      "module_sha256": "1af62ca6bf0cb2a7be4cdea80bf5d60be47868dc7bce82d756751ce32d13925e",
+      "source_line": 272
+    },
+    {
+      "function": "GenericReverbModelController.convert_memento_versions",
+      "instruction_sha256": "8e2423d3560aba92bc000e0a53b014ddfb55c37a4e5c5ff9fa55de0f18437cbb",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "dict"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "memento"
+        ],
+        [
+          4,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          6,
+          "STORE_FAST",
+          "converted_memo"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "PERSISTENCE_VERSION"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          "VERSION"
+        ],
+        [
+          16,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          18,
+          "LOAD_CONST",
+          "dry/wet"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          22,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          24,
+          "POP_JUMP_IF_FALSE",
+          138
+        ],
+        [
+          26,
+          "LOAD_CONST",
+          [
+            "out_peak_left",
+            "out_peak_right",
+            "in_peak_left",
+            "in_peak_right",
+            "on"
+          ]
+        ],
+        [
+          28,
+          "GET_ITER",
+          null
+        ],
+        [
+          30,
+          "FOR_ITER",
+          54
+        ],
+        [
+          32,
+          "STORE_FAST",
+          "not_existing_widget_name"
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "not_existing_widget_name"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          38,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          40,
+          "POP_JUMP_IF_FALSE",
+          30
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          44,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "not_existing_widget_name"
+        ],
+        [
+          48,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          50,
+          "POP_TOP",
+          null
+        ],
+        [
+          52,
+          "JUMP_ABSOLUTE",
+          30
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          56,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          "early reflections"
+        ],
+        [
+          60,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          62,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          64,
+          "LOAD_CONST",
+          "early_ref_gain"
+        ],
+        [
+          66,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          70,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          72,
+          "LOAD_CONST",
+          "later reflections"
+        ],
+        [
+          74,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          76,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          78,
+          "LOAD_CONST",
+          "late_ref_delay"
+        ],
+        [
+          80,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          84,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          "reverb envelopement"
+        ],
+        [
+          88,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          90,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          92,
+          "LOAD_CONST",
+          "richness"
+        ],
+        [
+          94,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          96,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          98,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          100,
+          "LOAD_CONST",
+          "reverb time"
+        ],
+        [
+          102,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          106,
+          "LOAD_CONST",
+          "reverb_time"
+        ],
+        [
+          108,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          110,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          112,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          114,
+          "LOAD_CONST",
+          "room size"
+        ],
+        [
+          116,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          118,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          120,
+          "LOAD_CONST",
+          "room_size"
+        ],
+        [
+          122,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          124,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          126,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          128,
+          "LOAD_CONST",
+          "dry/wet"
+        ],
+        [
+          130,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          132,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          134,
+          "LOAD_CONST",
+          "reverb_level"
+        ],
+        [
+          136,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          138,
+          "LOAD_CONST",
+          "version"
+        ],
+        [
+          140,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          142,
+          "COMPARE_OP",
+          "in"
+        ],
+        [
+          144,
+          "POP_JUMP_IF_FALSE",
+          156
+        ],
+        [
+          146,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          148,
+          "LOAD_METHOD",
+          "pop"
+        ],
+        [
+          150,
+          "LOAD_CONST",
+          "version"
+        ],
+        [
+          152,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          154,
+          "POP_TOP",
+          null
+        ],
+        [
+          156,
+          "LOAD_GLOBAL",
+          "settings"
+        ],
+        [
+          158,
+          "LOAD_ATTR",
+          "REVERB_TYPE"
+        ],
+        [
+          160,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          162,
+          "LOAD_CONST",
+          "TYPE"
+        ],
+        [
+          164,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          166,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          168,
+          "LOAD_ATTR",
+          "PERSISTENCE_VERSION"
+        ],
+        [
+          170,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          172,
+          "LOAD_CONST",
+          "VERSION"
+        ],
+        [
+          174,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          176,
+          "LOAD_FAST",
+          "converted_memo"
+        ],
+        [
+          178,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/data_model/reverb_model_controller.pyc",
+      "module_sha256": "1af62ca6bf0cb2a7be4cdea80bf5d60be47868dc7bce82d756751ce32d13925e",
+      "source_line": 289
+    },
+    {
+      "function": "ReverbKnobsView.make_knobs",
+      "instruction_sha256": "11b2f1fd602e900d35c0d735d1ee9c3ee8a33ba4320b9e1b2180dcad45695a70",
+      "instructions": [
+        [
+          0,
+          "LOAD_CONST",
+          "color"
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          "predelay"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "early_ref_gain"
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          "late_ref_delay"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "richness"
+        ],
+        [
+          10,
+          "LOAD_CONST",
+          "reverb_time"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          "room_size"
+        ],
+        [
+          14,
+          "LOAD_CONST",
+          "reverb_level"
+        ],
+        [
+          16,
+          "BUILD_LIST",
+          8
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "list_of_names"
+        ],
+        [
+          20,
+          "LOAD_FAST",
+          "list_of_names"
+        ],
+        [
+          22,
+          "GET_ITER",
+          null
+        ],
+        [
+          24,
+          "FOR_ITER",
+          110
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "name"
+        ],
+        [
+          28,
+          "LOAD_GLOBAL",
+          "apotmeters"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "AVerbKnobLabeled"
+        ],
+        [
+          32,
+          "LOAD_FAST",
+          "name"
+        ],
+        [
+          34,
+          "LOAD_METHOD",
+          "replace"
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          "_"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          " "
+        ],
+        [
+          40,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          42,
+          "LOAD_METHOD",
+          "upper"
+        ],
+        [
+          44,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          46,
+          "LOAD_GLOBAL",
+          "ReverbData"
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "VALUES"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          "gains"
+        ],
+        [
+          52,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "name"
+        ],
+        [
+          56,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "name"
+        ],
+        [
+          60,
+          "LOAD_CONST",
+          "reverb_level"
+        ],
+        [
+          62,
+          "COMPARE_OP",
+          "!="
+        ],
+        [
+          64,
+          "POP_JUMP_IF_FALSE",
+          70
+        ],
+        [
+          66,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          68,
+          "JUMP_FORWARD",
+          74
+        ],
+        [
+          70,
+          "LOAD_GLOBAL",
+          "displays"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "KnobReverbGainDisplay"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          [
+            "label",
+            "ranges",
+            "display"
+          ]
+        ],
+        [
+          76,
+          "CALL_FUNCTION_KW",
+          3
+        ],
+        [
+          78,
+          "STORE_FAST",
+          "knob"
+        ],
+        [
+          80,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          82,
+          "LOAD_ATTR",
+          "knobs"
+        ],
+        [
+          84,
+          "LOAD_METHOD",
+          "append"
+        ],
+        [
+          86,
+          "LOAD_FAST",
+          "knob"
+        ],
+        [
+          88,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          90,
+          "POP_TOP",
+          null
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "knob"
+        ],
+        [
+          94,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          96,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          98,
+          "LOAD_ATTR",
+          "control_widgets"
+        ],
+        [
+          100,
+          "LOAD_CONST",
+          "gains"
+        ],
+        [
+          102,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          104,
+          "LOAD_FAST",
+          "name"
+        ],
+        [
+          106,
+          "STORE_SUBSCR",
+          null
+        ],
+        [
+          108,
+          "JUMP_ABSOLUTE",
+          24
+        ],
+        [
+          110,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          112,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "module_sha256": "836918e619c06ce01fc47c483657fb9fa1769cc26ca24b8e0b9947912c7c7d4b",
+      "source_line": 240
+    },
+    {
+      "function": "ReverbSendPanView.bind_to_device",
+      "instruction_sha256": "6678d72ab09e9f32ca04d952606a7d63ca6eb50b58ec8f3c8f25bc86498073a2",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          4,
+          "LOAD_ATTR",
+          "strips"
+        ],
+        [
+          6,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          8,
+          "GET_ITER",
+          null
+        ],
+        [
+          10,
+          "FOR_ITER",
+          92
+        ],
+        [
+          12,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          14,
+          "STORE_FAST",
+          "num"
+        ],
+        [
+          16,
+          "STORE_FAST",
+          "strip"
+        ],
+        [
+          18,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "send"
+        ],
+        [
+          22,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          24,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "pan"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          32,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          34,
+          "BUILD_TUPLE",
+          2
+        ],
+        [
+          36,
+          "GET_ITER",
+          null
+        ],
+        [
+          38,
+          "FOR_ITER",
+          90
+        ],
+        [
+          40,
+          "STORE_FAST",
+          "knob"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "knob"
+        ],
+        [
+          48,
+          "LOAD_CONST",
+          "set_reverb_send"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          52,
+          "LOAD_FAST",
+          "num"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          56,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "send"
+        ],
+        [
+          62,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          64,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          66,
+          "LOAD_FAST",
+          "strip"
+        ],
+        [
+          68,
+          "LOAD_ATTR",
+          "pan"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "knob"
+        ],
+        [
+          72,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          76,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          78,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          80,
+          "LOAD_ATTR",
+          "get_sender"
+        ],
+        [
+          82,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          84,
+          "CALL_FUNCTION_KW",
+          9
+        ],
+        [
+          86,
+          "POP_TOP",
+          null
+        ],
+        [
+          88,
+          "JUMP_ABSOLUTE",
+          38
+        ],
+        [
+          90,
+          "JUMP_ABSOLUTE",
+          10
+        ],
+        [
+          92,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          94,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "module_sha256": "836918e619c06ce01fc47c483657fb9fa1769cc26ca24b8e0b9947912c7c7d4b",
+      "source_line": 171
+    },
+    {
+      "function": "ReverbReturnsDisplay.bind_to_device",
+      "instruction_sha256": "393b6ad951ca532ba0a32bb02697bde936e52bfb0c6a4bf369a2b57a644baf85",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "enumerate"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "zip"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "sliders"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "mutes"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          14,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          16,
+          "GET_ITER",
+          null
+        ],
+        [
+          18,
+          "FOR_ITER",
+          112
+        ],
+        [
+          20,
+          "UNPACK_SEQUENCE",
+          2
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "num"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "dual"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          28,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          34,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          36,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "set_reverb_return"
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "num"
+        ],
+        [
+          42,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          46,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          48,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          50,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          54,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          56,
+          "LOAD_ATTR",
+          "get_value_as_int"
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          60,
+          "LOAD_ATTR",
+          "get_sender"
+        ],
+        [
+          62,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          64,
+          "CALL_FUNCTION_KW",
+          6
+        ],
+        [
+          66,
+          "POP_TOP",
+          null
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "binder"
+        ],
+        [
+          70,
+          "LOAD_ATTR",
+          "bind"
+        ],
+        [
+          72,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          74,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          76,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          78,
+          "LOAD_ATTR",
+          "value_changed"
+        ],
+        [
+          80,
+          "LOAD_CONST",
+          "set_reverb_return"
+        ],
+        [
+          82,
+          "LOAD_FAST",
+          "num"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          86,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          88,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          90,
+          "LOAD_ATTR",
+          "get_value"
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "dual"
+        ],
+        [
+          94,
+          "LOAD_CONST",
+          1
+        ],
+        [
+          96,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          98,
+          "LOAD_ATTR",
+          "get_value_as_int"
+        ],
+        [
+          100,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          102,
+          "LOAD_ATTR",
+          "get_sender"
+        ],
+        [
+          104,
+          "LOAD_CONST",
+          [
+            "sender"
+          ]
+        ],
+        [
+          106,
+          "CALL_FUNCTION_KW",
+          6
+        ],
+        [
+          108,
+          "POP_TOP",
+          null
+        ],
+        [
+          110,
+          "JUMP_ABSOLUTE",
+          18
+        ],
+        [
+          112,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          114,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "module_sha256": "836918e619c06ce01fc47c483657fb9fa1769cc26ca24b8e0b9947912c7c7d4b",
+      "source_line": 347
+    },
+    {
+      "function": "ReverbReturnsDisplay.set_returns",
+      "instruction_sha256": "c06b46979d583e9d0ee620fa3897c5db1e3c0bc2770f9ad0de4b669b6e6bd257",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "zip"
+        ],
+        [
+          2,
+          "LOAD_FAST",
+          "response"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "LOAD_ATTR",
+          "sliders"
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_ATTR",
+          "mutes"
+        ],
+        [
+          12,
+          "CALL_FUNCTION",
+          3
+        ],
+        [
+          14,
+          "GET_ITER",
+          null
+        ],
+        [
+          16,
+          "FOR_ITER",
+          56
+        ],
+        [
+          18,
+          "UNPACK_SEQUENCE",
+          3
+        ],
+        [
+          20,
+          "STORE_FAST",
+          "resp"
+        ],
+        [
+          22,
+          "STORE_FAST",
+          "slider"
+        ],
+        [
+          24,
+          "STORE_FAST",
+          "mute"
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "slider"
+        ],
+        [
+          28,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "resp"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "level"
+        ],
+        [
+          34,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          36,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          38,
+          "POP_TOP",
+          null
+        ],
+        [
+          40,
+          "LOAD_FAST",
+          "mute"
+        ],
+        [
+          42,
+          "LOAD_METHOD",
+          "set_value"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "resp"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          "mute"
+        ],
+        [
+          48,
+          "BINARY_SUBSCR",
+          null
+        ],
+        [
+          50,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          52,
+          "POP_TOP",
+          null
+        ],
+        [
+          54,
+          "JUMP_ABSOLUTE",
+          16
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          58,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "module_sha256": "836918e619c06ce01fc47c483657fb9fa1769cc26ca24b8e0b9947912c7c7d4b",
+      "source_line": 336
+    },
+    {
+      "function": "ReturnStrip.__init__",
+      "instruction_sha256": "a1f7c679c5e4c3c0027e88509e42f60b622bdd1a70e81f6466b28a9cf8ee1da0",
+      "instructions": [
+        [
+          0,
+          "LOAD_GLOBAL",
+          "super"
+        ],
+        [
+          2,
+          "LOAD_GLOBAL",
+          "ReturnStrip"
+        ],
+        [
+          4,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          6,
+          "CALL_FUNCTION",
+          2
+        ],
+        [
+          8,
+          "LOAD_ATTR",
+          "__init__"
+        ],
+        [
+          10,
+          "LOAD_FAST",
+          "args"
+        ],
+        [
+          12,
+          "LOAD_FAST",
+          "kwargs"
+        ],
+        [
+          14,
+          "CALL_FUNCTION_EX",
+          1
+        ],
+        [
+          16,
+          "POP_TOP",
+          null
+        ],
+        [
+          18,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          20,
+          "LOAD_METHOD",
+          "QVBoxLayout"
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          24,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "vbox"
+        ],
+        [
+          28,
+          "LOAD_FAST",
+          "vbox"
+        ],
+        [
+          30,
+          "LOAD_ATTR",
+          "addWidget"
+        ],
+        [
+          32,
+          "LOAD_GLOBAL",
+          "labels"
+        ],
+        [
+          34,
+          "LOAD_METHOD",
+          "ALabel"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "label"
+        ],
+        [
+          38,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          40,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          42,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          44,
+          "LOAD_ATTR",
+          "AlignHCenter"
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          [
+            "alignment"
+          ]
+        ],
+        [
+          48,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          50,
+          "POP_TOP",
+          null
+        ],
+        [
+          52,
+          "LOAD_GLOBAL",
+          "_ReverbReturnMuteButton"
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          "MUTE"
+        ],
+        [
+          56,
+          "CALL_FUNCTION",
+          1
+        ],
+        [
+          58,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          60,
+          "STORE_ATTR",
+          "mute"
+        ],
+        [
+          62,
+          "LOAD_GLOBAL",
+          "apotmeters"
+        ],
+        [
+          64,
+          "LOAD_METHOD",
+          "ReverbSlider"
+        ],
+        [
+          66,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          68,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          70,
+          "STORE_ATTR",
+          "slider"
+        ],
+        [
+          72,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          74,
+          "LOAD_METHOD",
+          "QHBoxLayout"
+        ],
+        [
+          76,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          78,
+          "STORE_FAST",
+          "hbox1"
+        ],
+        [
+          80,
+          "LOAD_FAST",
+          "hbox1"
+        ],
+        [
+          82,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          84,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          86,
+          "LOAD_ATTR",
+          "mute"
+        ],
+        [
+          88,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          90,
+          "POP_TOP",
+          null
+        ],
+        [
+          92,
+          "LOAD_FAST",
+          "hbox1"
+        ],
+        [
+          94,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          96,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          98,
+          "LOAD_ATTR",
+          "slider"
+        ],
+        [
+          100,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          102,
+          "POP_TOP",
+          null
+        ],
+        [
+          104,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          106,
+          "LOAD_METHOD",
+          "QHBoxLayout"
+        ],
+        [
+          108,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          110,
+          "STORE_FAST",
+          "hbox2"
+        ],
+        [
+          112,
+          "LOAD_FAST",
+          "hbox2"
+        ],
+        [
+          114,
+          "LOAD_ATTR",
+          "addWidget"
+        ],
+        [
+          116,
+          "LOAD_GLOBAL",
+          "labels"
+        ],
+        [
+          118,
+          "LOAD_METHOD",
+          "ALabel"
+        ],
+        [
+          120,
+          "LOAD_CONST",
+          "L"
+        ],
+        [
+          122,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          124,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          126,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          128,
+          "LOAD_ATTR",
+          "AlignRight"
+        ],
+        [
+          130,
+          "LOAD_CONST",
+          [
+            "alignment"
+          ]
+        ],
+        [
+          132,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          134,
+          "POP_TOP",
+          null
+        ],
+        [
+          136,
+          "LOAD_GLOBAL",
+          "ReturnPeakmeter"
+        ],
+        [
+          138,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          140,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          142,
+          "STORE_ATTR",
+          "peak_l"
+        ],
+        [
+          144,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          146,
+          "LOAD_ATTR",
+          "peak_l"
+        ],
+        [
+          148,
+          "LOAD_METHOD",
+          "setSizePolicy"
+        ],
+        [
+          150,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          152,
+          "LOAD_ATTR",
+          "QSizePolicy"
+        ],
+        [
+          154,
+          "LOAD_ATTR",
+          "Expanding"
+        ],
+        [
+          156,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          158,
+          "LOAD_ATTR",
+          "QSizePolicy"
+        ],
+        [
+          160,
+          "LOAD_ATTR",
+          "Fixed"
+        ],
+        [
+          162,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          164,
+          "POP_TOP",
+          null
+        ],
+        [
+          166,
+          "LOAD_FAST",
+          "hbox2"
+        ],
+        [
+          168,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          170,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          172,
+          "LOAD_ATTR",
+          "peak_l"
+        ],
+        [
+          174,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          176,
+          "POP_TOP",
+          null
+        ],
+        [
+          178,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          180,
+          "LOAD_METHOD",
+          "QHBoxLayout"
+        ],
+        [
+          182,
+          "CALL_METHOD",
+          0
+        ],
+        [
+          184,
+          "STORE_FAST",
+          "hbox3"
+        ],
+        [
+          186,
+          "LOAD_FAST",
+          "hbox3"
+        ],
+        [
+          188,
+          "LOAD_ATTR",
+          "addWidget"
+        ],
+        [
+          190,
+          "LOAD_GLOBAL",
+          "labels"
+        ],
+        [
+          192,
+          "LOAD_METHOD",
+          "ALabel"
+        ],
+        [
+          194,
+          "LOAD_CONST",
+          "R"
+        ],
+        [
+          196,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          198,
+          "LOAD_GLOBAL",
+          "QtCore"
+        ],
+        [
+          200,
+          "LOAD_ATTR",
+          "Qt"
+        ],
+        [
+          202,
+          "LOAD_ATTR",
+          "AlignRight"
+        ],
+        [
+          204,
+          "LOAD_CONST",
+          [
+            "alignment"
+          ]
+        ],
+        [
+          206,
+          "CALL_FUNCTION_KW",
+          2
+        ],
+        [
+          208,
+          "POP_TOP",
+          null
+        ],
+        [
+          210,
+          "LOAD_GLOBAL",
+          "ReturnPeakmeter"
+        ],
+        [
+          212,
+          "CALL_FUNCTION",
+          0
+        ],
+        [
+          214,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          216,
+          "STORE_ATTR",
+          "peak_r"
+        ],
+        [
+          218,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          220,
+          "LOAD_ATTR",
+          "peak_r"
+        ],
+        [
+          222,
+          "LOAD_METHOD",
+          "setSizePolicy"
+        ],
+        [
+          224,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          226,
+          "LOAD_ATTR",
+          "QSizePolicy"
+        ],
+        [
+          228,
+          "LOAD_ATTR",
+          "Expanding"
+        ],
+        [
+          230,
+          "LOAD_GLOBAL",
+          "QtWidgets"
+        ],
+        [
+          232,
+          "LOAD_ATTR",
+          "QSizePolicy"
+        ],
+        [
+          234,
+          "LOAD_ATTR",
+          "Fixed"
+        ],
+        [
+          236,
+          "CALL_METHOD",
+          2
+        ],
+        [
+          238,
+          "POP_TOP",
+          null
+        ],
+        [
+          240,
+          "LOAD_FAST",
+          "hbox3"
+        ],
+        [
+          242,
+          "LOAD_METHOD",
+          "addWidget"
+        ],
+        [
+          244,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          246,
+          "LOAD_ATTR",
+          "peak_r"
+        ],
+        [
+          248,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          250,
+          "POP_TOP",
+          null
+        ],
+        [
+          252,
+          "LOAD_FAST",
+          "vbox"
+        ],
+        [
+          254,
+          "LOAD_METHOD",
+          "addLayout"
+        ],
+        [
+          256,
+          "LOAD_FAST",
+          "hbox1"
+        ],
+        [
+          258,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          260,
+          "POP_TOP",
+          null
+        ],
+        [
+          262,
+          "LOAD_FAST",
+          "vbox"
+        ],
+        [
+          264,
+          "LOAD_METHOD",
+          "addLayout"
+        ],
+        [
+          266,
+          "LOAD_FAST",
+          "hbox2"
+        ],
+        [
+          268,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          270,
+          "POP_TOP",
+          null
+        ],
+        [
+          272,
+          "LOAD_FAST",
+          "vbox"
+        ],
+        [
+          274,
+          "LOAD_METHOD",
+          "addLayout"
+        ],
+        [
+          276,
+          "LOAD_FAST",
+          "hbox3"
+        ],
+        [
+          278,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          280,
+          "POP_TOP",
+          null
+        ],
+        [
+          282,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          284,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/multi_view.pyc",
+      "module_sha256": "836918e619c06ce01fc47c483657fb9fa1769cc26ca24b8e0b9947912c7c7d4b",
+      "source_line": 374
+    },
+    {
+      "function": "ReverbSlider",
+      "instruction_sha256": "3c5e0edb271b62095ceb67bcab3548be6219072e15428a62c1a22f7bc88f0783",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "ReverbSlider"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          90
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          16,
+          "LOAD_NAME",
+          "base"
+        ],
+        [
+          18,
+          "LOAD_ATTR",
+          "ValueManipulatorMixin"
+        ],
+        [
+          20,
+          "LOAD_ATTR",
+          "RIGHT_TO_LEFT"
+        ],
+        [
+          22,
+          "STORE_NAME",
+          "mouse_increment_direction"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          true
+        ],
+        [
+          26,
+          "STORE_NAME",
+          "invert_wheel"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          30,
+          "STORE_NAME",
+          "_step_distance_divider"
+        ],
+        [
+          32,
+          "LOAD_CLOSURE",
+          "__class__"
+        ],
+        [
+          34,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          {
+            "code": "__init__",
+            "line": 229
+          }
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "ReverbSlider.__init__"
+        ],
+        [
+          40,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          42,
+          "STORE_NAME",
+          "__init__"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          {
+            "code": "sizeHint",
+            "line": 234
+          }
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          "ReverbSlider.sizeHint"
+        ],
+        [
+          48,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          50,
+          "STORE_NAME",
+          "sizeHint"
+        ],
+        [
+          52,
+          "LOAD_CLOSURE",
+          "__class__"
+        ],
+        [
+          54,
+          "BUILD_TUPLE",
+          1
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          {
+            "code": "resizeEvent",
+            "line": 237
+          }
+        ],
+        [
+          58,
+          "LOAD_CONST",
+          "ReverbSlider.resizeEvent"
+        ],
+        [
+          60,
+          "MAKE_FUNCTION",
+          8
+        ],
+        [
+          62,
+          "STORE_NAME",
+          "resizeEvent"
+        ],
+        [
+          64,
+          "LOAD_CLOSURE",
+          "__class__"
+        ],
+        [
+          66,
+          "DUP_TOP",
+          null
+        ],
+        [
+          68,
+          "STORE_NAME",
+          "__classcell__"
+        ],
+        [
+          70,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/widgets/apotmeters.pyc",
+      "module_sha256": "bfba6b176f3e87e2b6e08be08825b97151920566015668691075285c6b704d5b",
+      "source_line": 221
+    },
+    {
+      "function": "_AVerbKnobBase",
+      "instruction_sha256": "703658aa43a91ba9ff20f19ffc1cb591ec805ac4fda112f21073c4bb3fbb4831",
+      "instructions": [
+        [
+          0,
+          "LOAD_NAME",
+          "__name__"
+        ],
+        [
+          2,
+          "STORE_NAME",
+          "__module__"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "_AVerbKnobBase"
+        ],
+        [
+          6,
+          "STORE_NAME",
+          "__qualname__"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          "\n    _AVerbKnob inherits SpriteKnob class (spritesheet knob), however in some cases we want 'MixerPanKnob'\n    to be an ArcPotentiometer instead (rotating image). Since this class is burried too deep to be properly\n    overriden, we have to do this hack where we define inheritance at runtime.\n\n    Since the 2 possible classes would share a lot of common logic, we define this Base class.s\n    "
+        ],
+        [
+          10,
+          "STORE_NAME",
+          "__doc__"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          2
+        ],
+        [
+          14,
+          "STORE_NAME",
+          "min_value"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          62
+        ],
+        [
+          18,
+          "STORE_NAME",
+          "max_value"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          32
+        ],
+        [
+          22,
+          "STORE_NAME",
+          "initial_value"
+        ],
+        [
+          24,
+          "LOAD_CONST",
+          63
+        ],
+        [
+          26,
+          "STORE_NAME",
+          "start_frame"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          [
+            36,
+            36
+          ]
+        ],
+        [
+          30,
+          "STORE_NAME",
+          "SIZE"
+        ],
+        [
+          32,
+          "LOAD_CONST",
+          "MixerPanKnob"
+        ],
+        [
+          34,
+          "STORE_NAME",
+          "_theme"
+        ],
+        [
+          36,
+          "LOAD_CONST",
+          {
+            "code": "compute_motion_range",
+            "line": 39
+          }
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "_AVerbKnobBase.compute_motion_range"
+        ],
+        [
+          40,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          42,
+          "STORE_NAME",
+          "compute_motion_range"
+        ],
+        [
+          44,
+          "LOAD_CONST",
+          {
+            "code": "step",
+            "line": 42
+          }
+        ],
+        [
+          46,
+          "LOAD_CONST",
+          "_AVerbKnobBase.step"
+        ],
+        [
+          48,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          50,
+          "STORE_NAME",
+          "step"
+        ],
+        [
+          52,
+          "LOAD_CONST",
+          {
+            "code": "sizeHint",
+            "line": 47
+          }
+        ],
+        [
+          54,
+          "LOAD_CONST",
+          "_AVerbKnobBase.sizeHint"
+        ],
+        [
+          56,
+          "MAKE_FUNCTION",
+          0
+        ],
+        [
+          58,
+          "STORE_NAME",
+          "sizeHint"
+        ],
+        [
+          60,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          62,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/widgets/apotmeters.pyc",
+      "module_sha256": "bfba6b176f3e87e2b6e08be08825b97151920566015668691075285c6b704d5b",
+      "source_line": 22
+    },
+    {
+      "function": "_ASendDisplay._update_value",
+      "instruction_sha256": "af2ceeb14e861ae2ece50e2675ca8dc7902107dba42e62a3f57d5dedba9a7874",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          0
+        ],
+        [
+          4,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          6,
+          "POP_JUMP_IF_FALSE",
+          26
+        ],
+        [
+          8,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          10,
+          "LOAD_METHOD",
+          "setText"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          "{}"
+        ],
+        [
+          14,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          16,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          18,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          20,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          22,
+          "POP_TOP",
+          null
+        ],
+        [
+          24,
+          "JUMP_FORWARD",
+          62
+        ],
+        [
+          26,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          96
+        ],
+        [
+          30,
+          "COMPARE_OP",
+          "=="
+        ],
+        [
+          32,
+          "POP_JUMP_IF_FALSE",
+          46
+        ],
+        [
+          34,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          36,
+          "LOAD_METHOD",
+          "setText"
+        ],
+        [
+          38,
+          "LOAD_CONST",
+          "-inf"
+        ],
+        [
+          40,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          42,
+          "POP_TOP",
+          null
+        ],
+        [
+          44,
+          "JUMP_FORWARD",
+          62
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          48,
+          "LOAD_METHOD",
+          "setText"
+        ],
+        [
+          50,
+          "LOAD_CONST",
+          "-{}"
+        ],
+        [
+          52,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          54,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          56,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          58,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          60,
+          "POP_TOP",
+          null
+        ],
+        [
+          62,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          64,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/widgets/displays.pyc",
+      "module_sha256": "93f9d4720ec3eea22e84df14e46ed1f7dc0db6a4c10a9509b94ee4124c804827",
+      "source_line": 45
+    },
+    {
+      "function": "KnobReverbGainDisplay._update_value",
+      "instruction_sha256": "87b517959a77e65c1d148d5ef7f4bd902789f2face4d6c1032c07df77653377d",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          2,
+          "LOAD_METHOD",
+          "setText"
+        ],
+        [
+          4,
+          "LOAD_CONST",
+          "{:+.0f}"
+        ],
+        [
+          6,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          8,
+          "LOAD_CONST",
+          20
+        ],
+        [
+          10,
+          "LOAD_GLOBAL",
+          "math"
+        ],
+        [
+          12,
+          "LOAD_METHOD",
+          "log10"
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          16,
+          "LOAD_CONST",
+          25.0
+        ],
+        [
+          18,
+          "BINARY_TRUE_DIVIDE",
+          null
+        ],
+        [
+          20,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          22,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          24,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          26,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          28,
+          "POP_TOP",
+          null
+        ],
+        [
+          30,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          32,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/widgets/displays.pyc",
+      "module_sha256": "93f9d4720ec3eea22e84df14e46ed1f7dc0db6a4c10a9509b94ee4124c804827",
+      "source_line": 66
+    },
+    {
+      "function": "VerbRoomSizeDisplay._update_value",
+      "instruction_sha256": "62ffeff32cd37a85703c4c1481454a799c4fc108c8ff94532aecbfd0e66f9ad9",
+      "instructions": [
+        [
+          0,
+          "LOAD_FAST",
+          "value"
+        ],
+        [
+          2,
+          "LOAD_CONST",
+          10
+        ],
+        [
+          4,
+          "BINARY_ADD",
+          null
+        ],
+        [
+          6,
+          "LOAD_CONST",
+          100
+        ],
+        [
+          8,
+          "BINARY_TRUE_DIVIDE",
+          null
+        ],
+        [
+          10,
+          "STORE_FAST",
+          "room_size"
+        ],
+        [
+          12,
+          "LOAD_CONST",
+          42
+        ],
+        [
+          14,
+          "LOAD_FAST",
+          "room_size"
+        ],
+        [
+          16,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          18,
+          "STORE_FAST",
+          "a"
+        ],
+        [
+          20,
+          "LOAD_CONST",
+          23
+        ],
+        [
+          22,
+          "LOAD_FAST",
+          "room_size"
+        ],
+        [
+          24,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          26,
+          "STORE_FAST",
+          "b"
+        ],
+        [
+          28,
+          "LOAD_CONST",
+          16.3
+        ],
+        [
+          30,
+          "LOAD_FAST",
+          "room_size"
+        ],
+        [
+          32,
+          "BINARY_MULTIPLY",
+          null
+        ],
+        [
+          34,
+          "STORE_FAST",
+          "c"
+        ],
+        [
+          36,
+          "LOAD_FAST",
+          "self"
+        ],
+        [
+          38,
+          "LOAD_METHOD",
+          "setText"
+        ],
+        [
+          40,
+          "LOAD_CONST",
+          "{:.0f}/{:.0f}/{:.0f}"
+        ],
+        [
+          42,
+          "LOAD_METHOD",
+          "format"
+        ],
+        [
+          44,
+          "LOAD_FAST",
+          "a"
+        ],
+        [
+          46,
+          "LOAD_FAST",
+          "b"
+        ],
+        [
+          48,
+          "LOAD_FAST",
+          "c"
+        ],
+        [
+          50,
+          "CALL_METHOD",
+          3
+        ],
+        [
+          52,
+          "CALL_METHOD",
+          1
+        ],
+        [
+          54,
+          "POP_TOP",
+          null
+        ],
+        [
+          56,
+          "LOAD_CONST",
+          null
+        ],
+        [
+          58,
+          "RETURN_VALUE",
+          null
+        ]
+      ],
+      "module": "antelope/components/reverb/view/widgets/displays.pyc",
+      "module_sha256": "93f9d4720ec3eea22e84df14e46ed1f7dc0db6a4c10a9509b94ee4124c804827",
+      "source_line": 35
+    }
+  ],
+  "source_sha256": {
+    "devices/discrete4/captures/stereo-workflows-completion-20261024T031547Z/hardware/verification.json": "357535769d7ee68d4d29bbe6c375edd037882027e592186a2765317a6456424a",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Acoustic Guitar Thickener.auraverb": "f9be07ccff7296751edf90e81c5edf6c011d891c355f99130fea9d66ed319b9e",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV DeTune Snare Thickener.auraverb": "46ce89643bf1c3d0364131c77abf2dbd0bc3fd1973bb323976423797e4dcb381",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV EDM Break, High End.auraverb": "06f85d083bdc5476bbdb8c7e2c6fb2df48e100894a9df50813a0788c7927a3e7",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV EDM Drum Hit into Break.auraverb": "451f93f6ed8cb0e28fead5879dd51478160a230d7215c99d91a9040525872d2a",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV EDM Synth Thickener.auraverb": "e48a27bbeac0bbd9a9e5c13e4a5d79609c3922907de73bc501d06d9646469e96",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV EDM into Break, Full Sound.auraverb": "50159d4a48cdcc72cb0269677e806c6893289256693685c45914736af4a9c324",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV El Guitar Chord Thickener.auraverb": "cacfa4874eb22883d94f642832f9d47e98eb284f4b9b8dc59911d930c8f05634",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV El Guitar Med Reverb.auraverb": "ac67b091b41a7666e17d88a8066d3e8abe2ed5ea352709b331572ba36a061082",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV FX Double Em Up into Reverb.auraverb": "7e7f739eb6a0556112b5b3de681c2a63f6ce5fa373b53e259eb065f3fd545a7c",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV FX Percussion Wash 1.auraverb": "3643d07290463a510f7dd1b9c1d893b1fec3fc582ae419be93b6c21ec0c3cf53",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV FX Percussion Wash 2.auraverb": "813d7050a4ca592719ef1a77a60ca162e27a963d022aa98d9eba0916a17a6426",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Film Score 2.auraverb": "997252380605bed5182b84187a82323a53f4907ed2dc31dc9380732873617758",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Hits and Claps Reverb.auraverb": "33ab5502421627d96fee2e9cfab982c783b4a5e3e9c98e16b7bd88ecd4d6989a",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Percussion Med Reverb.auraverb": "199c18bcedd943d2c51cf560f1b9b398f41180a5630757cd736b4f282d99c536",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Percussion Reverb Medium.auraverb": "26ec3f9ef1eefaa85f1ea848d8413f9f9fc64c7c0af3fbc1a117a77910aa1261",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Piano Delicate Film Score.auraverb": "60f409d68416ab41c0d9038380838f484d65358b3afd1bf01adebf9f11cd1814",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Piano Reverb Medium.auraverb": "cb82607ce8649754bd65e6944d85e381edec998f44cbea49fa5b9767d8285223",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Room 1.auraverb": "de65365492df5af2a4baea43f191f4aa7bee2459cab8cabdf92f27b441c86dd2",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Room 2.auraverb": "32bf8b5eb95e56e995e74ebcf35543343987fa24849dfb816ecd5142290ce9ee",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Snare Long Reverb.auraverb": "1f1a4fd37be2e0bf79c6e7f824218b3acfa180595adf0a95739ecdf6973420c8",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Snare Medium Reverb.auraverb": "a9e59ccd9c26022d4ec141d945604c4d0195a8abbbdf0017690d2b78df7136a2",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Vocal Reverb Medium.auraverb": "63b301b2caaeef5d4b3a62a4a05cb4e31e42f3be89432c1af0b0837219070898",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV Widen That Bass.auraverb": "e87bf07f0cc78fcb58ecc8827810fb9ee21ff89f0de07d1f3b1ed08a6b7e98f3",
+    "phase1-decomp/discrete4/resources/reverb_presets/BV's Universe.auraverb": "f28cb68a3f1345df6ef1994b2df4a8bf429a9eee61f5dbb7317b5e586d9f72ea"
+  },
+  "version": 1,
+  "vm_calls": 4612,
+  "wire_vectors": [
+    {
+      "logical_hex": "70000000160000000000000000000000e90400010002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 1,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040001603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 1,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400020002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 2,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040002603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 2,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400030002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 3,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040003603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 3,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400040002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 4,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040004603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 4,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400050002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 5,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040005603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 5,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400060002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 6,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040006603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 6,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400070002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 7,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040007603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 7,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400080002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 8,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040008603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 8,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400090002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 9,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040009603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 9,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000a0002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 10,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000a603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 10,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000b0002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 11,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000b603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 11,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000c0002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 12,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000c603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 12,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000d0002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 13,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000d603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 13,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000e0002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 14,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000e603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 14,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000f0002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 15,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e904000f603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 15,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e90400100002",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 16,
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 2,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000160000000000000000000000e9040010603e",
+      "request": "set_reverb_send",
+      "values": {
+        "channel": 16,
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0,
+        "pan": 62,
+        "solo": 0
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680000",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680080",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 0,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "7000000013000000000000000000000068005a",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 0,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006800da",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 0,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680060",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006800e0",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 0,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680100",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 1,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680180",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 1,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "7000000013000000000000000000000068015a",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 1,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006801da",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 1,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680160",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 1,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006801e0",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 1,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680200",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 2,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680280",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 2,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "7000000013000000000000000000000068025a",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 2,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006802da",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 2,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680260",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 2,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006802e0",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 2,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680300",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 3,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680380",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 0,
+        "mixer_id": 3,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "7000000013000000000000000000000068035a",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 3,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006803da",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 90,
+        "mixer_id": 3,
+        "mute": 1
+      }
+    },
+    {
+      "logical_hex": "70000000130000000000000000000000680360",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 3,
+        "mute": 0
+      }
+    },
+    {
+      "logical_hex": "700000001300000000000000000000006803e0",
+      "request": "set_reverb_return",
+      "values": {
+        "level": 96,
+        "mixer_id": 3,
+        "mute": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+AntelopeControl for macOS
+=========================
+
+AntelopeControl is an independent control panel for the Antelope Audio
+Discrete 4 over USB. It is not made, endorsed or supported by Antelope Audio.
+
+Needs: an Apple silicon Mac with macOS 14 or newer, and the Discrete 4
+connected by USB (a Thunderbolt-only connection is not enough).
+
+
+Install, the guided way
+-----------------------
+
+Double-click "Install AntelopeControl". It opens a Terminal window and:
+
+  1. checks that this Mac can run the app,
+  2. copies the app into your Applications folder (no administrator
+     password; it uses the Applications folder in your home folder if the
+     main one is not writable),
+  3. checks that the copy is complete and undamaged,
+  4. looks for the Discrete 4 on USB and tells you if it cannot see it,
+  5. tells you if the stock Antelope control software is running, because
+     only one program can talk to the interface at a time,
+  6. optionally downloads cabinet models directly from Antelope (327 MiB).
+     Only 4 MiB of verified model data is retained; no account or device
+     identifier is sent and no factory software runs. You can skip this step
+     and download or import the data later in Settings > Cabinet models.
+
+If macOS refuses to run the installer because it comes from an unidentified
+developer, open Terminal (Applications > Utilities) and run:
+
+    bash "/Volumes/AntelopeControl/Install AntelopeControl.command"
+
+The commands in this file only work while this disk image is open. If it
+opened under another name (for example "AntelopeControl 1"), use that name
+in the path, or type "bash " and drag the installer icon into the Terminal
+window instead of typing the path.
+
+There is nothing else to install: no driver, no system extension, no
+background service that stays behind.
+
+
+Install by hand
+---------------
+
+Drag AntelopeControl onto the Applications shortcut in this window.
+
+
+First launch
+------------
+
+The app is not signed with an Apple Developer ID and is not notarized, so
+macOS blocks it the first time. Try to open it once, then go to
+System Settings > Privacy & Security and choose "Open Anyway" next to the
+message about AntelopeControl. The installer explains the alternative.
+
+Quit the stock Antelope control panel before opening AntelopeControl.
+
+
+Only check for the interface
+----------------------------
+
+    bash "/Volumes/AntelopeControl/Install AntelopeControl.command" --detect
+
+
+Remove
+------
+
+    bash "/Volumes/AntelopeControl/Install AntelopeControl.command" --uninstall
+
+or drag AntelopeControl from Applications to the Trash. Your sessions and
+settings stay in ~/Library/Application Support/com.antelopecontrol.discrete4
+until you delete that folder yourself.
+
+All options:
+
+    bash "/Volumes/AntelopeControl/Install AntelopeControl.command" --help

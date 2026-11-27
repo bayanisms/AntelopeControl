@@ -1,0 +1,24 @@
+.ls-backdrop{z-index:130;padding-top:5vh}
+.ls-modal{width:min(600px,94vw);max-height:88vh}
+.ls-summary{margin:0 0 12px;color:var(--muted);font-size:12px;line-height:1.5}
+.ls-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ls-step{display:flex;gap:12px;padding:12px;border:1px solid var(--border);border-radius:5px;background:var(--bg)}
+.ls-mark{flex:0 0 22px;height:22px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--muted);line-height:1}
+.ls-step[data-state="done"] .ls-mark{background:var(--accent);border-color:var(--accent);color:oklch(15% 0.02 80)}
+.ls-step[data-state="todo"] .ls-mark,.ls-step[data-state="busy"] .ls-mark{border-color:var(--accent);color:var(--accent)}
+.ls-step[data-state="error"] .ls-mark{border-color:oklch(65% 0.2 25);color:oklch(65% 0.2 25)}
+.ls-step[data-state="done"],.ls-step[data-state="skip"]{opacity:.78}
+.ls-main{flex:1;min-width:0}
+.ls-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:24px}
+.ls-head h4{margin:0;font-size:13px;font-weight:650;color:var(--fg)}
+.ls-head .ls-act{flex-shrink:0;border-color:var(--accent);color:var(--accent)}
+.ls-main p{margin:4px 0 0;font-size:12px;line-height:1.5;color:var(--muted)}
+.ls-main code,.ls-manual pre{font-family:var(--font-mono,ui-monospace,monospace);font-size:11px;color:var(--fg);overflow-wrap:anywhere}
+.ls-main p.ls-error{color:oklch(72% 0.17 25)}
+.ls-tips{margin:6px 0 0;padding-left:18px;font-size:12px;line-height:1.6;color:var(--muted)}
+.ls-manual{margin-top:8px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:11px;color:var(--muted)}
+.ls-manual pre{margin:0;padding:8px;width:100%;box-sizing:border-box;border:1px solid var(--border);border-radius:4px;background:var(--surface);white-space:pre-wrap;user-select:text;-webkit-user-select:text}
+.ls-note{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--fg)}
+.ls-actions{justify-content:space-between;align-items:center;flex-wrap:wrap}
+.ls-skip{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);cursor:pointer}
+.ls-buttons{display:flex;gap:8px}

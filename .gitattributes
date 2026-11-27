@@ -1,0 +1,8 @@
+# Research artifacts are private; publish the source-only export, with new history.
+/decomp/** export-ignore
+/phase1-decomp/** export-ignore
+/captures/** export-ignore
+/devices/discrete4/captures/** export-ignore
+/default.tar.gz export-ignore
+/.claude/** export-ignore
+/crates/ac-ui/ui/.preview-tmp/** export-ignore

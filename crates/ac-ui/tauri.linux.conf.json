@@ -1,0 +1,13 @@
+{
+  "bundle": {
+    "targets": [
+      "appimage"
+    ],
+    "icon": [
+      "icons/icon.png"
+    ],
+    "externalBin": [
+      "../../target/tauri-sidecars/anteloped-sidecar"
+    ]
+  }
+}

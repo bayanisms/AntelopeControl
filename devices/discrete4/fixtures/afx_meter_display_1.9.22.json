@@ -1,0 +1,863 @@
+{
+  "effects": {
+    "1": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "2": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      },
+      "gain_reduction": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      }
+    },
+    "3": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "4": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "5": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "6": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "7": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "8": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "9": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "11": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "12": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "13": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "14": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "15": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "16": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "17": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "18": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "19": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "20": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "21": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "22": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "23": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "24": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "25": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "26": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "27": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      },
+      "gain_reduction": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      }
+    },
+    "28": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "29": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 96,
+        "initial": 96,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 96,
+        "initial": 96,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      }
+    },
+    "30": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "31": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "32": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "33": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 60,
+        "initial": 0,
+        "converter": "identity",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "34": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 40,
+        "initial": 0,
+        "converter": "quarter",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "35": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 30,
+        "initial": 0,
+        "converter": "quarter",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "36": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "37": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "38": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "39": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "41": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 100,
+        "initial": 0,
+        "converter": "percentage",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "42": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 96,
+        "initial": 96,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false,
+        "borders": [
+          26,
+          23,
+          20,
+          17,
+          14,
+          12,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "lit_when": "lt"
+      },
+      "peakmeter": {
+        "min": null,
+        "max": null,
+        "initial": null,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": true,
+        "clip_on_min": false,
+        "tape": false
+      }
+    },
+    "43": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "44": {
+      "peakmeter": {
+        "min": 0,
+        "max": 96,
+        "initial": 0,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      }
+    },
+    "45": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "46": {
+      "peakmeter": {
+        "min": 0,
+        "max": 100,
+        "initial": 100,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": true
+      }
+    },
+    "47": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "48": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "50": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 20,
+        "initial": 0,
+        "converter": "quarter",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "51": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      },
+      "gain_reduction": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      }
+    },
+    "63": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 255,
+        "initial": 0,
+        "converter": "identity",
+        "reverse": false,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "64": {
+      "gain_reduction": {
+        "min": 0,
+        "max": 96,
+        "initial": 96,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false,
+        "borders": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "lit_when": "ge"
+      },
+      "exp_meter": {
+        "min": 0,
+        "max": 96,
+        "initial": 96,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": false,
+        "tape": false,
+        "borders": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "lit_when": "ge"
+      },
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    },
+    "77": {
+      "peakmeter": {
+        "min": 0,
+        "max": 60,
+        "initial": 60,
+        "converter": "identity",
+        "reverse": true,
+        "clip_only": false,
+        "clip_on_min": true,
+        "tape": false
+      }
+    }
+  },
+  "tape_behaviors": [
+    {
+      "range": -70,
+      "angle": 20,
+      "clip": 0
+    },
+    {
+      "range": -75,
+      "angle": 25,
+      "clip": 8
+    }
+  ]
+}
